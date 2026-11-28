@@ -6,6 +6,7 @@ const es: Dict = {
   },
   nav: {
     features: 'Funciones',
+    addons: 'Complementos',
     guides: 'Guías',
     compare: 'Comparar',
     docs: 'Docs',
@@ -25,6 +26,7 @@ const es: Dict = {
   footer: {
     about: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows. En inglés, portugués (Brasil), español y alemán.',
     features: 'Funciones',
+    addons: 'Complementos',
     guides: 'Guías',
     compare: 'Comparar',
     docs: 'Docs',
@@ -64,8 +66,8 @@ const es: Dict = {
     signed: 'Firmado con minisign',
   },
   article: {
-    sections: { features: 'Funciones', guides: 'Guías', compare: 'Comparar' },
-    labels: { features: 'Función', guides: 'Guía', compare: 'Comparativa', docs: 'Docs', page: 'Descarga' },
+    sections: { features: 'Funciones', guides: 'Guías', compare: 'Comparar', addons: 'Complementos' },
+    labels: { features: 'Función', guides: 'Guía', compare: 'Comparativa', addons: 'Complementos', docs: 'Docs', page: 'Descarga' },
     downloadFree: 'Descargar gratis',
     readDetails: 'Ver los detalles',
     readGuide: 'Leer la guía',
@@ -130,6 +132,62 @@ const es: Dict = {
       headline: 'Heronite vs Playnite, Heroic y Lutris',
       lead: 'Comparativas honestas con los lanzadores que usas hoy, incluso cuando otro es la mejor opción.',
     },
+    addons: {
+      title: 'Complementos de Heronite: temas y fuentes de metadatos',
+      description: 'Temas de escritorio, temas del modo consola y fuentes de metadatos para Heronite. Instálalos desde la app, un archivo o un repositorio, o crea el tuyo.',
+      eyebrow: 'Complementos',
+      headline: '*Complementos* de Heronite',
+      lead: 'Temas para el escritorio y para el modo consola, y fuentes de metadatos para los sitios donde están tus juegos. Cada uno vive en el repositorio de su autor y se instala desde la app.',
+    },
+  },
+  addons: {
+    kindsTitle: 'Tipos de complemento',
+    kindsIntro: 'Qué cambia cada uno, y cómo crear y compartir el tuyo.',
+    officialTitle: 'Hechos por Heronite',
+    officialIntro: 'Se listan e instalan como los de cualquiera.',
+    officialNote: 'Las vistas previas muestran arte de juegos, que pertenece a sus editoras. Steam es una marca de Valve Corporation y Xbox una marca de Microsoft Corporation; Classic Client y Green Arc no están hechos ni respaldados por ellas.',
+    kinds: { desktop: 'Tema de escritorio', console: 'Tema de consola', metadata: 'Fuente de metadatos' },
+    official: {
+      'bento-grid': { text: 'La página del juego como una cuadrícula de bloques, en grafito y lima. Claro y oscuro.' },
+      'classic-client': { text: 'El diseño clásico de un cliente de juegos, inspirado en la biblioteca de Steam, en azul marino. Solo oscuro.' },
+      'frosted-glass': { text: 'Paneles de vidrio esmerilado sobre el arte del juego, en verde azulado y albaricoque. Claro y oscuro.' },
+      'green-arc': { text: 'Portadas en cajas verdes sobre un arco amplio, con una placa plateada con el nombre. Inspirado en la biblioteca de juegos de Xbox 360.' },
+      'dusk-shelves': { text: 'Estantes de portadas sobre el arte de cada juego, en ámbar y ciruela. Un paquete pequeño y completo para empezar.' },
+      wikipedia: { text: 'Los primeros párrafos del artículo del juego en Wikipedia, en tu idioma cuando existe.' },
+      vndb: { text: 'The Visual Novel Database, para novelas visuales y títulos japoneses.' },
+      dlsite: { text: 'Juegos doujin e indie, encontrados por su código de producto de DLsite.' },
+    } as Record<string, { text: string }>,
+    installTitle: 'Cómo se instalan',
+    install: [
+      { title: 'Desde la lista de Heronite', text: 'Obtener más temas y Obtener más fuentes muestran los complementos que pasaron una revisión. Cada uno muestra qué cambia antes de instalarlo.' },
+      { title: 'Desde un archivo', text: '¿Te pasaron un archivo .heronite-theme o .heronite-console-theme? Elige Instalar desde un archivo…, o suelta un tema de consola en Ajustes → Modo consola.' },
+      { title: 'Desde un repositorio', text: 'Un tema de escritorio se instala directamente desde un repositorio público en GitHub, GitLab, Codeberg o Bitbucket.' },
+    ],
+    safeTitle: 'Seguros de instalar',
+    safe: [
+      { title: 'Nada de un tema se ejecuta', text: 'Un tema son archivos de texto e imágenes. No puede ejecutar código, conectarse a la red ni leer tus archivos.' },
+      { title: 'Cada paquete se revisa', text: 'Heronite comprueba los archivos, sus tamaños, las imágenes y que el texto se siga leyendo bien antes de instalar nada.' },
+      { title: 'Fijado por SHA-256', text: 'Cada entrada de la lista de Heronite nombra sus archivos en un commit, con su SHA-256. Un archivo que cambia después de la revisión no se instala.' },
+      { title: 'Fuentes en un sandbox', text: 'El script de una fuente de metadatos solo llega a los sitios que declara. No puede leer tus archivos ni tu biblioteca.' },
+    ],
+    faq: [
+      {
+        q: '¿Los complementos de Heronite son gratis?',
+        a: 'Sí. Instalar un complemento no cuesta nada ni pide cuenta, y cada complemento de la lista de Heronite indica su licencia.',
+      },
+      {
+        q: '¿Un tema puede dañar mi PC?',
+        a: 'No. Un tema es una carpeta de archivos de texto e imágenes que Heronite solo lee. No puede ejecutar código, conectarse a la red ni leer tus archivos, y Heronite revisa cada paquete antes de instalarlo.',
+      },
+      {
+        q: '¿Cómo pongo mi tema en la lista de la app?',
+        a: 'Guárdalo en tu propio repositorio y abre un pull request en heronite-addons que añada una pequeña entrada que apunte a él. Tras la revisión aparece en Obtener más temas. Mira [Crear y compartir un complemento](/addons/make-and-share/).',
+      },
+      {
+        q: '¿Los complementos instalados se actualizan?',
+        a: 'Sí. Cuando la lista tiene una versión más nueva, Heronite lo avisa y ofrece la actualización. Un tema conserva la variante y las opciones que elegiste, y una fuente conserva sus ajustes y su lugar.',
+      },
+    ],
   },
   home: {
     title: 'Heronite: lanzador de juegos gratis para Linux y Windows',

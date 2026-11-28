@@ -28,7 +28,7 @@
 /* ---------- highlight tiles ---------- */
 .highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:0 auto 64px;padding:0;list-style:none}
 .highlights li{padding:22px 22px 24px}
-.highlights h2{font-size:18px;font-weight:600;line-height:1.25;margin-bottom:8px}
+.highlights h2,.highlights h3{font-size:18px;font-weight:600;line-height:1.25;margin-bottom:8px}
 .highlights p{color:var(--soft);font-size:15.5px;line-height:1.5}
 
 /* ---------- article with a table of contents ---------- */
@@ -100,6 +100,8 @@
 .index-body{padding:24px 0 72px}
 .index-group + .index-group{margin-top:56px}
 .index-group > h2{font-size:24px;font-weight:600;margin-bottom:18px}
+.index-group .highlights{margin-bottom:0}
+.addons-note{margin-top:16px;max-width:72em;font-size:14px;line-height:1.55}
 
 /* ---------- docs ---------- */
 .docs{display:grid;grid-template-columns:240px minmax(0,1fr) 200px;gap:48px;align-items:start;padding:112px 0 72px}

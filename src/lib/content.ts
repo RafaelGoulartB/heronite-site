@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { docSections } from '../content.config';
 import { locales, localize, useText, type Locale } from '../i18n';
 
-export type ArticleKind = 'features' | 'guides' | 'compare';
+export type ArticleKind = 'features' | 'guides' | 'compare' | 'addons';
 export type Article = CollectionEntry<ArticleKind>;
 export type Doc = CollectionEntry<'docs'>;
 
@@ -46,7 +46,7 @@ export const pagesByPath = async (lang: Locale) => {
     summary: text.article.downloadPageSummary,
     kind: 'page',
   });
-  for (const kind of ['features', 'guides', 'compare'] as const) {
+  for (const kind of ['features', 'guides', 'compare', 'addons'] as const) {
     for (const entry of await articles(kind, lang)) {
       const slug = slugOf(entry);
       map.set(`/${kind}/${slug}/`, { href: articleUrl(kind, slug, lang), title: entry.data.navLabel, summary: entry.data.summary, kind, entry });

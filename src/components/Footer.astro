@@ -7,10 +7,11 @@ const lang = localeOf(Astro.url.pathname);
 const text = useText(lang);
 const t = text.footer;
 const to = (path: string) => localize(lang, path);
-const [features, guides, compare] = await Promise.all([
+const [features, guides, compare, addons] = await Promise.all([
   articles('features', lang),
   articles('guides', lang),
   articles('compare', lang),
+  articles('addons', lang),
 ]);
 const year = new Date().getFullYear();
 ---
@@ -26,6 +27,10 @@ const year = new Date().getFullYear();
         <h2 id="f-features">{t.features}</h2>
         <ul>
           {features.map((f) => <li><a href={articleUrl('features', slugOf(f), lang)}>{f.data.navLabel}</a></li>)}
+        </ul>
+        <h2 id="f-addons" style="margin-top:28px">{t.addons}</h2>
+        <ul>
+          {addons.map((a) => <li><a href={articleUrl('addons', slugOf(a), lang)}>{a.data.navLabel}</a></li>)}
         </ul>
       </nav>
       <nav aria-labelledby="f-guides">

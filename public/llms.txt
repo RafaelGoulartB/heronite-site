@@ -8,6 +8,13 @@
 - [Documentation](https://heronite.app/docs/): installation, setup, reference and troubleshooting
 - [FAQ](https://heronite.app/docs/faq/)
 
+## Add-ons
+- [Add-ons](https://heronite.app/addons/): desktop themes, console mode themes and metadata sources, and how installing them stays safe
+- [Desktop themes](https://heronite.app/addons/desktop-themes/): install Bento Grid, Classic Client, Frosted Glass or any .heronite-theme; make one
+- [Console mode themes](https://heronite.app/addons/console-themes/): install Green Arc, Dusk Shelves or any .heronite-console-theme; make one in Settings
+- [Metadata sources](https://heronite.app/addons/metadata-sources/): Wikipedia, VNDB and DLsite; write a source.toml and source.js
+- [Make and share an add-on](https://heronite.app/addons/make-and-share/): add an entry to Heronite's list (heronite-addons) by pull request
+
 ## Guides
 - [Guides](https://heronite.app/guides/): Epic Games, GOG, Amazon, Battle.net, EA app, Ubisoft Connect and Rockstar on Linux; Steam Deck; installing GE-Proton
 
