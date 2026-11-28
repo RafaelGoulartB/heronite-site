@@ -157,7 +157,7 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px
   footer .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
   footer .about{grid-column:1 / -1}
 }
-@media (max-width:960px){
+@media (max-width:1080px){
   .tabs,.gh-star span{display:none}
   .menu{display:block}
 }

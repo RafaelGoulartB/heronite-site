@@ -2,7 +2,7 @@ import { defineCollection, type SchemaContext } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-// Feature pages, guides and comparisons share one shape: a hero, a Markdown body,
+// Feature pages, guides, comparisons and add-on pages share one shape: a hero, a Markdown body,
 // and optional highlight tiles, questions and related links around it.
 const articleSchema = ({ image }: SchemaContext) =>
   z.object({
@@ -39,6 +39,11 @@ const compare = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/compare' }),
   schema: articleSchema,
 });
+// Themes, console themes and metadata sources: what they are, and how to make and share one.
+const addons = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/addons' }),
+  schema: articleSchema,
+});
 
 export const docSections = ['Start', 'Guides', 'Reference', 'Contribute'] as const;
 
@@ -55,4 +60,4 @@ const docs = defineCollection({
   }),
 });
 
-export const collections = { features, guides, compare, docs };
+export const collections = { features, guides, compare, addons, docs };

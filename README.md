@@ -22,6 +22,7 @@ npm run preview      # serve dist/
 | `src/content/features/<lang>/` | Feature pages, `/features/<file>/` |
 | `src/content/guides/<lang>/` | How-to guides, `/guides/<file>/` |
 | `src/content/compare/<lang>/` | Comparisons with other launchers, `/compare/<file>/` |
+| `src/content/addons/<lang>/` | Add-on pages (themes, console themes, metadata sources), `/addons/<file>/`; the overview at `/addons/` is `src/views/AddonsIndex.astro` |
 | `src/content/docs/<lang>/` | The documentation, `/docs/<file>/` |
 | `src/i18n/` | The languages and every piece of interface text (`en.ts`, `pt-br.ts`, `es.ts`) |
 | `src/data/releases.json` | A saved copy of the GitHub releases, used when the build cannot reach GitHub |
@@ -32,7 +33,7 @@ npm run preview      # serve dist/
 
 ### Adding a page
 
-Add a Markdown file to `features`, `guides` or `compare` and copy the frontmatter of a neighbour. A few rules keep the pages ranking well:
+Add a Markdown file to `features`, `guides`, `compare` or `addons` and copy the frontmatter of a neighbour. A few rules keep the pages ranking well:
 
 - `title` under about 60 characters, with the search phrase first; `description` 140 to 160 characters.
 - In `headline`, wrap the words to colour in `*asterisks*`.

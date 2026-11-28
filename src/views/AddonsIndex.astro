@@ -1,0 +1,98 @@
+---
+// The add-ons overview: the kinds of add-on, the ones Heronite makes, how installing works and why it is safe.
+import '../styles/content.css';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { articles, articleUrl, slugOf } from '../lib/content';
+import { shot } from '../lib/shots';
+import { plain } from '../lib/text';
+import { localeInfo, localize, ogImage, useText, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const text = useText(lang);
+const index = text.indexes.addons;
+const t = text.addons;
+const entries = await articles('addons', lang);
+
+// The add-ons the Heronite project makes, each linked to its part of the page about its kind.
+const official = [
+  { id: 'bento-grid', name: 'Bento Grid', kind: 'desktop', page: 'desktop-themes', image: shot('theme-bento-grid') },
+  { id: 'classic-client', name: 'Classic Client', kind: 'desktop', page: 'desktop-themes', image: shot('theme-classic-client') },
+  { id: 'frosted-glass', name: 'Frosted Glass', kind: 'desktop', page: 'desktop-themes', image: shot('theme-frosted-glass') },
+  { id: 'green-arc', name: 'Green Arc', kind: 'console', page: 'console-themes', image: shot('console-theme-green-arc') },
+  { id: 'dusk-shelves', name: 'Dusk Shelves', kind: 'console', page: 'console-themes', image: shot('console-theme-dusk-shelves') },
+  { id: 'wikipedia', name: 'Wikipedia', kind: 'metadata', page: 'metadata-sources' },
+  { id: 'vndb', name: 'VNDB', kind: 'metadata', page: 'metadata-sources' },
+  { id: 'dlsite', name: 'DLsite', kind: 'metadata', page: 'metadata-sources' },
+] as const;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: index.title,
+    description: index.description,
+    inLanguage: localeInfo[lang].htmlLang,
+    url: new URL(Astro.url.pathname, Astro.site).toString(),
+    hasPart: entries.map((e) => ({ '@type': 'WebPage', name: e.data.title, url: new URL(articleUrl('addons', slugOf(e), lang), Astro.site).toString() })),
+  },
+];
+---
+
+<Base title={index.title} description={index.description} image={ogImage(lang, 'addons')} jsonLd={jsonLd}>
+  <main id="main">
+    <header class="index-hero">
+      <div class="wrap">
+        <Breadcrumbs items={[{ label: text.article.sections.addons, href: localize(lang, '/addons/') }]} />
+        <h1 class="h1">{plain(index.headline)}</h1>
+        <p class="lead">{index.lead}</p>
+      </div>
+    </header>
+    <div class="wrap index-body">
+      <section class="index-group" aria-labelledby="g-kinds">
+        <h2 id="g-kinds">{t.kindsTitle} <span class="fine">· {t.kindsIntro}</span></h2>
+        <ul class="cards">
+          {entries.map((e) => (
+            <ArticleCard href={articleUrl('addons', slugOf(e), lang)} title={e.data.navLabel} summary={e.data.summary} image={e.data.hero} />
+          ))}
+        </ul>
+      </section>
+
+      <section class="index-group" aria-labelledby="g-official">
+        <h2 id="g-official">{t.officialTitle} <span class="fine">· {t.officialIntro}</span></h2>
+        <ul class="cards">
+          {official.map((a) => (
+            <ArticleCard href={`${articleUrl('addons', a.page, lang)}#${a.id}`} title={a.name} summary={t.official[a.id].text} label={t.kinds[a.kind]} image={'image' in a ? a.image : undefined} />
+          ))}
+        </ul>
+        <p class="fine addons-note">{t.officialNote}</p>
+      </section>
+
+      <section class="index-group" aria-labelledby="g-install">
+        <h2 id="g-install">{t.installTitle}</h2>
+        <ul class="highlights">
+          {t.install.map((h) => <li class="panel"><h3>{h.title}</h3><p>{h.text}</p></li>)}
+        </ul>
+      </section>
+
+      <section class="index-group" aria-labelledby="g-safe">
+        <h2 id="g-safe">{t.safeTitle}</h2>
+        <ul class="highlights">
+          {t.safe.map((h) => <li class="panel"><h3>{h.title}</h3><p>{h.text}</p></li>)}
+        </ul>
+      </section>
+
+      <Faq items={t.faq} />
+    </div>
+    <div class="wrap end-cta">
+      <Cta />
+    </div>
+  </main>
+</Base>

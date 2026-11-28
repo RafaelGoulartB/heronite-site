@@ -6,6 +6,7 @@ const ptBr: Dict = {
   },
   nav: {
     features: 'Recursos',
+    addons: 'Add-ons',
     guides: 'Guias',
     compare: 'Comparar',
     docs: 'Docs',
@@ -25,6 +26,7 @@ const ptBr: Dict = {
   footer: {
     about: 'Um launcher de jogos grátis e open source para Linux e Windows. Em inglês, português (Brasil), espanhol e alemão.',
     features: 'Recursos',
+    addons: 'Add-ons',
     guides: 'Guias',
     compare: 'Comparar',
     docs: 'Docs',
@@ -64,8 +66,8 @@ const ptBr: Dict = {
     signed: 'Assinado com minisign',
   },
   article: {
-    sections: { features: 'Recursos', guides: 'Guias', compare: 'Comparar' },
-    labels: { features: 'Recurso', guides: 'Guia', compare: 'Comparação', docs: 'Docs', page: 'Download' },
+    sections: { features: 'Recursos', guides: 'Guias', compare: 'Comparar', addons: 'Add-ons' },
+    labels: { features: 'Recurso', guides: 'Guia', compare: 'Comparação', addons: 'Add-ons', docs: 'Docs', page: 'Download' },
     downloadFree: 'Baixar grátis',
     readDetails: 'Ver os detalhes',
     readGuide: 'Ler o guia',
@@ -130,6 +132,62 @@ const ptBr: Dict = {
       headline: 'Heronite vs Playnite, Heroic e Lutris',
       lead: 'Comparações honestas com os launchers que você usa hoje, inclusive quando outro é a melhor escolha.',
     },
+    addons: {
+      title: 'Add-ons do Heronite: temas e fontes de metadados',
+      description: 'Temas de desktop, temas do modo console e fontes de metadados para o Heronite. Instale pelo app, de um arquivo ou de um repositório, ou crie o seu.',
+      eyebrow: 'Add-ons',
+      headline: '*Add-ons* do Heronite',
+      lead: 'Temas para o desktop e para o modo console, e fontes de metadados para os sites onde estão os seus jogos. Cada um fica no repositório de quem fez e se instala pelo app.',
+    },
+  },
+  addons: {
+    kindsTitle: 'Tipos de add-on',
+    kindsIntro: 'O que cada um muda, e como criar e compartilhar o seu.',
+    officialTitle: 'Feitos pelo Heronite',
+    officialIntro: 'Listados e instalados como os de qualquer pessoa.',
+    officialNote: 'As prévias mostram artes de jogos, que pertencem às suas publicadoras. Steam é uma marca da Valve Corporation e Xbox uma marca da Microsoft Corporation; o Classic Client e o Green Arc não são feitos nem endossados por elas.',
+    kinds: { desktop: 'Tema de desktop', console: 'Tema de console', metadata: 'Fonte de metadados' },
+    official: {
+      'bento-grid': { text: 'A página do jogo como uma grade de blocos, em grafite e verde-limão. Claro e escuro.' },
+      'classic-client': { text: 'O layout clássico de um cliente de jogos, inspirado na biblioteca da Steam, em azul-marinho. Só escuro.' },
+      'frosted-glass': { text: 'Painéis de vidro fosco sobre a arte do jogo, em azul-petróleo e damasco. Claro e escuro.' },
+      'green-arc': { text: 'Capas em estojos verdes num arco largo, com uma placa prateada com o nome. Inspirado na biblioteca de jogos do Xbox 360.' },
+      'dusk-shelves': { text: 'Prateleiras de capas sobre a arte de cada jogo, em âmbar e ameixa. Um pacote pequeno e completo para começar.' },
+      wikipedia: { text: 'Os primeiros parágrafos do artigo do jogo na Wikipédia, no seu idioma quando existir.' },
+      vndb: { text: 'O Visual Novel Database, para visual novels e títulos japoneses.' },
+      dlsite: { text: 'Jogos doujin e indie, encontrados pelo código do produto na DLsite.' },
+    } as Record<string, { text: string }>,
+    installTitle: 'Como instalar',
+    install: [
+      { title: 'Da lista do Heronite', text: 'Obter mais temas e Obter mais fontes mostram os add-ons que passaram por revisão. Cada um mostra o que altera antes de você instalar.' },
+      { title: 'De um arquivo', text: 'Recebeu um arquivo .heronite-theme ou .heronite-console-theme? Escolha Instalar de um arquivo…, ou solte um tema de console em Configurações → Modo console.' },
+      { title: 'De um repositório', text: 'Um tema de desktop se instala direto de um repositório público no GitHub, GitLab, Codeberg ou Bitbucket.' },
+    ],
+    safeTitle: 'Seguro para instalar',
+    safe: [
+      { title: 'Nada num tema é executado', text: 'Um tema é feito de arquivos de texto e imagens. Ele não roda código, não acessa a rede e não lê seus arquivos.' },
+      { title: 'Todo pacote é verificado', text: 'O Heronite confere os arquivos, os tamanhos, as imagens e se o texto continua legível antes de instalar qualquer coisa.' },
+      { title: 'Fixado por SHA-256', text: 'Cada entrada na lista do Heronite aponta para os arquivos num commit, com o SHA-256 deles. Um arquivo que muda depois da revisão não instala.' },
+      { title: 'Fontes num sandbox', text: 'O script de uma fonte de metadados só acessa os sites que declara. Ele não lê seus arquivos nem sua biblioteca.' },
+    ],
+    faq: [
+      {
+        q: 'Os add-ons do Heronite são grátis?',
+        a: 'Sim. Instalar um add-on não custa nada nem pede conta, e todo add-on da lista do Heronite informa a sua licença.',
+      },
+      {
+        q: 'Um tema pode prejudicar meu PC?',
+        a: 'Não. Um tema é uma pasta de arquivos de texto e imagens que o Heronite só lê. Ele não roda código, não acessa a rede e não lê seus arquivos, e o Heronite verifica cada pacote antes de instalar.',
+      },
+      {
+        q: 'Como coloco o meu tema na lista do app?',
+        a: 'Deixe o tema no seu próprio repositório e abra um pull request no heronite-addons com uma pequena entrada que aponta para ele. Depois da revisão, ele aparece em Obter mais temas. Veja [Criar e compartilhar um add-on](/addons/make-and-share/).',
+      },
+      {
+        q: 'Os add-ons instalados se atualizam?',
+        a: 'Sim. Quando a lista tem uma versão mais nova, o Heronite avisa e oferece a atualização. Um tema mantém a variante e as opções que você escolheu, e uma fonte mantém as configurações e a posição dela.',
+      },
+    ],
   },
   home: {
     title: 'Heronite: launcher de jogos grátis para Linux e Windows',

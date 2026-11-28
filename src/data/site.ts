@@ -13,6 +13,9 @@ export const site = {
   issues: `${repo}/issues/new/choose`,
   license: `${repo}/blob/main/LICENSE`,
   contributing: `${repo}/blob/main/CONTRIBUTING.md`,
+  // Heronite's list of add-ons, and the add-ons the project makes itself.
+  addons: 'https://github.com/RafaelGoulartB/heronite-addons',
+  officialAddons: 'https://github.com/RafaelGoulartB/heronite-addons-official',
 };
 
 // Cloudflare Web Analytics: counts visits without cookies or tracking people. The token only
@@ -38,6 +41,7 @@ export const stores = [
 
 export const mainNav = [
   { href: '/features/', key: 'features' },
+  { href: '/addons/', key: 'addons' },
   { href: '/guides/', key: 'guides' },
   { href: '/compare/', key: 'compare' },
   { href: '/docs/', key: 'docs' },

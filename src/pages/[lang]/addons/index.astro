@@ -1,0 +1,8 @@
+---
+import AddonsIndex from '../../../views/AddonsIndex.astro';
+import { otherLocales, type Locale } from '../../../i18n';
+
+export const getStaticPaths = () => otherLocales.map((lang) => ({ params: { lang } }));
+---
+
+<AddonsIndex lang={Astro.params.lang as Locale} />
