@@ -62,7 +62,7 @@ language versions with `hreflang` links, and the sitemap does too, so Google sho
 
 ### Social cards
 
-`npm run og` draws `public/og/<page>.jpg` (and `public/og/<lang>/<page>.jpg`) from each page's eyebrow, headline and hero screenshot. It needs Chromium and ImageMagick, so it does not run in the build: run it after adding a page or changing a headline, and commit the images.
+`npm run og` draws `public/og/<page>.jpg` (and `public/og/<lang>/<page>.jpg`) from each page's eyebrow, headline and hero screenshot. It needs Chromium and ImageMagick, so it does not run in the build: run it after adding a page or changing a headline, and commit the images. `npm run og -- <word>` draws only the cards whose path contains that word, like `npm run og -- addons desktop-themes`.
 
 ## Deploy
 

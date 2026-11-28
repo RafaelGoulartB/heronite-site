@@ -1,5 +1,6 @@
 // Draws the 1200x630 social cards in public/og/ (and public/og/<lang>/) from each page's headline and screenshot.
 // Needs Chromium and ImageMagick: `npm run og`. Commit the results; the build does not run this.
+// `npm run og -- addons desktop-themes` draws only the cards whose path contains one of those words.
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -13,7 +14,7 @@ const chromium = process.env.CHROMIUM ?? 'chromium';
 
 const field = (text, name) => text.match(new RegExp(`^${name}:\\s*"?(.*?)"?\\s*$`, 'm'))?.[1];
 
-// One card per feature page, guide and comparison, and per index page, in every language.
+// One card per feature page, guide, comparison and add-on page, and per index page, in every language.
 const langs = { en: '', 'pt-br': 'pt-br/', es: 'es/' };
 const footers = {
   en: 'Free game launcher for Linux and Windows',
@@ -24,7 +25,7 @@ const unHtml = (html) => html.replace(/<em>(.*?)<\/em>/g, '*$1*').replace(/<[^>]
 const cards = [];
 for (const [lang, prefix] of Object.entries(langs)) {
   const dict = (await import(join(root, 'src/i18n', `${lang}.ts`))).default;
-  for (const kind of ['features', 'guides', 'compare']) {
+  for (const kind of ['features', 'guides', 'compare', 'addons']) {
     const dir = join(root, 'src/content', kind, lang);
     for (const file of readdirSync(dir).filter((f) => f.endsWith('.md'))) {
       const text = readFileSync(join(dir, file), 'utf8');
@@ -37,7 +38,7 @@ for (const [lang, prefix] of Object.entries(langs)) {
       });
     }
     const index = dict.indexes[kind];
-    const shot = { features: 'collection.webp', guides: 'game-settings.webp', compare: 'console-home.webp' }[kind];
+    const shot = { features: 'collection.webp', guides: 'game-settings.webp', compare: 'console-home.webp', addons: 'theme-bento-grid.webp' }[kind];
     cards.push({ out: `${prefix}${kind}`, lang, eyebrow: index.eyebrow, headline: index.headline, shot });
   }
   cards.push({ out: `${prefix}docs`, lang, eyebrow: dict.docs.documentation, headline: unHtml(dict.docs.index.headlineHtml), shot: 'wine-manager.webp' });
@@ -74,9 +75,12 @@ h1 em{font-style:normal;color:#8fd3ea}
 </div>
 </body></html>`;
 
+const only = process.argv.slice(2);
+const chosen = only.length ? cards.filter((card) => only.some((word) => card.out.includes(word))) : cards;
+
 mkdirSync(out, { recursive: true });
 const tmp = mkdtempSync(join(tmpdir(), 'heronite-og-'));
-for (const card of cards) {
+for (const card of chosen) {
   const name = card.out.replace('/', '-');
   const html = join(tmp, `${name}.html`);
   const png = join(tmp, `${name}.png`);
