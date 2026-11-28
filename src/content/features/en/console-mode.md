@@ -116,6 +116,8 @@ Choose one of seven themes (**Minimal**, **Classic**, **Cinema**, **Pulse**, **A
 
 Export your theme to a `.heronite-theme.json` file and import it on any PC. A background picture goes inside the file. Post yours in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions). The [theme format](/docs/console-theme-format/) lists every field; all are optional.
 
+To install themes others made, or to put yours in the app for everyone, see [Console mode themes](/addons/console-themes/).
+
 ## Can I type without a keyboard?
 
 Yes. Console mode has an **on-screen keyboard** and a **Power menu**. The Menu button opens the main menu from any page.

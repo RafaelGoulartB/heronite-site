@@ -116,6 +116,8 @@ Escolha um de sete temas (**Minimal**, **Clássico**, **Cinema**, **Pulse**, **F
 
 Exporte o seu tema para um arquivo `.heronite-theme.json` e importe em qualquer PC. A imagem de fundo vai dentro do arquivo. Poste o seu nas [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions). O [formato de tema](/pt-br/docs/console-theme-format/) lista todos os campos, e todos são opcionais.
 
+Para instalar temas que outras pessoas fizeram, ou colocar o seu no app para todo mundo, veja [Temas do modo console](/pt-br/addons/console-themes/).
+
 ## Dá para digitar sem teclado?
 
 Sim. O modo console tem um **teclado na tela** e um **menu de energia**. O botão Menu abre o menu principal em qualquer página.
