@@ -15,7 +15,7 @@ highlights:
   - title: Steam sem login
     text: O Heronite encontra a versão nativa da Steam (pacote da distro), o Flatpak ou o Snap, e a Steam continua abrindo os jogos.
   - title: Logins ficam no seu PC
-    text: Seus logins vão só para as lojas.
+    text: Seus logins vão só para as lojas e para os backups que você fizer.
   - title: Apps das lojas no Wine no Linux
     text: Cada app de loja ganha seu próprio prefixo Wine; no Windows, ele roda direto, sem Wine.
   - title: Importe outros launchers

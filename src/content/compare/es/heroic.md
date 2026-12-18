@@ -24,7 +24,7 @@ faq:
   - q: "¿Puedo usar Heronite y Heroic a la vez?"
     a: "Sí. Heronite solo lee los archivos de Heroic."
   - q: "¿Es seguro iniciar sesión en las tiendas con Heronite?"
-    a: "Sí. Tus inicios de sesión se quedan en tu PC y solo van a las tiendas. Escribes tu contraseña en la página de inicio de sesión de la propia tienda."
+    a: "Sí. Tus inicios de sesión se quedan en tu PC y solo van a las tiendas y a las copias de seguridad que hagas. Escribes tu contraseña en la página de inicio de sesión de la propia tienda."
   - q: "¿Heronite funciona en la Steam Deck?"
     a: "Sí. Funciona como AppImage en el modo escritorio de SteamOS, y en el Modo Juego como juego que no es de Steam. Mira la [guía de la Steam Deck](/guides/steam-deck/)."
 related:

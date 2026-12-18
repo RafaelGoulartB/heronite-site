@@ -44,7 +44,7 @@ No Windows, sim, como em qualquer launcher. No Linux, depende do jogo. O Heronit
 
 ## O login nas minhas lojas é seguro?
 
-Sim. O Heronite usa as mesmas ferramentas open source do Heroic: legendary para a Epic, gogdl para a GOG e nile para a Amazon. Seus logins ficam no seu PC e só vão para as lojas, e você digita a senha na página de login da própria loja.
+Sim. O Heronite usa as mesmas ferramentas open source do Heroic: legendary para a Epic, gogdl para a GOG e nile para a Amazon. Seus logins ficam no seu PC e só vão para as lojas e para os backups que você fizer. Você digita a senha na página de login da própria loja. A [política de privacidade](https://github.com/RafaelGoulartB/Heronite/blob/main/PRIVACY.md) tem os detalhes.
 
 ## Por que o Windows mostra um aviso do SmartScreen?
 

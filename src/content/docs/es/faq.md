@@ -44,7 +44,7 @@ En Windows, sí, como con cualquier launcher. En Linux depende del juego. Heroni
 
 ## ¿Es seguro iniciar sesión en mis tiendas?
 
-Sí. Heronite usa las mismas herramientas de código abierto que Heroic: legendary para Epic, gogdl para GOG y nile para Amazon. Tus inicios de sesión se quedan en tu PC y solo van a las tiendas, y escribes tu contraseña en la propia página de inicio de sesión de la tienda.
+Sí. Heronite usa las mismas herramientas de código abierto que Heroic: legendary para Epic, gogdl para GOG y nile para Amazon. Tus inicios de sesión se quedan en tu PC y solo van a las tiendas y a las copias de seguridad que hagas. Escribes tu contraseña en la propia página de inicio de sesión de la tienda. La [política de privacidad](https://github.com/RafaelGoulartB/Heronite/blob/main/PRIVACY.md) tiene los detalles.
 
 ## ¿Por qué Windows muestra un aviso de SmartScreen?
 

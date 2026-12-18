@@ -13,6 +13,7 @@ export const site = {
   issues: `${repo}/issues/new/choose`,
   license: `${repo}/blob/main/LICENSE`,
   contributing: `${repo}/blob/main/CONTRIBUTING.md`,
+  privacy: `${repo}/blob/main/PRIVACY.md`,
   // Heronite's list of add-ons, and the add-ons the project makes itself.
   addons: 'https://github.com/RafaelGoulartB/heronite-addons',
   officialAddons: 'https://github.com/RafaelGoulartB/heronite-addons-official',
