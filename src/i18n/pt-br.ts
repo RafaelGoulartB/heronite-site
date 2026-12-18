@@ -41,6 +41,7 @@ const ptBr: Dict = {
     releases: 'Versões',
     discussions: 'Discussões',
     bug: 'Relatar um bug',
+    privacy: 'Política de privacidade',
     licenseHtml: 'O Heronite é software livre sob a <a href="{license}">GPL-3.0</a>.',
     trademarks: 'Nomes e logotipos de lojas pertencem aos seus donos. O Heronite não é afiliado a eles.',
   },

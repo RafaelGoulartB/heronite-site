@@ -15,7 +15,7 @@ highlights:
   - title: Steam with no login
     text: Heronite reads Steam's regular install, Flatpak or Snap, and Steam still starts its games.
   - title: Logins stay on your PC
-    text: Your store logins go only to the stores.
+    text: Your store logins go only to the stores and to the backups you make.
   - title: Store apps in Wine on Linux
     text: Each store app gets its own Wine prefix; on Windows it runs without Wine.
   - title: Import other launchers

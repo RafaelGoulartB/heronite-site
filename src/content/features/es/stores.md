@@ -15,7 +15,7 @@ highlights:
   - title: Steam sin iniciar sesión
     text: Heronite lee la instalación normal de Steam, el Flatpak o el Snap, y Steam sigue iniciando sus juegos.
   - title: Tus inicios de sesión se quedan en tu PC
-    text: Tus datos de acceso a las tiendas solo van a las tiendas.
+    text: Tus datos de acceso a las tiendas solo van a las tiendas y a las copias de seguridad que hagas.
   - title: Apps de tienda con Wine en Linux
     text: Cada app de tienda tiene su propio prefijo de Wine; en Windows funciona sin Wine.
   - title: Importa otros lanzadores

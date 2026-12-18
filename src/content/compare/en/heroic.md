@@ -24,7 +24,7 @@ faq:
   - q: Can I use Heronite and Heroic at the same time?
     a: Yes. Heronite only reads Heroic's files.
   - q: Is my store login safe in Heronite?
-    a: Yes. Your logins stay on your PC and go only to the stores. You type your password on the store's own login page.
+    a: Yes. Your logins stay on your PC and go only to the stores and to the backups you make. You type your password on the store's own login page.
   - q: Does Heronite work on the Steam Deck?
     a: Yes. It runs as an AppImage in SteamOS desktop mode, and in Gaming Mode as a non-Steam game. See the [Steam Deck guide](/guides/steam-deck/).
 related:
