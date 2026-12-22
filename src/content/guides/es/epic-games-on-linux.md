@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "La Colección de Heronite con ELDEN RING abierto: su botón Jugar y, debajo, el recuadro En Linux con la valoración Gold de ProtonDB y el estado del anticheat EAC ok."
 og: /og/epic-games-on-linux.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Inicia sesión una vez"
     text: "Toda tu biblioteca de Epic aparece tras un solo inicio de sesión."
@@ -82,6 +82,8 @@ El juego aparece entonces en tu biblioteca. Si falta, comprueba que usaste la mi
 5. Cuando termine, selecciona el juego y pulsa <kbd>Enter</kbd> para jugar.
 
 Cada juego tiene su propio prefijo de Wine (una carpeta que funciona como un Windows solo para ese juego). Si los archivos del juego ya están en el disco, elige **Importar juego** y selecciona la carpeta.
+
+Una vez probado el juego, puedes [añadirlo desde Epic a la biblioteca de Steam](/es/guides/add-non-steam-games/). El acceso directo usa la configuración que probaste en Heronite.
 
 ## Cambia la versión de Proton
 

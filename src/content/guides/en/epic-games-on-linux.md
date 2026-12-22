@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "Heronite's Collection with ELDEN RING open: its Play button and, under it, an On Linux box with the ProtonDB rating Gold and the anti-cheat status EAC ok."
 og: /og/epic-games-on-linux.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Log in once"
     text: "Your whole Epic library shows up after one login."
@@ -82,6 +82,8 @@ The game then shows up in your library. If it is missing, check that you used th
 5. When it finishes, select the game and press <kbd>Enter</kbd> to play.
 
 Each game gets its own Wine prefix (a separate Windows folder for that game). If the game's files are already on disk, choose **Import game** and select the folder.
+
+Once the game runs, you can [add your Epic game to the Steam library](/guides/add-non-steam-games/). The shortcut uses the settings you tested in Heronite.
 
 ## Change the Proton version
 

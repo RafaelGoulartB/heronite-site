@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "Heronite's Collection with a game selected: its cover, a Play button, details and an On Linux box with the ProtonDB rating and anti-cheat status."
 og: /og/gog-on-linux.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Log in once"
     text: "Your whole GOG library shows up after one login."
@@ -74,6 +74,10 @@ Look at the **On Linux** row in the game's details first for the [ProtonDB](http
 4. When it finishes, select the game and press <kbd>Enter</kbd> to play.
 
 When GOG lists a native Linux version, Heronite can offer it in place of the Windows build, with no Wine.
+
+When GOG offers more than one build, you can choose a version during installation. To keep a working older build, turn off updates for that game. Heronite also syncs play time with GOG and queues sessions while you are offline.
+
+Once the game runs, you can [add your GOG game to the Steam library](/guides/add-non-steam-games/). The shortcut uses the settings you tested in Heronite.
 
 ## Change the Proton version
 

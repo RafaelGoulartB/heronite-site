@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "A Coleção do Heronite com um jogo selecionado: capa, botão Jogar, detalhes e uma caixa No Linux com a nota do ProtonDB e o status do anti-cheat."
 og: /og/gog-on-linux.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Login uma vez só"
     text: "Sua biblioteca inteira da GOG aparece depois de um login."
@@ -74,6 +74,10 @@ Antes, veja a linha **No Linux** nos detalhes do jogo, com a nota do [ProtonDB](
 4. Quando terminar, selecione o jogo e aperte <kbd>Enter</kbd> para jogar.
 
 Quando a GOG lista uma versão nativa para Linux, o Heronite pode oferecê-la no lugar da versão de Windows, sem Wine.
+
+Se a GOG oferecer mais de uma versão, escolha qual instalar. Para manter uma versão antiga que funciona, desative as atualizações desse jogo. O Heronite também sincroniza o tempo de jogo com a GOG e guarda as sessões offline para enviar depois.
+
+Depois de testar o jogo, você pode [adicionar o jogo da GOG à biblioteca da Steam](/pt-br/guides/add-non-steam-games/). O atalho usa a configuração que funcionou no Heronite.
 
 ## Troque a versão do Proton
 
