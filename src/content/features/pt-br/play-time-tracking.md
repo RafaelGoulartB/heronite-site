@@ -1,6 +1,6 @@
 ---
-title: "Rastrear tempo de jogo e estatísticas no PC | Heronite"
-description: "Rastreie o tempo de jogo no PC com estatísticas por semana, mês e ano, meta anual de backlog e retrospectiva do ano de jogos. Para Linux e Windows."
+title: "Como ver as horas jogadas no PC, na Steam e fora dela | Heronite"
+description: "Acompanhe o tempo de jogo da Steam, Epic, GOG e emuladores no Linux e Windows. Veja horas por jogo, sessões, estatísticas da semana e a retrospectiva do ano."
 eyebrow: Rastreamento de tempo de jogo
 headline: "Rastreie o tempo de jogo, as estatísticas e a retrospectiva do ano"
 lead: "O Heronite conta o tempo de jogo de todo jogo que você abre por ele, de qualquer loja, no Linux e no Windows. Não precisa configurar nada nem criar conta."
@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "A Visão geral das Estatísticas do Heronite em outubro de 2026: 32h 56m de tempo jogado, uma sequência de 16 dias e 61 sessões, cartões de Jornadas, Meta de 2026, Descobertas e Álbum, e um gráfico colorido dia a dia das horas por jogo."
 og: /og/play-time-tracking.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Semana, mês, ano
     text: Tempo total, sequências e um gráfico dia a dia de cada período.
@@ -38,6 +38,14 @@ related:
 O tempo de jogo aparece embaixo de cada capa, nos detalhes do jogo, na linha do tempo dele e na página dele no modo console.
 
 O Heronite salva tudo no seu PC como arquivos JSON simples, sem telemetria. Para fazer backup, veja [saves e backups](/pt-br/features/saves-and-backups/).
+
+## Como ver as horas jogadas fora da Steam?
+
+Se o jogo veio da Epic ou da GOG, entre na sua conta em **Lojas**. Para um jogo instalado por conta própria, aperte <kbd>Ctrl</kbd> <kbd>N</kbd> e [adicione o executável à Coleção](/pt-br/features/game-library/).
+
+Abra o jogo pelo Heronite, jogue e feche normalmente. Confira a duração da sessão na linha do tempo do jogo. Para comparar com outros jogos, abra **Estatísticas** e escolha **Todo o período**.
+
+O registro fica no Heronite. [Adicionar o jogo à Steam](/pt-br/guides/add-non-steam-games/) cria um atalho e não transfere essas horas para o perfil da Steam. Sessões antigas abertas por fora só entram no histórico se a loja ou o launcher de origem fornecer esses dados.
 
 ## Onde vejo minhas estatísticas de jogo?
 

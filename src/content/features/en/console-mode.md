@@ -1,5 +1,5 @@
 ---
-title: "Couch, TV and Steam Deck Game Launcher | Heronite"
+title: "Game Launcher with Controller Support for PC and Steam Deck | Heronite"
 description: "Play your library from the couch with a controller. Console mode has eight layouts, seven themes and an on-screen keyboard. Free on Linux and Windows."
 eyebrow: Console mode
 headline: "A game launcher for the couch, TV and Steam Deck"
@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "Heronite's console mode: a carousel of the games in progress with Control in focus between Brotato and Crash Team Racing, its store, play time and status underneath, and tabs for All, Installed, Favourites and Playing."
 og: /og/console-mode.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Built for a controller
     text: The D-pad moves, A confirms, B goes back and LB and RB switch tabs.
@@ -40,6 +40,8 @@ related:
 - Open it from the command palette (<kbd>Ctrl</kbd> <kbd>K</kbd>) or the ☰ menu.
 - Start Heronite with the `--console` option, for example in a Steam shortcut or a gaming session.
 - In **Settings → Console mode**, choose off, ask or on to open it at startup or when a controller connects.
+
+For a living room PC, connect your controller and test library navigation before launching a game. If the controller works in the menu but stops responding in the game, check the game's own controller support and button mapping. On Steam Deck, you can also [create a separate Steam shortcut](/guides/add-non-steam-games/) for each game to give it its own Steam Input layout.
 
 ## What do the controller buttons do?
 
@@ -117,6 +119,10 @@ Choose one of seven themes (**Minimal**, **Classic**, **Cinema**, **Pulse**, **A
 Export your theme to a `.heronite-theme.json` file and import it on any PC. A background picture goes inside the file. Post yours in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions). The [theme format](/docs/console-theme-format/) lists every field; all are optional.
 
 To install themes others made, or to put yours in the app for everyone, see [Console mode themes](/addons/console-themes/).
+
+## Screen saver for OLED TVs
+
+Choose a slideshow or dim the screen after 1 to 60 minutes of inactivity. The clock moves when the picture changes.
 
 ## Can I type without a keyboard?
 

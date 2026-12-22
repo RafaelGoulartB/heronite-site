@@ -1,6 +1,6 @@
 ---
-title: "Registrar tiempo de juego y estadísticas | Heronite"
-description: "Registra el tiempo de juego en PC con estadísticas por semana, mes y año, una meta anual de backlog y el resumen de tu año. Para Linux y Windows."
+title: "Cómo ver las horas jugadas en PC dentro y fuera de Steam | Heronite"
+description: "Registra el tiempo de juego de Steam, Epic, GOG y emuladores en Linux y Windows. Consulta horas por juego, sesiones, estadísticas semanales y el resumen anual."
 eyebrow: Registro de tiempo de juego
 headline: "Registra tu tiempo de juego, tus estadísticas y el resumen del año"
 lead: "Heronite registra el tiempo de juego de cada juego que inicias desde él, de cualquier tienda, en Linux y Windows. No hace falta configurar nada ni crear una cuenta."
@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "El Resumen de Estadísticas de Heronite de octubre de 2026: 32 h 56 min de tiempo jugado, una racha de 16 días y 61 sesiones, tarjetas de Travesías, Meta de 2026, Descubrimientos y Álbum, y un gráfico día a día de las horas por juego en distintos colores."
 og: /og/play-time-tracking.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Semana, mes, año
     text: Tiempo total, rachas y un gráfico día a día de cada periodo.
@@ -38,6 +38,14 @@ related:
 El tiempo de juego aparece bajo cada carátula, en los detalles del juego, en su línea de tiempo y en su página del modo consola.
 
 Heronite guarda todo en tu PC como archivos JSON planos, sin telemetría. Para hacer una copia, mira [partidas guardadas y copias de seguridad](/es/features/saves-and-backups/).
+
+## ¿Cómo ver las horas jugadas fuera de Steam?
+
+Conecta Epic o GOG en **Tiendas**. Si instalaste el juego por tu cuenta, pulsa <kbd>Ctrl</kbd> <kbd>N</kbd> y [añade el ejecutable a tu Colección](/es/features/game-library/).
+
+Abre el juego desde Heronite, juega y ciérralo normalmente. Comprueba la duración de la sesión en la cronología del juego. Para compararla con otros juegos, abre **Estadísticas** y elige el periodo completo.
+
+Heronite guarda el registro en tu PC. [Añadir el juego a Steam](/es/guides/add-non-steam-games/) crea un acceso directo sin transferir esas horas a tu perfil de Steam. El historial anterior solo se puede importar si la tienda o el lanzador de origen lo proporciona.
 
 ## ¿Dónde veo mis estadísticas de juego?
 

@@ -1,5 +1,5 @@
 ---
-title: "Lanzador de juegos para sofá, TV y Steam Deck | Heronite"
+title: "Lanzador de juegos con mando para PC y Steam Deck | Heronite"
 description: "Juega tu biblioteca desde el sofá con un mando. El modo consola tiene ocho diseños, siete temas y teclado en pantalla. Gratis en Linux y Windows."
 eyebrow: Modo consola
 headline: "Un lanzador de juegos para el sofá, la TV y la Steam Deck"
@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "El modo consola de Heronite: un carrusel de los juegos en curso con Control enfocado entre Brotato y Crash Team Racing, su tienda, tiempo de juego y estado debajo, y pestañas Todos, Instalados, Favoritos y Jugando."
 og: /og/console-mode.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Pensado para un mando
     text: La cruceta mueve, A confirma, B vuelve y LB y RB cambian de pestaña.
@@ -40,6 +40,8 @@ related:
 - Ábrelo desde la paleta de comandos (<kbd>Ctrl</kbd> <kbd>K</kbd>) o el menú ☰.
 - Inicia Heronite con la opción `--console`, por ejemplo en un acceso directo de Steam o en una sesión de juego.
 - En **Ajustes → Modo consola**, elige desactivado, preguntar o activado para abrirlo al arrancar o al conectar un mando.
+
+Si juegas en la TV, conecta el mando y prueba la navegación por la biblioteca antes de abrir un juego. Si el mando funciona en el menú y deja de responder dentro del juego, revisa la compatibilidad y la asignación de botones del propio juego. En Steam Deck también puedes [crear un acceso directo en Steam](/es/guides/add-non-steam-games/) para elegir una configuración de Steam Input por juego.
 
 ## ¿Qué hacen los botones del mando?
 
@@ -117,6 +119,10 @@ Elige uno de los siete temas (**Mínima**, **Clásico**, **Cine**, **Pulse**, **
 Exporta tu tema a un archivo `.heronite-theme.json` e impórtalo en cualquier PC. La imagen de fondo va dentro del archivo. Publica el tuyo en [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions). El [formato de los temas](/es/docs/console-theme-format/) lista todos los campos, y todos son opcionales.
 
 Para instalar temas hechos por otras personas, o poner el tuyo en la app para todo el mundo, mira [Temas del modo consola](/es/addons/console-themes/).
+
+## Salvapantallas para televisores OLED
+
+Elige una presentación de imágenes o atenúa la pantalla tras 1 a 60 minutos de inactividad. El reloj cambia de posición con cada imagen.
 
 ## ¿Puedo escribir sin teclado?
 

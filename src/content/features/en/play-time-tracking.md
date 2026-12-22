@@ -1,6 +1,6 @@
 ---
-title: "Track Play Time and Gaming Statistics | Heronite"
-description: "Track play time on PC with statistics by week, month and year, a yearly backlog goal and a gaming year in review. For Linux and Windows."
+title: "PC Playtime Tracker for Steam and Non-Steam Games | Heronite"
+description: "Track playtime across Steam, Epic, GOG, emulators and standalone PC games on Linux and Windows. See session history, weekly stats and your gaming year in review."
 eyebrow: Play time tracking
 headline: "Track play time, gaming statistics and your year in review"
 lead: "Heronite tracks play time for every game you launch from it, from any store, on Linux and Windows. It needs no setup and no account."
@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "Heronite's Statistics Overview for October 2026: 32h 56m time played, a 16-day streak and 61 sessions, cards for Journeys, Goal for 2026, Discovery and Album, and a colour-coded day-by-day chart of hours per game."
 og: /og/play-time-tracking.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Week, month, year
     text: Total time, streaks and a day-by-day chart for each period.
@@ -38,6 +38,14 @@ related:
 Play time shows under each cover, in a game's details, on its timeline and on its console mode page.
 
 Heronite saves everything on your PC as plain JSON files, with no telemetry. To back it up, see [saves and backups](/features/saves-and-backups/).
+
+## How do I track playtime for non-Steam games?
+
+Connect Epic or GOG under **Stores**. For a standalone PC game, press <kbd>Ctrl</kbd> <kbd>N</kbd> and [add the executable to your Collection](/features/game-library/).
+
+Launch the game from Heronite, play and quit normally. Check the session length on the game's timeline. To compare it with other games, open **Statistics** and select **All time**.
+
+Heronite keeps this record locally. [Adding the game to Steam](/guides/add-non-steam-games/) creates a shortcut without transferring these hours to your Steam profile. Earlier playtime from other launchers is only available when the source provides it for import.
 
 ## Where do I see my gaming statistics?
 

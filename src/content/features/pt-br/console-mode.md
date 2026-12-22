@@ -1,5 +1,5 @@
 ---
-title: "Launcher de jogos para sofá, TV e Steam Deck | Heronite"
+title: "Launcher de jogos com controle para PC e Steam Deck | Heronite"
 description: "Jogue sua biblioteca do sofá, só com controle. O modo console tem oito layouts, sete temas e teclado na tela. Grátis no Linux e no Windows."
 eyebrow: Modo console
 headline: "Um launcher de jogos para o sofá, a TV e o Steam Deck"
@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "O modo console do Heronite: um carrossel dos jogos em andamento com Control em foco entre Brotato e Crash Team Racing, a loja, o tempo de jogo e o status embaixo, e abas Todos, Instalados, Favoritos e Jogando."
 og: /og/console-mode.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Feito para controle
     text: O direcional move, A confirma, B volta e LB e RB trocam de aba.
@@ -40,6 +40,8 @@ related:
 - Abra pela paleta de comandos (<kbd>Ctrl</kbd> <kbd>K</kbd>) ou pelo menu ☰.
 - Abra o Heronite com a opção `--console`, por exemplo em um atalho da Steam ou em uma sessão de jogo.
 - Em **Configurações → Modo console**, escolha desligado, perguntar ou ligado para abrir na inicialização ou quando um controle for conectado.
+
+Para usar o PC na TV, conecte o controle e teste a navegação na biblioteca antes de abrir um jogo. Se o controle funciona no menu e para de responder dentro do jogo, confira o suporte a controle e o mapeamento no próprio jogo. No Steam Deck, você também pode [criar um atalho individual na Steam](/pt-br/guides/add-non-steam-games/) para escolher um layout do Steam Input por jogo.
 
 ## O que fazem os botões do controle?
 
@@ -117,6 +119,10 @@ Escolha um de sete temas (**Minimal**, **Clássico**, **Cinema**, **Pulse**, **F
 Exporte o seu tema para um arquivo `.heronite-theme.json` e importe em qualquer PC. A imagem de fundo vai dentro do arquivo. Poste o seu nas [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions). O [formato de tema](/pt-br/docs/console-theme-format/) lista todos os campos, e todos são opcionais.
 
 Para instalar temas que outras pessoas fizeram, ou colocar o seu no app para todo mundo, veja [Temas do modo console](/pt-br/addons/console-themes/).
+
+## Protetor de tela para TVs OLED
+
+Escolha uma apresentação de imagens ou reduza o brilho depois de 1 a 60 minutos de inatividade. O relógio muda de lugar a cada imagem.
 
 ## Dá para digitar sem teclado?
 
