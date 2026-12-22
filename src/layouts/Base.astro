@@ -1,16 +1,17 @@
 ---
-import '@fontsource/rubik/400.css';
-import '@fontsource/rubik/500.css';
+import '@fontsource/rubik/latin-500.css';
 import '@fontsource/rubik/600.css';
-import '@fontsource/rubik/700.css';
-import '@fontsource/cabin/400.css';
-import '@fontsource/cabin/500.css';
-import '@fontsource/cabin/600.css';
+import '@fontsource-variable/inter-tight';
+import '@fontsource-variable/manrope';
+import '@fontsource-variable/fraunces/standard.css';
+import '@fontsource-variable/fraunces/standard-italic.css';
+import '@fontsource/barlow-condensed/800.css';
 import '@fontsource/jetbrains-mono/400.css';
 import '@fontsource/jetbrains-mono/500.css';
-import rubikBold from '@fontsource/rubik/files/rubik-latin-700-normal.woff2?url';
-import cabinRegular from '@fontsource/cabin/files/cabin-latin-400-normal.woff2?url';
+import displayFont from '@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2?url';
+import readingFont from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 import '../styles/base.css';
+import '../styles/designs.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { analyticsToken, site } from '../data/site';
@@ -78,10 +79,23 @@ const graph = [
 ---
 
 <!doctype html>
-<html lang={info.htmlLang}>
+<html lang={info.htmlLang} data-design="fusion">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {import.meta.env.DEV && (
+      <script is:inline>
+        // Design review stays in the current tab. Production has a single, canonical design.
+        try {
+          const choice = new URLSearchParams(location.search).get('design') || sessionStorage.getItem('design');
+          if (['lookout', 'arcade', 'studio', 'orbit', 'folio', 'mosaic', 'fusion'].includes(choice)) {
+            document.documentElement.dataset.design = choice;
+            document.documentElement.classList.add('review');
+            sessionStorage.setItem('design', choice);
+          }
+        } catch {}
+      </script>
+    )}
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -94,8 +108,8 @@ const graph = [
         {alternates.en && <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, Astro.site)} />}
       </>
     )}
-    <link rel="preload" href={rubikBold} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={cabinRegular} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={readingFont} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
     <link rel="icon" type="image/png" sizes="128x128" href="/icon-small.png?v=2" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />

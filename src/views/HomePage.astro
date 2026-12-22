@@ -1,6 +1,20 @@
 ---
 import '../styles/home.css';
 import '../styles/content.css';
+import Gallery from '../components/Gallery.astro';
+import Community from '../components/Community.astro';
+import celeste from '../assets/covers/celeste.webp';
+import hades from '../assets/covers/hades.webp';
+import cyberpunk from '../assets/covers/cyberpunk.webp';
+import eldenRing from '../assets/covers/elden-ring.webp';
+import hollowKnight from '../assets/covers/hollow-knight.webp';
+import firewatch from '../assets/covers/firewatch.webp';
+import ori from '../assets/covers/ori.webp';
+import cuphead from '../assets/covers/cuphead.webp';
+import redDead from '../assets/covers/red-dead.webp';
+import noMansSky from '../assets/covers/no-mans-sky.webp';
+import stardew from '../assets/covers/stardew.webp';
+import deadCells from '../assets/covers/dead-cells.webp';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import ShotImg from '../components/ShotImg.astro';
@@ -10,6 +24,7 @@ import { getImage } from 'astro:assets';
 import wallImage from '../assets/wall.webp';
 import wall from '../data/wall.json';
 import { wallRows as wallCovers } from '../data/wall';
+import { shot } from '../lib/shots';
 import { articles, articleUrl, slugOf } from '../lib/content';
 import { latest, releases, totalDownloads, version } from '../lib/releases';
 import { downloads, site, stores } from '../data/site';
@@ -23,10 +38,27 @@ interface Props {
 const { lang } = Astro.props;
 const text = useText(lang);
 const t = text.home;
+const show = text.showcase;
+const slides = [
+  { name: 'tour-focus', icon: 'focus', label: show.views.focus, caption: t.modes.focus, alt: show.focusAlt },
+  { name: 'library-grid', icon: 'library', label: show.views.library, caption: t.modes.library, alt: show.gridAlt },
+  { name: 'console-covers', icon: 'console', label: show.views.console, caption: t.modes.console, alt: show.consoleAlt },
+  { name: 'tour-statistics', icon: 'statistics', label: show.views.statistics, caption: t.modes.statistics, alt: show.statsAlt },
+] as const;
+const posters = [
+  stardew, deadCells, hollowKnight, firewatch, celeste, hades,
+  ori, cuphead, cyberpunk, eldenRing, redDead, noMansSky,
+];
+const featured = [
+  { name: 'Ori and the Will of the Wisps', key: 'ori', cover: ori },
+  { name: 'Hades', key: 'hades', cover: hades },
+  { name: 'Celeste', key: 'celeste', cover: celeste },
+  { name: 'Firewatch', key: 'firewatch', cover: firewatch },
+];
+const recent = ['/features/game-library/', '/features/wine-and-proton/', '/guides/playstation-library/'];
 const to = (path: string) => localize(lang, path);
 
-// The cover wall: every cover comes from one image that `npm run wall` packs from the screenshots,
-// placed by its spot in that image. Each row repeats three times so it can slide by a third and loop.
+// The closing strip uses covers packed from the app's screenshots.
 const [wallAvif, wallWebp] = await Promise.all([
   getImage({ src: wallImage, format: 'avif', quality: 50 }),
   getImage({ src: wallImage, format: 'webp', quality: 70 }),
@@ -39,34 +71,40 @@ const wallRows = wallCovers.map((row) =>
   }),
 );
 
-const [guides, compare, release, downloadCount, allReleases] = await Promise.all([
+const [guides, compare, release, allReleases, downloadCount] = await Promise.all([
   articles('guides', lang),
   articles('compare', lang),
   latest(),
-  totalDownloads(),
   releases(),
+  totalDownloads(),
 ]);
+const downloadText = new Intl.NumberFormat(localeInfo[lang].htmlLang, {
+  notation: 'compact', maximumFractionDigits: 1,
+}).format(downloadCount);
+// The migration rows describe one launcher each. The direct comparison has its own link.
+const migrationPages = compare.filter((entry) => Object.hasOwn(t.switch.lines, slugOf(entry)));
+const linuxComparison = compare.find((entry) => slugOf(entry) === 'heroic-vs-lutris');
 // How busy the project is: the number of releases and the date of the latest.
 const activity = release && fill(t.maker.activity, {
   count: allReleases.length,
   date: formatDate(lang, new Date(release.date)),
 });
-const numberFormat = localeInfo[lang].htmlLang;
 const size = (name: string) => {
   const asset = release?.assets.find((a) => a.name === name);
   return asset ? `${Math.round(asset.size / 1e6)} MB` : '';
 };
 const ver = release ? version(release) : '';
-const downloadText = new Intl.NumberFormat(numberFormat, { notation: 'compact', maximumFractionDigits: 1 }).format(downloadCount);
-
-// The stores by how they get into the library: read with no login, logged in once, or run in their
-// own Wine prefix on Linux.
-// The migration rows describe one launcher each. The direct comparison has its own link.
-const migrationPages = compare.filter((entry) => Object.hasOwn(t.switch.lines, slugOf(entry)));
-const linuxComparison = compare.find((entry) => slugOf(entry) === 'heroic-vs-lutris');
-const storeGroups = [stores.slice(0, 1), stores.slice(1, 4), stores.slice(4)];
 
 // A store logo for the guides that are about one store.
+const storePages: Partial<Record<IconName, string>> = {
+  epic: '/guides/epic-games-on-linux/',
+  gog: '/guides/gog-on-linux/',
+  amazon: '/guides/amazon-games-on-linux/',
+  battlenet: '/guides/battle-net-on-linux/',
+  ea: '/guides/ea-app-ubisoft-rockstar-on-linux/',
+  ubisoft: '/guides/ea-app-ubisoft-rockstar-on-linux/',
+  rockstar: '/guides/ea-app-ubisoft-rockstar-on-linux/',
+};
 const guideIcons: Record<string, IconName> = {
   'epic-games-on-linux': 'epic',
   'gog-on-linux': 'gog',
@@ -94,13 +132,14 @@ const softwareApplication = {
   description: t.appDescription,
   url: new URL(to('/'), site.url).toString(),
   image: `${site.url}/og.png`,
+  screenshot: slides.map(({ name }) => new URL(shot(name).src, site.url).href),
   inLanguage: localeInfo[lang].htmlLang,
   applicationCategory: 'GameApplication',
   applicationSubCategory: 'Game launcher',
   operatingSystem: 'Windows 10, Windows 11, Linux',
   license: 'https://www.gnu.org/licenses/gpl-3.0.html',
   isAccessibleForFree: true,
-  downloadUrl: site.releases,
+  downloadUrl: new URL(to('/download/'), site.url).href,
   installUrl: new URL(to('/download/'), site.url).toString(),
   ...(release ? { softwareVersion: version(release), datePublished: release.date.slice(0, 10) } : {}),
   releaseNotes: `${site.url}/changelog/`,
@@ -113,85 +152,93 @@ const softwareApplication = {
 
 <Base title={t.title} description={t.description} jsonLd={[softwareApplication]}>
   <header class="hero" id="top">
-    <div class="hero-top">
-      <div class="wall" id="wall" style={wallStyle} role="img" aria-label={t.wallLabel}>
-        {wallRows.map((row, i) => (
-          <div class={`row r${i + 1}`}><div class="track">
-            {[0, 1, 2].map(() => row.map((style) => <i class="cv" style={style}></i>))}
-          </div></div>
-        ))}
+    <div class="cover-band fusion-only" aria-hidden="true" style={wallStyle}>
+      <div>
+        {wallRows.slice(0, 3).map((row) => <div>{row.map((style) => <i class="cv" style={style} />)}</div>)}
       </div>
-      <div class="wrap hero-copy">
-        <h1 class="h1" set:html={t.headlineHtml} />
-        <p class="lead">{t.lead}</p>
-        <div class="actions">
-          <a class="btn btn-primary dl-btn" id="dl-main" href={to('/download/')}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-            <span class="dl-label">{t.downloadFree}</span>
-          </a>
-          <a class="btn btn-ghost" href={to('/features/')}>{t.seeFeatures}</a>
-          <button class="btn btn-primary send-btn" type="button" hidden data-copied={t.copied}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            <span>{t.sendToPc}</span>
-          </button>
-          <p class="send-hint">{t.sendHint}</p>
-        </div>
-        <p class="hero-meta">
-          {ver && <span>v{ver}</span>}
-          <span id="dl-format" data-linux={`AppImage · ${size('Heronite-x86_64.AppImage')}`} data-windows={`${t.installer} · ${size('Heronite-Setup-x86_64.exe')}`}>{t.platforms}</span>
-          <a class="meta-rel" href="/changelog/">{fill(t.releases, { count: allReleases.length })}</a>
-          {downloadCount >= 1000 && <span>{fill(t.downloads, { count: downloadText })}</span>}
-          <a href={to('/download/')}>{t.otherDownloads}</a>
-        </p>
-      </div>
-      <button class="motion" id="motion" type="button" aria-controls="wall" aria-pressed="false" data-pause={t.pauseMotion} data-play={t.playMotion}>{t.pauseMotion}</button>
     </div>
-
-    <div class="wrap">
-      <figure class="anno">
-        <div class="pins">
-          <div class="frame">
-            <ShotImg name="collection" eager sizes="(max-width: 760px) 1px, min(1312px, calc(100vw - 48px))" alt={t.collection.alt} />
+    <div class="hero-top">
+      <div class="hero-copy">
+        <h1>
+          <span class="fusion-only">{t.fusion.headline.map(line => <span>{line} </span>)}</span>
+          {import.meta.env.DEV && <span class="design-alt">Heronite</span>}
+        </h1>
+        <p class="lead fusion-only">{t.fusion.lead}</p>
+        <p class="privacy-line fusion-only">{t.fusion.privacy}</p>
+        {import.meta.env.DEV && <>
+          <p class="lead design-alt">{t.lead}</p>
+          <p class="library-intro design-alt">{t.libraryIntro}</p>
+        </>}
+        <div class="install">
+          <div class="actions">
+            <a class="btn btn-primary dl-btn" id="dl-main" href={to('/download/')}>
+              <Icon name="linux" class="platform-linux" />
+              <Icon name="windows" class="platform-windows" />
+              <span class="dl-label">{t.downloadFree}</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            </a>
+            <a class="fusion-only other-link" href={to('/download/')}>{t.fusion.other} <span aria-hidden="true">↗</span></a>
+            <button class="btn btn-primary send-btn" type="button" hidden data-copied={t.copied}>
+              <span>{t.sendToPc}</span>
+            </button>
+            <p class="send-hint">{t.sendHint}</p>
           </div>
-          <div class="frame frame-phone">
-            <ShotImg name="console-carousel" sizes="calc(100vw - 32px)" alt={t.console.homeAlt} />
+          <div class="hero-meta">
+            <span id="dl-format" data-linux={`AppImage · ${size('Heronite-x86_64.AppImage')}`} data-windows={`${t.installer} · ${size('Heronite-Setup-x86_64.exe')}`}>{t.platforms}</span>
+            {downloadCount >= 1000 && <span class="fusion-only dl-count">{fill(t.downloads, { count: downloadText })}</span>}
+            <a class="other-mobile" href={to('/download/')}>{t.otherDownloads}</a>
+            {ver && (
+              <a class="hero-release" href="/changelog/" title={text.nav.changelog}
+                aria-label={`v${ver} — ${text.nav.changelog}`}>v{ver}</a>
+            )}
           </div>
-          <div class="callout to-right" style="--x:6.1%;--y:5.3%;--len:18px" aria-hidden="true"><span class="dot">1</span><span class="tip">{t.collection.callouts[0]}</span></div>
-          <div class="callout to-right" style="--x:12.7%;--y:26%;--len:18px" aria-hidden="true"><span class="dot">3</span><span class="tip">{t.collection.callouts[1]}</span></div>
-          <div class="callout to-down" style="--x:33.9%;--y:82.8%;--len:22px;--tx:-3.3cqw" aria-hidden="true"><span class="dot">6</span><span class="tip">{t.collection.callouts[2]}</span></div>
-          <div class="callout to-right" style="--x:44.9%;--y:60.8%;--len:10px" aria-hidden="true"><span class="dot">4</span><span class="tip">{t.collection.callouts[3]}</span></div>
-          <div class="callout to-down-end" style="--x:90.9%;--y:5.2%;--len:24px" aria-hidden="true"><span class="dot">2</span><span class="tip">{t.collection.callouts[4]}</span></div>
-          <div class="callout to-right" style="--x:80.9%;--y:62.3%;--len:8px" aria-hidden="true"><span class="dot">5</span><span class="tip">{t.collection.callouts[5]}</span></div>
         </div>
-        <figcaption class="sr-only">{t.collection.caption}</figcaption>
-        <ol class="legend" aria-label={t.collection.legendLabel}>
-          {[0, 4, 1, 3, 5, 2].map((i) => <li>{t.collection.callouts[i]}</li>)}
-        </ol>
-      </figure>
-
-      <div class="sources" role="region" aria-labelledby="h-src">
-        <h2 id="h-src">{t.sources}</h2>
-        <ul class="src-groups">
-          {storeGroups.map((group, i) => (
-            <li>
-              <ul class="src-logos">
-                {group.map((s) => <li><Icon name={s.icon} /><span>{s.name}</span></li>)}
-              </ul>
-              <p><b>{t.sourceGroups[i].label}</b> {t.sourceGroups[i].note}</p>
-            </li>
+        <a class="hero-source" href={site.repo}><Icon name="github" />{t.source}</a>
+      </div>
+      <div class="artwork" data-game="ori">
+        <div class="artwork-choices" role="group" aria-label={t.featured}>
+          {featured.map(({name, key, cover}, i) => (
+            <button type="button" aria-pressed={i === 0} aria-label={name} data-game-choice={key} style={`--cover:url("${cover.src}")`}></button>
           ))}
-          <li>
-            <ul class="src-logos"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6C2.6 9.4 2 14.5 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.4-1.4A2 2 0 0 1 9.8 16h4.4a2 2 0 0 1 1.4.6L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.5-.6-6.6-.7-7.3A4 4 0 0 0 17.3 5Z"/></svg><span>{t.emulators.title}</span></li></ul>
-            <p>{t.emulators.note}</p>
-          </li>
-        </ul>
-        <p class="src-foot"><span>{t.sourcesFoot}</span><a href={to('/features/stores/')}>{t.sourcesMore} &rarr;</a></p>
+        </div>
+        <small aria-live="polite">{t.artwork} <span>{featured[0].name}</span></small>
+      </div>
+      <div class="shelf" aria-hidden="true">
+        {posters.map((cover) => <i style={`--cover:url("${cover.src}")`}></i>)}
+      </div>
+    </div>
+    <div class="wrap product" id="tour">
+      <Gallery lang={lang} slides={slides} eager />
+      <div class="sources">
+        {[stores.slice(0, 1), stores.slice(1, 4), stores.slice(4)].map((group, i) => (
+          <div class="store-group">
+            <div>
+              {group.map((store) => <a href={to(storePages[store.icon] ?? '/features/stores/')}><Icon name={store.icon} />{store.name}</a>)}
+            </div>
+            <p class="fusion-only">{t.fusion.integrations[i]}</p>
+          </div>
+        ))}
+        <div class="store-group">
+          <div>
+            <a href={to('/guides/itch-io-games/')}>itch.io</a>
+            <a href={to('/features/emulation/')}>{t.emulators.title} ↗</a>
+          </div>
+          <p class="fusion-only">{t.fusion.integrations[3]}</p>
+        </div>
       </div>
     </div>
   </header>
 
+  <script>
+    const art = document.querySelector<HTMLElement>('.artwork')!;
+    const choices = art.querySelectorAll<HTMLButtonElement>('[data-game-choice]');
+    choices.forEach((choice) => choice.addEventListener('click', () => {
+      art.dataset.game = choice.dataset.gameChoice;
+      choices.forEach((item) => item.setAttribute('aria-pressed', String(item === choice)));
+      art.querySelector('small span')!.textContent = choice.getAttribute('aria-label');
+    }));
+  </script>
   <main id="main">
-
   <!-- ============ THE REST OF THE SETUP ============ -->
   <section class="sec" id="features" aria-labelledby="h-extras">
     <div class="wrap">
@@ -229,6 +276,25 @@ const softwareApplication = {
       </div>
     </div>
   </section>
+
+    <div class="wrap" id="community-block">
+      <Community lang={lang} />
+      <section class="news" aria-labelledby="recent">
+        <h2 id="recent">{show.news}</h2>
+        <div>
+          {recent.map((path, i) => <a href={to(path)}><h3>{show.newsItems[i]} ↗</h3><p>{show.newsText[i]}</p></a>)}
+        </div>
+        <a href="/changelog/" class="more-link">{text.nav.changelog} →</a>
+      </section>
+    </div>
+
+    {import.meta.env.DEV && (
+      <script is:inline>
+        if (document.documentElement.dataset.design !== 'fusion') {
+          document.getElementById('main').prepend(document.getElementById('community-block'));
+        }
+      </script>
+    )}
 
   <!-- ============ SWITCHING ============ -->
   <section class="sec sec-switch" id="switch" aria-labelledby="h-switch">
@@ -430,7 +496,7 @@ const softwareApplication = {
       document.querySelectorAll('.send-btn').forEach(function (send) {
         send.hidden = false;
         send.addEventListener('click', function () {
-          var url = location.href.split('#')[0];
+          var url = document.querySelector('link[rel=canonical]').href;
           if (navigator.share) navigator.share({ title: document.title, url: url }).catch(function () {});
           else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { send.querySelector('span').textContent = send.dataset.copied; });
         });
@@ -439,13 +505,15 @@ const softwareApplication = {
       var bar = document.getElementById('phone-bar'), seen = {};
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
-        bar.hidden = !!(seen.top || seen.close);
+        bar.hidden = !!(seen.top || seen.download || seen.close);
       });
       io.observe(document.getElementById('top'));
+      io.observe(document.getElementById('download'));
       io.observe(document.getElementById('close'));
       document.getElementById('dl-files').open = false;
     } else {
       var os = /win/i.test(ua) ? 'windows' : /linux|x11/i.test(ua) ? 'linux' : '';
+      if (os) root.dataset.os = os;
       if (os === 'windows') set(installer, labelWindows, fmt.dataset.windows);
       if (os === 'linux') set(appImage, labelLinux, fmt.dataset.linux);
       var card = os && document.querySelector('.os[data-os="' + os + '"]');
@@ -455,11 +523,5 @@ const softwareApplication = {
         card.parentNode.prepend(card);
       }
     }
-    var b = document.getElementById('motion'), w = document.getElementById('wall');
-    b.addEventListener('click', function () {
-      var p = w.classList.toggle('paused');
-      b.setAttribute('aria-pressed', p);
-      b.textContent = p ? b.dataset.play : b.dataset.pause;
-    });
   </script>
 </Base>

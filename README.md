@@ -6,11 +6,18 @@ The website of [Heronite](https://github.com/RafaelGoulartB/Heronite), built wit
 
 ```bash
 npm install
-npm run dev          # http://localhost:4321
+npm run dev -- --background  # http://localhost:4321
 npm run build        # static site in dist/, then the Pagefind search index
 npm run check:links  # after a build: every internal link and #anchor must resolve
 npm run preview      # serve dist/
 ```
+
+### Reviewing the redesign
+
+In development, open `/pt-br/?design=fusion` or replace `fusion` with `orbit`,
+`lookout`, `arcade`, `studio`, `folio` or `mosaic`. The choice follows internal
+navigation in the same tab. The static build has one design and no preview routes. Set the default
+on the html element in `src/layouts/Base.astro`.
 
 ## Where things are
 
@@ -22,7 +29,7 @@ npm run preview      # serve dist/
 | `src/content/features/<lang>/` | Feature pages, `/features/<file>/` |
 | `src/content/guides/<lang>/` | How-to guides, `/guides/<file>/` |
 | `src/content/compare/<lang>/` | Comparisons with other launchers, `/compare/<file>/` |
-| `src/content/addons/<lang>/` | Add-on pages (themes, console themes, metadata sources), `/addons/<file>/`; the overview at `/addons/` is `src/views/AddonsIndex.astro` |
+| `src/content/addons/<lang>/` | Add-on pages (extensions, themes, console themes, metadata sources), `/addons/<file>/`; the overview at `/addons/` is `src/views/AddonsIndex.astro` |
 | `src/content/docs/<lang>/` | The documentation, `/docs/<file>/` |
 | `src/i18n/` | The languages and every piece of interface text (`en.ts`, `pt-br.ts`, `es.ts`) |
 | `src/data/releases.json` | A saved copy of the GitHub releases, used when the build cannot reach GitHub |
