@@ -10,7 +10,7 @@ order: 4
 hero: ../../../assets/screenshots/game-settings.webp
 heroAlt: "Ajustes del juego de Control en la pestaña Compatibilidad: la versión de Proton en GE-Proton-latest con una valoración Platinum de ProtonDB, el prefijo de Wine y su carpeta, los botones Winecfg y Winetricks, y el campo del ID de umu."
 og: /og/wine-and-proton.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Versiones compartidas con Steam
     text: Pon las versiones de Proton en compatibilitytools.d para que Steam también las use.
@@ -77,6 +77,10 @@ Todo lo de abajo se puede ajustar para un juego y guardar como un **preset de in
 - umu y sus protonfixes, que son correcciones de juegos de la base de datos de umu
 - Wayland en lugar de X11 (necesita una versión de Wine con soporte para Wayland)
 - Scripts que se ejecutan antes y después del juego, y programas que corren a su lado, como trainers
+
+### ¿Cómo uso MAKO FG en Linux?
+
+Abre **Ajustes del juego → Rendimiento** y selecciona **MAKO FG** en la generación de fotogramas. Heronite lo descarga y ofrece actualizaciones. Elige un generador por juego. En **Imagen**, despliega gamescope para ajustar HDR y nitidez.
 
 ### ¿Cómo activo el frame generation de Lossless Scaling?
 
