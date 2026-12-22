@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-game-panel.webp
 heroAlt: "Heronite's console mode with ELDEN RING open: Play, Status, Favourite, Game settings and Full page in a list for the controller, over the carousel of covers."
 og: /og/steam-deck.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Install in Desktop Mode"
     text: "Download the AppImage, make it executable and log in once with a keyboard."
@@ -118,6 +118,18 @@ Button pictures follow the controller, and Heronite knows the Steam Deck's. The 
 3. Press A on an installed game to open its page, then choose **Play**.
 
 To keep one game as its own entry in Steam, use **Add to Steam** in the game's actions. To open console mode without the launch option, turn on the startup or controller options in **Settings → Console mode**. The in-game overlay (beta) needs a Wayland session with layer-shell support, so read [Console mode](/docs/console-mode/) before you rely on it.
+
+If you usually play one title, you can [add the Epic or GOG game to Steam](/guides/add-non-steam-games/) and start it directly in Gaming Mode. For Blizzard games, follow the [Battle.net setup for Steam Deck](/guides/battle-net-on-linux/).
+
+## How do I sync Epic Games cloud saves between my PC and Steam Deck?
+
+A Steam shortcut does not enable Steam Cloud. For supported Epic and GOG titles, Heronite can sync saves through the original store. This feature is in beta.
+
+1. Close the game on both devices and [back up each device's local saves](/features/saves-and-backups/) before the first sync.
+2. On the PC with your latest progress, open **Game settings → Cloud saves** in Heronite. Check the save folder, press **Sync** and wait for it to finish.
+3. On the Deck, use the same account and game edition. Sync before launching and check the chapter or date on the load screen.
+
+If the copies conflict, compare them with the last save you recognize. Avoid forcing an upload or download until you know which copy to keep.
 
 ## Which games run well on Steam Deck?
 

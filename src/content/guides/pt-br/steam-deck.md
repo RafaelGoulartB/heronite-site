@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-game-panel.webp
 heroAlt: "O modo console do Heronite com ELDEN RING aberto: Jogar, Status, Favorito, Configurações do jogo e Página completa em uma lista para o controle, sobre o carrossel de capas."
 og: /og/steam-deck.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Instale no Modo Desktop"
     text: "Baixe o AppImage, torne-o executável e faça login uma vez, com um teclado."
@@ -118,6 +118,18 @@ As imagens dos botões seguem o controle, e o Heronite conhece as do Steam Deck.
 3. Aperte A num jogo instalado para abrir a página dele e escolha **Jogar**.
 
 Para manter um jogo como entrada própria na Steam, use **Adicionar à Steam** nas ações dele. Para abrir o modo console sem a opção de inicialização, ligue as opções de inicialização ou de controle em **Configurações → Modo console**. O overlay dentro do jogo (beta) precisa de uma sessão Wayland com suporte a layer-shell, então leia [Modo console](/pt-br/docs/console-mode/) antes de contar com ele.
+
+Se você sempre joga o mesmo título, também pode [adicionar o jogo da Epic ou da GOG à Steam](/pt-br/guides/add-non-steam-games/) e abri-lo direto no Modo Jogo. Para os jogos da Blizzard, siga o [guia da Battle.net no Steam Deck](/pt-br/guides/battle-net-on-linux/).
+
+## Como continuar no Steam Deck um jogo da Epic que comecei no PC?
+
+O atalho na Steam não ativa a Nuvem Steam. Para jogos compatíveis da Epic e da GOG, o Heronite oferece sincronização pela loja de origem, ainda em beta.
+
+1. Feche o jogo nos dois aparelhos e [faça backup dos saves locais](/pt-br/features/saves-and-backups/) antes de sincronizar pela primeira vez.
+2. No PC com o progresso mais recente, abra **Configurações do jogo → Saves na nuvem** no Heronite. Confira a pasta do jogo, clique em **Sincronizar** e aguarde a conclusão.
+3. No Deck, use a mesma conta e edição do jogo. Sincronize antes de jogar e confira o capítulo ou a data da partida na tela de carregamento.
+
+Se aparecer um conflito, compare os arquivos com o último save que você reconhece. Evite forçar o envio ou o download até ter certeza de qual cópia quer manter.
 
 ## Quais jogos rodam bem no Steam Deck?
 

@@ -1,6 +1,6 @@
 ---
-title: "Battle.net en Linux: instálalo con Wine y Proton"
-description: "Instala Battle.net en Linux con un solo botón: Heronite prepara Wine, inicias sesión y los juegos de Blizzard que instales aparecen en tu biblioteca."
+title: "Battle.net en Linux y Steam Deck: instalación con Proton"
+description: "Instala la versión de Windows de Battle.net en Linux con Wine y Proton, aprovecha una instalación existente y abre juegos de Blizzard en tu Steam Deck."
 eyebrow: Guía de Linux
 headline: "Cómo instalar Battle.net en Linux"
 lead: "Blizzard no tiene versión para Linux, así que Heronite instala el Battle.net de Windows con Wine desde su página Tiendas, sin configurar nada a mano."
@@ -10,7 +10,7 @@ order: 4
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "La Colección de Heronite con un juego abierto: su portada, el botón Jugar y un recuadro En Linux con la valoración de ProtonDB y el estado del anticheat. Los juegos instalados en Battle.net también aparecen aquí."
 og: /og/battle-net-on-linux.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Un botón para instalarlo"
     text: "Heronite descarga Proton si hace falta y luego el instalador oficial."
@@ -74,6 +74,16 @@ Heronite busca o descarga un Proton y luego el instalador oficial. Crea el prefi
 Antes de instalar un juego grande, mira la fila **En Linux** en los detalles del juego. Muestra la valoración de [ProtonDB](https://www.protondb.com) y el estado de anti-cheat de [Are We Anti-Cheat Yet?](https://areweanticheatyet.com).
 
 Si falta un juego instalado en tu biblioteca, haz clic en **Actualizar** bajo **Instalados** en la página de Battle.net. Un juego que no has instalado muestra **Instalar con Battle.net**, que abre la app de la tienda.
+
+Para ajustar un juego de Blizzard en Linux, abre sus ajustes en la Colección. **Inicio**, **Rendimiento** y **GPU** se aplican a ese juego. Así puedes limitar los FPS sin afectar al resto de títulos de Battle.net. Consulta las [opciones gráficas por juego](/es/features/wine-and-proton/).
+
+## ¿Cómo instalar Battle.net en Steam Deck?
+
+1. En el modo escritorio, [instala el AppImage de Heronite](/es/guides/steam-deck/). Abre **Tiendas → Battle.net → Instalar Battle.net**. Si ya tienes Battle.net en un prefijo de Wine, elige **Usar una instalación existente** y selecciona esa carpeta.
+2. Inicia sesión en Blizzard, instala el juego desde Battle.net y ábrelo una vez en el modo escritorio. Completa aquí los pasos de inicio de sesión y las actualizaciones.
+3. Añade el AppImage a Steam con `--console` en los parámetros de lanzamiento. Vuelve al Modo Juego, abre Heronite y elige el juego de Blizzard en tu biblioteca.
+
+Si Battle.net abre pero el juego se cierra, comprueba su compatibilidad con Proton y las restricciones del sistema antitrampas antes de reinstalar la tienda.
 
 ## Cambia la versión de Proton de Battle.net
 

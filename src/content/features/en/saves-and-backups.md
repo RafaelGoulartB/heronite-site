@@ -10,7 +10,7 @@ order: 7
 hero: ../../../assets/screenshots/backups.webp
 heroAlt: "Heronite's Backups settings: the backup folder, how often (once a week), how many backups are kept, a Back up now button, toggles for what goes in a backup and a list of earlier backups to restore."
 og: /og/saves-and-backups.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Undo a restore
     text: Heronite keeps what a restore replaced, so Undo puts it back.
@@ -41,6 +41,12 @@ related:
 2. In **Settings → Saves**, choose where backups go and how many full backups to keep per game.
 
 On Linux, Heronite looks for Ludusavi on `PATH`, `/usr/bin`, `/usr/local/bin` and `~/.local/bin`. Ludusavi updates its list of games once a day. More in [Backups and saves](/docs/backups-and-saves/).
+
+## How do I check my Ludusavi backup before moving to a new PC?
+
+Launch the game from Heronite, save your progress and quit. Open **Saves** on the game's page and check that the latest backup matches the session you just finished. Before wiping the PC, copy the folder listed in **Settings → Saves** to another drive and check the files.
+
+If you only find artwork and play history, check which folder you copied. **Settings → Backups** covers the Collection. Ludusavi stores each game's progress separately. If Heronite can't find Ludusavi on Linux, [check the installation method and program path](/docs/backups-and-saves/).
 
 ## How do I restore a game save?
 

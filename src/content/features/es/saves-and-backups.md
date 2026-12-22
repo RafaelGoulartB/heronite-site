@@ -10,7 +10,7 @@ order: 7
 hero: ../../../assets/screenshots/backups.webp
 heroAlt: "Los ajustes de Copias de Heronite: la carpeta de copias, cada cuánto se hacen (una vez a la semana), cuántas se conservan, un botón Copiar ahora, interruptores para lo que entra en una copia y una lista de copias anteriores para restaurar."
 og: /og/saves-and-backups.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Deshaz una restauración
     text: Heronite conserva lo que reemplazó una restauración, y Deshacer lo devuelve.
@@ -41,6 +41,12 @@ related:
 2. En **Ajustes → Guardados**, elige dónde van las copias y cuántas copias completas conservar por juego.
 
 En Linux, Heronite busca Ludusavi en el `PATH`, en `/usr/bin`, `/usr/local/bin` y `~/.local/bin`. Ludusavi actualiza su lista de juegos una vez al día. Más en [Copias y guardados](/es/docs/backups-and-saves/).
+
+## ¿Cómo compruebo la copia de Ludusavi antes de cambiar de PC?
+
+Abre el juego desde Heronite, guarda la partida y cierra el juego. Abre **Guardados** en la página del juego y comprueba que la copia más reciente corresponde a la sesión que acabas de terminar. Antes de formatear el PC, copia la carpeta de **Ajustes → Guardados** en otro disco y verifica los archivos.
+
+Si solo encuentras carátulas e historial, revisa qué carpeta copiaste. **Ajustes → Copias** se ocupa de la Colección. Ludusavi guarda el progreso de cada juego por separado. Si Heronite no encuentra Ludusavi en Linux, [comprueba el método de instalación y la ruta del programa](/es/docs/backups-and-saves/).
 
 ## ¿Cómo restauro una partida guardada?
 

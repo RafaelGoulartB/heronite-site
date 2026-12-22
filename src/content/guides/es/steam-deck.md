@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-game-panel.webp
 heroAlt: "El modo consola de Heronite con ELDEN RING abierto: Jugar, Estado, Favorito, Ajustes del juego y Página completa en una lista para el mando, sobre el carrusel de portadas."
 og: /og/steam-deck.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Instálalo en el modo escritorio"
     text: "Descarga el AppImage, hazlo ejecutable e inicia sesión una vez con un teclado."
@@ -118,6 +118,18 @@ Las imágenes de los botones siguen al mando, y Heronite conoce las de la Steam 
 3. Pulsa A en un juego instalado para abrir su página y elige **Jugar**.
 
 Para tener un juego como entrada propia en Steam, elige **Añadir a Steam** en las acciones del juego. Para abrir el modo consola sin la opción de lanzamiento, activa las opciones de inicio o de mando en **Ajustes → Modo consola**. El overlay dentro del juego (beta) necesita una sesión Wayland con soporte de layer-shell, así que lee [Modo consola](/es/docs/console-mode/) antes de depender de él.
+
+Si sueles jugar al mismo título, puedes [añadir el juego de Epic o GOG a Steam](/es/guides/add-non-steam-games/) para abrirlo directamente en el Modo Juego. Para los juegos de Blizzard, sigue la [guía de Battle.net en Steam Deck](/es/guides/battle-net-on-linux/).
+
+## ¿Cómo sincronizo las partidas de Epic Games entre mi PC y Steam Deck?
+
+Un acceso directo de Steam no activa Steam Cloud. En los juegos compatibles de Epic y GOG, Heronite permite sincronizar las partidas en la nube de la tienda original. Esta función está en beta.
+
+1. Cierra el juego en ambos dispositivos y [haz una copia de las partidas locales](/es/features/saves-and-backups/) de cada uno antes de la primera sincronización.
+2. En el PC con la partida más reciente, abre **Ajustes del juego → Guardados en la nube** en Heronite. Comprueba la carpeta, pulsa **Sincronizar** y espera a que termine.
+3. En la Deck, usa la misma cuenta y edición del juego. Sincroniza antes de jugar y comprueba el capítulo o la fecha en la pantalla de carga.
+
+Si hay un conflicto, compara los archivos con la última partida que reconozcas. Evita forzar una subida o descarga hasta saber qué copia quieres conservar.
 
 ## ¿Qué juegos funcionan bien en Steam Deck?
 

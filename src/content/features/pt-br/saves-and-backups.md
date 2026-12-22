@@ -10,7 +10,7 @@ order: 7
 hero: ../../../assets/screenshots/backups.webp
 heroAlt: "As configurações de Backups do Heronite: a pasta de backup, a frequência (uma vez por semana), quantos backups são mantidos, um botão Fazer backup agora, opções do que entra em um backup e uma lista de backups anteriores para restaurar."
 og: /og/saves-and-backups.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Desfaça uma restauração
     text: O Heronite guarda o que a restauração substituiu, e Desfazer devolve.
@@ -41,6 +41,12 @@ O [Ludusavi](https://github.com/mtkennerly/ludusavi) é um programa gratuito que
 2. Em **Configurações → Saves**, escolha para onde vão os backups e quantos backups completos manter para cada jogo.
 
 No Linux, o Heronite procura o Ludusavi no `PATH`, em `/usr/bin`, `/usr/local/bin` e `~/.local/bin`. O Ludusavi atualiza a lista de jogos uma vez por dia. Mais em [Backups e saves](/pt-br/docs/backups-and-saves/).
+
+## Como conferir se o Ludusavi fez backup antes de trocar de PC?
+
+Abra o jogo pelo Heronite, salve a partida e feche o jogo. Na página do jogo, abra **Saves** e confira se o backup mais recente corresponde à sessão que acabou de terminar. Antes de formatar o PC, copie a pasta de **Configurações → Saves** para outro disco e verifique os arquivos.
+
+Se só encontrar capas e histórico, confira se copiou a pasta certa. **Configurações → Backups** cuida da Coleção. O Ludusavi guarda o progresso de cada jogo separadamente. No Linux, se o Heronite não encontrar o Ludusavi, [confira o formato de instalação e o caminho do programa](/pt-br/docs/backups-and-saves/).
 
 ## Como restaurar o save de um jogo?
 
