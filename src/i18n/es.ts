@@ -24,7 +24,7 @@ const es: Dict = {
     topLabel: 'Heronite, volver arriba',
   },
   footer: {
-    about: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows. En inglés, portugués (Brasil), español y alemán.',
+    about: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows. En inglés, portugués (Brasil), español, alemán, francés, chino simplificado, ruso, turco y polaco.',
     features: 'Funciones',
     addons: 'Complementos',
     guides: 'Guías',

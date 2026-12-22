@@ -24,7 +24,7 @@ const ptBr: Dict = {
     topLabel: 'Heronite, voltar ao topo',
   },
   footer: {
-    about: 'Um launcher de jogos grátis e open source para Linux e Windows. Em inglês, português (Brasil), espanhol e alemão.',
+    about: 'Um launcher de jogos grátis e open source para Linux e Windows. Em inglês, português (Brasil), espanhol, alemão, francês, chinês simplificado, russo, turco e polonês.',
     features: 'Recursos',
     addons: 'Add-ons',
     guides: 'Guias',

@@ -26,7 +26,7 @@ const en = {
     topLabel: 'Heronite, back to top',
   },
   footer: {
-    about: 'A free, open source game launcher for Linux and Windows. In English, Portuguese (Brazil), Spanish and German.',
+    about: 'A free, open source game launcher for Linux and Windows. In English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish and Polish.',
     features: 'Features',
     addons: 'Add-ons',
     guides: 'Guides',
