@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/theme-frosted-glass.webp
 heroAlt: "Heronite with the Frosted Glass theme: covers on the left and THE FINALS open with a large banner, its logo, an apricot Play button and frosted panels for the overview and the details."
 og: /og/desktop-themes.jpg
-updated: 2026-11-28
+updated: 2026-12-22
 highlights:
   - title: Three ways to install
     text: From Heronite's list, from a file or from a public repository.
@@ -24,7 +24,7 @@ faq:
   - q: Can a desktop theme change console mode?
     a: No. Console mode has its own themes, made in Settings. See [Console mode themes](/addons/console-themes/).
   - q: How do I go back to Heronite's own look?
-    a: Open ☰ → Themes and choose **Use default theme**. Removing a theme also brings Heronite's own look back.
+    a: Open ☰ → Add-ons → Themes and choose **Use default theme**. Removing a theme also brings Heronite's own look back.
   - q: What if a theme makes Heronite close?
     a: Heronite turns that theme off on the next start, so you are never locked out. Safe mode starts with desktop themes off.
   - q: Does a theme work on Linux and Windows?
@@ -37,7 +37,7 @@ related:
 
 ## How do I install a desktop theme?
 
-Open the ☰ menu and choose **Themes**. There are three ways in:
+Open **☰ → Add-ons → Themes**. There are three ways in:
 
 - **Get more themes** lists the themes in Heronite's list, with a preview of each. These passed a review, and Heronite checks each package against the list before it installs.
 - **Install from a file…** takes a `.heronite-theme` file someone sent you.
@@ -98,7 +98,7 @@ heronite-rs theme new my-theme --name "My Theme" --author "Your name"
 heronite-rs --theme-dev my-theme
 ```
 
-Each time you save a file in `my-theme/`, the window updates. You can also link the folder from **☰ → Themes → Link folder…**. On Flatpak, write `flatpak run app.heronite.Heronite` in place of `heronite-rs`.
+Each time you save a file in `my-theme/`, the window updates. You can also link the folder from **☰ → Add-ons → Themes → Link folder…**. On Flatpak, write `flatpak run app.heronite.Heronite` in place of `heronite-rs`.
 
 Colours go in `theme.toml`:
 

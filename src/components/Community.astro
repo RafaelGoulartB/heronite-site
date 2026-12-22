@@ -1,0 +1,85 @@
+---
+import Gallery from './Gallery.astro';
+import { localize, useText, type Locale } from '../i18n';
+import { site } from '../data/site';
+
+interface Props { lang: Locale; index?: boolean }
+const { lang, index = false } = Astro.props;
+const { showcase: t, addons } = useText(lang);
+const to = (path: string) => localize(lang, path);
+const themes = [
+  { id: 'frosted-glass', label: 'Frosted Glass', name: 'theme-frosted-glass' },
+  { id: 'bento-grid', label: 'Bento Grid', name: 'theme-bento-grid' },
+  { id: 'dusk-shelves', label: 'Dusk Shelves', name: 'console-theme-dusk-shelves' },
+].map((item) => ({ ...item, alt: item.label + ' · ' + addons.official[item.id].text }));
+const extensions = [
+  { name: 'Custom Importer', author: 'TIGamingTV', href: 'https://github.com/TIGamingTV/HeroniteCustomImporter', icon: 'M3 6h7l2 2h9v12H3zM12 10v7m-3-3 3 3 3-3' },
+  { name: 'Import PA Achievements', author: 'Gameil', href: 'https://github.com/Gameil7/heronite-addons-repo/tree/main/import-pa-achievements', icon: 'M7 4h10v6a5 5 0 0 1-10 0zM7 6H3v2q0 4 4 4m10-6h4v2q0 4-4 4m-5 3v5m-4 0h8' },
+  { name: 'PlayStation Library', author: 'Heronite', href: to('/guides/playstation-library/'), icon: 'M5 6h14l3 13h-3l-4-4H9l-4 4H2zM7 9v4m-2-2h4m6 1h.1m2-2h.1' },
+  { name: 'PC Check', author: 'Heronite', href: site.officialAddons + '/tree/main/extensions/pc-check', icon: 'M3 4h18v13H3zM12 17v4m-4 0h8M8 10l3 3 5-5' },
+];
+---
+<section id="community" aria-labelledby="community-title" class:list={['community', { index }]}>
+  <div class="community-head">
+    <h2 id="community-title">{t.headline}</h2>
+    <p>{t.intro}</p>
+  </div>
+  <div class="community-grid">
+    <div class="themes">
+      <Gallery lang={lang} slides={themes} thumbnails />
+      <div class="theme-links">
+        <small>{t.by} Heronite</small>
+        <a href={to('/addons/desktop-themes/')}>{addons.kinds.desktop} ↗</a>
+        <a href={to('/addons/console-themes/')}>{addons.kinds.console} ↗</a>
+      </div>
+    </div>
+    <div class="extensions">
+      <h3>{t.ext}</h3>
+      {extensions.map((ext, i) => (
+        <a href={ext.href}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={ext.icon}/></svg>
+          <span><strong>{ext.name}</strong> <small>{t.by} {ext.author}</small><span>{t.extensions[i]}</span></span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      ))}
+      <a class="more-link" href={to('/addons/extensions/')}>{t.instructions} →</a>
+    </div>
+  </div>
+  <div class="community-actions">
+    {!index && <a class="btn btn-primary" href={to('/addons/')}>{t.all} →</a>}
+    <a class="more-link" href={to('/addons/make-and-share/')}>{t.share} ↗</a>
+  </div>
+</section>
+
+<style>
+  .community{margin:72px 0 0;padding-top:56px;border-top:1px solid var(--line)}
+  .community.index{margin:0 0 80px}
+  .community-head{display:flex;gap:24px 60px;align-items:center;justify-content:space-between;margin-bottom:38px}
+  h2{font:650 clamp(32px,3.35vw,48px)/1.06 var(--head);letter-spacing:-.027em;max-width:23ch}
+  .community-head>p{color:var(--soft);max-width:48ch;font-size:16px}
+  .community-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(350px,1fr);gap:5%}
+  .themes{min-width:0}
+  .themes :global(.gallery-frame){aspect-ratio:1.6}
+  .themes :global(.gallery-frame img){object-fit:cover;height:100%;object-position:top}
+  .themes :global([data-slide]){height:100%}
+  .theme-links,.community-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px}
+  .theme-links{align-items:center}
+  .theme-links a,.extensions a{text-decoration:none}
+  .theme-links a{color:var(--soft);font-size:14px}
+  a:hover strong,.theme-links a:hover{color:var(--accent)}
+  h3{font-size:24px;padding:5px 0 15px}
+  .extensions>a:not(.more-link){display:grid;grid-template-columns:28px 1fr 14px;gap:15px;padding:16px 0;border-top:1px solid var(--line)}
+  .extensions svg{color:var(--soft);margin-top:3px}
+  strong{font:650 17px/1.4 var(--head)}
+  small{font-size:13px;color:var(--muted)}
+  .extensions a span span{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+  .community-actions{margin-top:28px;align-items:center;gap:24px}
+  .community-actions .more-link{margin:0}
+  .community-actions .btn{border-radius:var(--r)}
+  @media(max-width:960px){
+    .community{margin-top:64px;padding-top:32px}
+    .community-grid,.community-head{display:grid;grid-template-columns:1fr;gap:24px}
+    .community-head>p{max-width:65ch}
+    .community-actions{gap:10px}
+  }
+</style>

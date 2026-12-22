@@ -1,6 +1,7 @@
 ---
 // The add-ons overview: the kinds of add-on, the ones Heronite makes, how installing works and why it is safe.
 import '../styles/content.css';
+import Community from '../components/Community.astro';
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ArticleCard from '../components/ArticleCard.astro';
@@ -28,6 +29,7 @@ const official = [
   { id: 'frosted-glass', name: 'Frosted Glass', kind: 'desktop', page: 'desktop-themes', image: shot('theme-frosted-glass') },
   { id: 'green-arc', name: 'Green Arc', kind: 'console', page: 'console-themes', image: shot('console-theme-green-arc') },
   { id: 'dusk-shelves', name: 'Dusk Shelves', kind: 'console', page: 'console-themes', image: shot('console-theme-dusk-shelves') },
+  { id: 'playstation-store', name: 'PlayStation Store', kind: 'metadata', page: 'metadata-sources' },
   { id: 'wikipedia', name: 'Wikipedia', kind: 'metadata', page: 'metadata-sources' },
   { id: 'vndb', name: 'VNDB', kind: 'metadata', page: 'metadata-sources' },
   { id: 'dlsite', name: 'DLsite', kind: 'metadata', page: 'metadata-sources' },
@@ -52,10 +54,11 @@ const jsonLd = [
       <div class="wrap">
         <Breadcrumbs items={[{ label: text.article.sections.addons, href: localize(lang, '/addons/') }]} />
         <h1 class="h1">{plain(index.headline)}</h1>
-        <p class="lead">{index.lead}</p>
+        <p class="lead">{index.description}</p>
       </div>
     </header>
     <div class="wrap index-body">
+      <Community lang={lang} index />
       <section class="index-group" aria-labelledby="g-kinds">
         <h2 id="g-kinds">{t.kindsTitle} <span class="fine">· {t.kindsIntro}</span></h2>
         <ul class="cards">

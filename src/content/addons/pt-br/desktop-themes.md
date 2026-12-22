@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/theme-frosted-glass.webp
 heroAlt: "O Heronite com o tema Frosted Glass: capas à esquerda e THE FINALS aberto com um banner grande, o logo, um botão Jogar damasco e painéis foscos para a visão geral e os detalhes."
 og: /og/desktop-themes.jpg
-updated: 2026-11-28
+updated: 2026-12-22
 highlights:
   - title: Três jeitos de instalar
     text: Pela lista do Heronite, de um arquivo ou de um repositório público.
@@ -24,7 +24,7 @@ faq:
   - q: Um tema de desktop muda o modo console?
     a: Não. O modo console tem temas próprios, feitos nas Configurações. Veja [Temas do modo console](/addons/console-themes/).
   - q: Como volto ao visual do próprio Heronite?
-    a: Abra ☰ → Temas e escolha **Usar tema padrão**. Remover o tema em uso também traz de volta o visual do Heronite.
+    a: Abra ☰ → Complementos → Temas e escolha **Usar tema padrão**. Remover o tema em uso também traz de volta o visual do Heronite.
   - q: E se um tema fizer o Heronite fechar?
     a: O Heronite desliga esse tema na próxima vez que abrir, então você nunca fica preso. O modo de segurança abre com os temas de desktop desligados.
   - q: Um tema funciona no Linux e no Windows?
@@ -37,7 +37,7 @@ related:
 
 ## Como instalo um tema de desktop?
 
-Abra o menu ☰ e escolha **Temas**. Há três caminhos:
+Abra **☰ → Complementos → Temas**. Há três caminhos:
 
 - **Obter mais temas** mostra os temas da lista do Heronite, com uma prévia de cada um. Eles passaram por revisão, e o Heronite confere cada pacote com a lista antes de instalar.
 - **Instalar de um arquivo…** recebe um arquivo `.heronite-theme` que alguém te mandou.
@@ -98,7 +98,7 @@ heronite-rs theme new meu-tema --name "Meu Tema" --author "Seu nome"
 heronite-rs --theme-dev meu-tema
 ```
 
-Cada vez que você salva um arquivo em `meu-tema/`, a janela atualiza. Você também pode vincular a pasta em **☰ → Temas → Vincular pasta…**. No Flatpak, escreva `flatpak run app.heronite.Heronite` no lugar de `heronite-rs`.
+Cada vez que você salva um arquivo em `meu-tema/`, a janela atualiza. Você também pode vincular a pasta em **☰ → Complementos → Temas → Vincular pasta…**. No Flatpak, escreva `flatpak run app.heronite.Heronite` no lugar de `heronite-rs`.
 
 As cores ficam no `theme.toml`:
 

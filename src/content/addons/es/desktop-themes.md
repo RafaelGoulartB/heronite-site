@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/theme-frosted-glass.webp
 heroAlt: "Heronite con el tema Frosted Glass: portadas a la izquierda y THE FINALS abierto con un banner grande, su logo, un botón Jugar albaricoque y paneles esmerilados para la descripción y los detalles."
 og: /og/desktop-themes.jpg
-updated: 2026-11-28
+updated: 2026-12-22
 highlights:
   - title: Tres formas de instalar
     text: Desde la lista de Heronite, desde un archivo o desde un repositorio público.
@@ -24,7 +24,7 @@ faq:
   - q: ¿Un tema de escritorio cambia el modo consola?
     a: No. El modo consola tiene sus propios temas, que se crean en Ajustes. Mira [Temas del modo consola](/addons/console-themes/).
   - q: ¿Cómo vuelvo al aspecto propio de Heronite?
-    a: Abre ☰ → Temas y elige **Usar tema predeterminado**. Quitar el tema en uso también devuelve el aspecto de Heronite.
+    a: Abre ☰ → Complementos → Temas y elige **Usar tema predeterminado**. Quitar el tema en uso también devuelve el aspecto de Heronite.
   - q: ¿Y si un tema hace que Heronite se cierre?
     a: Heronite desactiva ese tema la próxima vez que se inicia, así que nunca te quedas bloqueado. El modo seguro arranca con los temas de escritorio desactivados.
   - q: ¿Un tema funciona en Linux y Windows?
@@ -37,7 +37,7 @@ related:
 
 ## ¿Cómo instalo un tema de escritorio?
 
-Abre el menú ☰ y elige **Temas**. Hay tres caminos:
+Abre **☰ → Complementos → Temas**. Hay tres caminos:
 
 - **Obtener más temas** muestra los temas de la lista de Heronite, con una vista previa de cada uno. Pasaron una revisión, y Heronite compara cada paquete con la lista antes de instalarlo.
 - **Instalar desde un archivo…** acepta un archivo `.heronite-theme` que alguien te pasó.
@@ -98,7 +98,7 @@ heronite-rs theme new mi-tema --name "Mi Tema" --author "Tu nombre"
 heronite-rs --theme-dev mi-tema
 ```
 
-Cada vez que guardas un archivo en `mi-tema/`, la ventana se actualiza. También puedes vincular la carpeta desde **☰ → Temas → Vincular carpeta…**. En Flatpak, escribe `flatpak run app.heronite.Heronite` en lugar de `heronite-rs`.
+Cada vez que guardas un archivo en `mi-tema/`, la ventana se actualiza. También puedes vincular la carpeta desde **☰ → Complementos → Temas → Vincular carpeta…**. En Flatpak, escribe `flatpak run app.heronite.Heronite` en lugar de `heronite-rs`.
 
 Los colores van en `theme.toml`:
 

@@ -134,11 +134,11 @@ const es: Dict = {
       lead: 'Comparativas honestas con los lanzadores que usas hoy, incluso cuando otro es la mejor opción.',
     },
     addons: {
-      title: 'Complementos de Heronite: temas y fuentes de metadatos',
-      description: 'Temas de escritorio, temas del modo consola y fuentes de metadatos para Heronite. Instálalos desde la app, un archivo o un repositorio, o crea el tuyo.',
+      title: 'Complementos de Heronite: temas, extensiones y metadatos',
+      description: 'Explora extensiones, temas de escritorio y consola y fuentes de metadatos de Heronite. Importa logros de Playnite, comprueba requisitos y publica tu complemento.',
       eyebrow: 'Complementos',
       headline: '*Complementos* de Heronite',
-      lead: 'Temas para el escritorio y para el modo consola, y fuentes de metadatos para los sitios donde están tus juegos. Cada uno vive en el repositorio de su autor y se instala desde la app.',
+      lead: 'Cambia el diseño de tu biblioteca, importa logros o elige un vídeo de inicio. Abre ☰ → Complementos en Heronite.',
     },
   },
   addons: {
@@ -156,6 +156,7 @@ const es: Dict = {
       'dusk-shelves': { text: 'Estantes de portadas sobre el arte de cada juego, en ámbar y ciruela. Un paquete pequeño y completo para empezar.' },
       wikipedia: { text: 'Los primeros párrafos del artículo del juego en Wikipedia, en tu idioma cuando existe.' },
       vndb: { text: 'The Visual Novel Database, para novelas visuales y títulos japoneses.' },
+      'playstation-store': { text: 'Carátulas, logos, fondos y detalles de juegos de PS4 y PS5.' },
       dlsite: { text: 'Juegos doujin e indie, encontrados por su código de producto de DLsite.' },
     } as Record<string, { text: string }>,
     installTitle: 'Cómo se instalan',
@@ -189,6 +190,46 @@ const es: Dict = {
         a: 'Sí. Cuando la lista tiene una versión más nueva, Heronite lo avisa y ofrece la actualización. Un tema conserva la variante y las opciones que elegiste, y una fuente conserva sus ajustes y su lugar.',
       },
     ],
+  },
+  showcase: {
+    "views": {
+      "focus": "Foco",
+      "library": "Biblioteca",
+      "console": "Modo consola",
+      "statistics": "Estadísticas"
+    },
+    "focusAlt": "El modo Foco de Heronite pasa de Ori and the Will of the Wisps a Firewatch y Hades. La portada, el fondo y los detalles cambian con cada selección.",
+    "gridAlt": "Biblioteca de Heronite con portadas de Celeste, Control y Cuphead. La cuadrícula se desplaza hasta Hades y abre sus detalles.",
+    "consoleAlt": "Modo consola de Heronite recorriendo las portadas de Cuphead, Cyberpunk 2077, Dead Cells y Destiny 2.",
+    "statsAlt": "Estadísticas de Heronite con horas de juego por día y los juegos más jugados.",
+    "pause": "Pausar presentación",
+    "resume": "Reanudar presentación",
+    "zoom": "Ampliar vista previa",
+    "close": "Cerrar",
+    "headline": "Temas y extensiones de la comunidad",
+    "intro": "Abre Complementos en el menú de Heronite para instalar temas, importar logros o añadir tiendas.",
+    "all": "Ver todos los complementos",
+    "share": "Publica el tuyo",
+    "ext": "Extensiones",
+    "instructions": "Cómo instalar extensiones",
+    "by": "por",
+    "extensions": [
+      "Mueve un juego descargado a tu biblioteca con su carátula.",
+      "Importa logros desde un CSV de PlayniteAchievements.",
+      "Consulta tus horas y trofeos de PS4 y PS5 junto a los juegos de PC.",
+      "Compara tu equipo con los requisitos del juego en Steam."
+    ],
+    "news": "Novedades de Heronite",
+    "newsItems": [
+      "Añade juegos antes de instalarlos",
+      "Ajusta los gráficos por juego en Linux",
+      "Consulta tus trofeos de PS4 y PS5"
+    ],
+    "newsText": [
+      "Solo necesitas el nombre para añadir un juego a Pendiente.",
+      "Elige MAKO FG o Lossless Scaling y ajusta gamescope, HDR y nitidez.",
+      "PlayStation Library trae el historial de tu consola al PC en modo de solo lectura."
+    ]
   },
   home: {
     title: 'Heronite: lanzador de juegos gratis para Linux y Windows',

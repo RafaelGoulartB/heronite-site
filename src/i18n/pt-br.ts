@@ -6,7 +6,7 @@ const ptBr: Dict = {
   },
   nav: {
     features: 'Recursos',
-    addons: 'Add-ons',
+    addons: 'Complementos',
     guides: 'Guias',
     compare: 'Comparar',
     docs: 'Docs',
@@ -26,7 +26,7 @@ const ptBr: Dict = {
   footer: {
     about: 'Um launcher de jogos grátis e open source para Linux e Windows. Em inglês, português (Brasil), espanhol, alemão, francês, chinês simplificado, russo, turco e polonês.',
     features: 'Recursos',
-    addons: 'Add-ons',
+    addons: 'Complementos',
     guides: 'Guias',
     compare: 'Comparar',
     docs: 'Docs',
@@ -67,8 +67,8 @@ const ptBr: Dict = {
     signed: 'Assinado com minisign',
   },
   article: {
-    sections: { features: 'Recursos', guides: 'Guias', compare: 'Comparar', addons: 'Add-ons' },
-    labels: { features: 'Recurso', guides: 'Guia', compare: 'Comparação', addons: 'Add-ons', docs: 'Docs', page: 'Download' },
+    sections: { features: 'Recursos', guides: 'Guias', compare: 'Comparar', addons: 'Complementos' },
+    labels: { features: 'Recurso', guides: 'Guia', compare: 'Comparação', addons: 'Complementos', docs: 'Docs', page: 'Download' },
     downloadFree: 'Baixar grátis',
     readDetails: 'Ver os detalhes',
     readGuide: 'Ler o guia',
@@ -134,11 +134,11 @@ const ptBr: Dict = {
       lead: 'Comparações honestas com os launchers que você usa hoje, inclusive quando outro é a melhor escolha.',
     },
     addons: {
-      title: 'Add-ons do Heronite: temas e fontes de metadados',
-      description: 'Temas de desktop, temas do modo console e fontes de metadados para o Heronite. Instale pelo app, de um arquivo ou de um repositório, ou crie o seu.',
+      title: 'Complementos do Heronite: temas, extensões e metadados',
+      description: 'Explore extensões, temas de desktop e console e fontes de metadados do Heronite. Importe conquistas do Playnite, confira requisitos de PC e crie seu complemento.',
       eyebrow: 'Add-ons',
-      headline: '*Add-ons* do Heronite',
-      lead: 'Temas para o desktop e para o modo console, e fontes de metadados para os sites onde estão os seus jogos. Cada um fica no repositório de quem fez e se instala pelo app.',
+      headline: '*Complementos* do Heronite',
+      lead: 'Troque o visual da biblioteca, importe conquistas ou escolha um vídeo de abertura. Acesse ☰ → Complementos no Heronite.',
     },
   },
   addons: {
@@ -156,6 +156,7 @@ const ptBr: Dict = {
       'dusk-shelves': { text: 'Prateleiras de capas sobre a arte de cada jogo, em âmbar e ameixa. Um pacote pequeno e completo para começar.' },
       wikipedia: { text: 'Os primeiros parágrafos do artigo do jogo na Wikipédia, no seu idioma quando existir.' },
       vndb: { text: 'O Visual Novel Database, para visual novels e títulos japoneses.' },
+      'playstation-store': { text: 'Capas, logos, fundos e detalhes de jogos de PS4 e PS5.' },
       dlsite: { text: 'Jogos doujin e indie, encontrados pelo código do produto na DLsite.' },
     } as Record<string, { text: string }>,
     installTitle: 'Como instalar',
@@ -189,6 +190,46 @@ const ptBr: Dict = {
         a: 'Sim. Quando a lista tem uma versão mais nova, o Heronite avisa e oferece a atualização. Um tema mantém a variante e as opções que você escolheu, e uma fonte mantém as configurações e a posição dela.',
       },
     ],
+  },
+  showcase: {
+    "views": {
+      "focus": "Foco",
+      "library": "Biblioteca",
+      "console": "Modo console",
+      "statistics": "Estatísticas"
+    },
+    "focusAlt": "No modo Foco do Heronite, a seleção passa de Ori and the Will of the Wisps para Firewatch e Hades. A capa, o fundo e os detalhes mudam a cada escolha.",
+    "gridAlt": "Biblioteca do Heronite com capas de Celeste, Control e Cuphead. A grade rola até Hades e abre os detalhes do jogo.",
+    "consoleAlt": "Modo console do Heronite navegando pelas capas de Cuphead, Cyberpunk 2077, Dead Cells e Destiny 2.",
+    "statsAlt": "Estatísticas do Heronite com horas jogadas por dia e o ranking dos jogos mais jogados.",
+    "pause": "Pausar troca automática",
+    "resume": "Retomar troca automática",
+    "zoom": "Ampliar prévia",
+    "close": "Fechar",
+    "headline": "Temas e extensões da comunidade",
+    "intro": "Abra Complementos no menu do Heronite para instalar um tema, importar conquistas ou adicionar novas lojas.",
+    "all": "Ver todos os complementos",
+    "share": "Publique o seu",
+    "ext": "Extensões",
+    "instructions": "Como instalar extensões",
+    "by": "por",
+    "extensions": [
+      "Mova um jogo baixado para a biblioteca com a capa e as artes.",
+      "Importe conquistas de um CSV do PlayniteAchievements.",
+      "Veja tempo de jogo e troféus de PS4 e PS5 junto aos jogos de PC.",
+      "Compare seu hardware com os requisitos do jogo na Steam."
+    ],
+    "news": "Novidades do Heronite",
+    "newsItems": [
+      "Adicione jogos antes de instalá-los",
+      "Ajuste os gráficos por jogo no Linux",
+      "Veja seus troféus de PS4 e PS5"
+    ],
+    "newsText": [
+      "Basta o nome para colocar um jogo em Planejo jogar.",
+      "Escolha MAKO FG ou Lossless Scaling e ajuste gamescope, HDR e nitidez.",
+      "A extensão PlayStation Library traz seu histórico para o PC em modo de leitura."
+    ]
   },
   home: {
     title: 'Heronite: launcher de jogos grátis para Linux e Windows',

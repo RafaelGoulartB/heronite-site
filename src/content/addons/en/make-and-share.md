@@ -1,16 +1,16 @@
 ---
-title: "Share a Heronite Theme or Metadata Source: Step by Step"
+title: "Share a Heronite Extension, Theme or Metadata Source"
 description: "How to share a Heronite add-on: pack it, keep it in your own repository, and open a pull request on heronite-addons so it shows in the app's Get more galleries."
 eyebrow: Add-ons
 headline: "Make and *share* an add-on"
 lead: "Your add-on stays in your own repository. Heronite's list holds one small entry that points to it, pinned to a commit, and a review puts it in the app."
 navLabel: Make and share
-summary: "Put your theme or source in Heronite's list: one entry, pinned by SHA-256, added by a pull request and a review."
+summary: "Put your extension, theme or source in Heronite's list: one entry, pinned by SHA-256, added by a pull request and a review."
 order: 4
 hero: ../../../assets/screenshots/console-theme-dusk-shelves.webp
 heroAlt: "Console mode with the Dusk Shelves theme, a small, complete console theme package: Castlevania: Symphony of the Night's name, facts and overview over the game's own art, above shelves of covers."
 og: /og/make-and-share.jpg
-updated: 2026-11-28
+updated: 2026-12-22
 highlights:
   - title: Your code stays yours
     text: The add-on lives in your repository, under your licence.
@@ -28,8 +28,9 @@ faq:
   - q: What happens to installed copies if I leave the list?
     a: They keep working. Open a pull request that deletes your entry, and the add-on stops showing in the galleries.
   - q: Can I add an extension that is not a theme or a metadata source?
-    a: Not yet. The list accepts desktop themes, console themes and metadata sources.
+    a: Yes. Submit a .heronite-ext package and list its permissions for review.
 related:
+  - /addons/extensions/
   - /addons/desktop-themes/
   - /addons/console-themes/
   - /addons/metadata-sources/
@@ -37,9 +38,9 @@ related:
 
 ## How can I share an add-on?
 
-- **As a file.** Send the package: a `.heronite-theme`, a `.heronite-console-theme`, or a source's `.zip`. Anyone can install it with **Install from a file…**.
-- **From a repository.** Put a desktop theme's folder in a public repository. Anyone can install it with **☰ → Themes → From a repository…**.
-- **In Heronite's list.** Add one entry to [heronite-addons](https://github.com/RafaelGoulartB/heronite-addons) and, after a review, your add-on shows in **Get more themes** or **Get more sources** for everyone.
+- **As a file.** Send the package: a `.heronite-ext`, `.heronite-theme`, a `.heronite-console-theme`, or a source's `.zip`. Anyone can install it with **Install from a file…**.
+- **From a repository.** Put a desktop theme's folder in a public repository. Anyone can install it with **☰ → Add-ons → Themes → From a repository…**.
+- **In Heronite's list.** Add one entry to [heronite-addons](https://github.com/RafaelGoulartB/heronite-addons) and, after a review, your add-on shows in **Extensions**, **Get more themes** or **Get more sources** for everyone.
 
 You can also publish a list of your own: an `index.json` in Heronite's format, served over https, that users add with **Lists…** in the gallery. The [extensions reference](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/extension/metadata-reference.md) has its format.
 
@@ -55,6 +56,7 @@ Heronite's own add-ons live in [heronite-addons-official](https://github.com/Raf
 
 ### 1. Make and pack it in your repository
 
+- **An extension**: follow the [extension reference](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/extension/extensions.md) and pack the folder with `heronite-rs ext pack <folder> <out>` (`.heronite-ext`).
 - **A desktop theme**: follow [Desktop themes](/addons/desktop-themes/#how-do-i-make-a-desktop-theme), then run `heronite-rs theme check <folder>` and `heronite-rs theme pack <folder>`. Commit the `<id>-<version>.heronite-theme` package, or attach it to a release.
 - **A console theme**: export it and make its package as in [Console mode themes](/addons/console-themes/#how-do-i-make-a-console-theme). Commit the `<id>-<version>.heronite-console-theme` package and the folder beside it.
 - **A metadata source**: write its `source.toml` and `source.js` as in [Metadata sources](/addons/metadata-sources/#how-do-i-write-a-metadata-source).
@@ -67,6 +69,7 @@ Fork [heronite-addons](https://github.com/RafaelGoulartB/heronite-addons) and ad
 
 | Kind | File |
 |---|---|
+| Extensions | `extensions/entries/<id>.json` |
 | Desktop theme | `themes/desktop/entries/<id>.json` |
 | Console theme | `themes/console/entries/<id>.json` |
 | Metadata source | `metadata/entries/<id>.json` |
@@ -113,6 +116,6 @@ An update is the same pull request again: a new commit, a new SHA-256 and a high
 - One entry per add-on, and its id never changes.
 - Only the entry's owner, or a maintainer, changes an entry.
 - Nothing outside the `entries` folders changes without a maintainer.
-- Extensions other than metadata sources are not accepted yet.
+- Name the sites and permissions your extension needs.
 
 The [contributing guide](https://github.com/RafaelGoulartB/heronite-addons/blob/main/CONTRIBUTING.md) in heronite-addons has the full steps.

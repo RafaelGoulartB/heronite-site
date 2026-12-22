@@ -136,11 +136,11 @@ const en = {
       lead: 'Honest comparisons with the launchers you may use now, including when another one is the better pick.',
     },
     addons: {
-      title: 'Heronite Add-ons: Themes and Metadata Sources',
-      description: 'Desktop themes, console mode themes and metadata sources for Heronite. Install them from the app, a file or a repository, or make your own and share it.',
+      title: 'Heronite Add-ons: Themes, Extensions and Metadata Sources',
+      description: 'Browse Heronite extensions, desktop and console themes and metadata sources. Import achievements from Playnite, check PC requirements or share your own add-on.',
       eyebrow: 'Add-ons',
       headline: 'Heronite *add-ons*',
-      lead: 'Themes for the desktop and for console mode, and metadata sources for the sites your games are on. Each one lives in its author’s repository and installs from the app.',
+      lead: 'Try a new layout for your library, import achievements or add a startup video. Find them in ☰ → Add-ons.',
     },
   },
   addons: {
@@ -158,6 +158,7 @@ const en = {
       'dusk-shelves': { text: 'Shelves of covers over each game’s art, in amber and plum. A small, complete package to start from.' },
       wikipedia: { text: 'The first paragraphs of a game’s Wikipedia article, in your language when there is one.' },
       vndb: { text: 'The Visual Novel Database, for visual novels and Japanese titles.' },
+      'playstation-store': { text: 'Covers, logos, backgrounds and details for PS4 and PS5 games.' },
       dlsite: { text: 'Doujin and indie games, found by their DLsite product code.' },
     } as Record<string, { text: string }>,
     installTitle: 'How installing works',
@@ -191,6 +192,46 @@ const en = {
         a: 'Yes. When the list has a newer version, Heronite says so and offers the update. A theme keeps the variant and options you picked, and a source keeps its settings and its place.',
       },
     ],
+  },
+  showcase: {
+    "views": {
+      "focus": "Focus",
+      "library": "Library",
+      "console": "Console mode",
+      "statistics": "Statistics"
+    },
+    "focusAlt": "Heronite Focus view switches from Ori and the Will of the Wisps to Firewatch and Hades, showing the artwork and details for each game.",
+    "gridAlt": "Heronite library with covers for Celeste, Control and Cuphead. The grid scrolls down and opens Hades details.",
+    "consoleAlt": "Heronite console mode moving from Cuphead to Cyberpunk 2077, Dead Cells and Destiny 2.",
+    "statsAlt": "Heronite statistics showing daily playtime and the most played games.",
+    "pause": "Pause slideshow",
+    "resume": "Resume slideshow",
+    "zoom": "Enlarge preview",
+    "close": "Close",
+    "headline": "Community themes and extensions",
+    "intro": "Open Add-ons in the Heronite menu to install a theme, import achievements or add a store.",
+    "all": "Explore all add-ons",
+    "share": "Publish your own",
+    "ext": "Extensions",
+    "instructions": "How to install extensions",
+    "by": "by",
+    "extensions": [
+      "Move a downloaded game into your library with its artwork.",
+      "Bring achievements from a PlayniteAchievements CSV into Heronite.",
+      "See your PS4 and PS5 play time and trophies alongside PC games.",
+      "Compare your hardware with a game’s Steam requirements."
+    ],
+    "news": "New in Heronite",
+    "newsItems": [
+      "Track a game before you install it",
+      "Tune graphics per game on Linux",
+      "See trophies from PS4 and PS5"
+    ],
+    "newsText": [
+      "Add a title to Plan to Play with no files on disk.",
+      "Choose MAKO FG or Lossless Scaling and adjust gamescope, HDR and sharpness.",
+      "PlayStation Library brings your console history to your PC in read-only mode."
+    ]
   },
   home: {
     title: 'Heronite: Free Open Source Game Launcher for Linux & Windows',

@@ -8,7 +8,7 @@ navLabel: Fuentes de metadatos
 summary: "Más sitios para descripciones, fechas y arte: Wikipedia, VNDB para novelas visuales, DLsite para juegos doujin, o la tuya."
 order: 3
 og: /og/metadata-sources.jpg
-updated: 2026-11-28
+updated: 2026-12-22
 highlights:
   - title: Un clic para añadirla
     text: Obtener más fuentes lista cada fuente de la lista de Heronite.
@@ -41,7 +41,11 @@ Una vez instalada, la fuente está en tu lista como una incluida. Puedes activar
 
 ## ¿Qué fuentes vienen de Heronite?
 
-Tres, en [heronite-addons-official](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/metadata). Ninguna está hecha por el sitio que lee ni afiliada a él.
+Cuatro, en [heronite-addons-official](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/metadata). Ninguna está hecha por el sitio que lee ni afiliada a él.
+
+### PlayStation Store
+
+Busca carátulas, fondos, logos y detalles de juegos de PS4 y PS5. Para importar las horas de juego y los trofeos, usa [PlayStation Library](/es/guides/playstation-library/).
 
 ### Wikipedia
 

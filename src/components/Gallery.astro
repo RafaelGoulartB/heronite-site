@@ -1,0 +1,304 @@
+---
+import { Image } from 'astro:assets';
+import { shot } from '../lib/shots';
+import ShotImg from './ShotImg.astro';
+import { useText, type Locale } from '../i18n';
+
+const icons = {
+  focus: 'M8 3H4a1 1 0 0 0-1 1v4m13-5h4a1 1 0 0 1 1 1v4M3 16v4a1 1 0 0 0 1 1h4m8 0h4a1 1 0 0 0 1-1v-4M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+  library: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  console: 'M7 6h10q3 0 4 5l1 6q0 4-3 2l-3.5-4h-7L5 19q-3 2-3-2l1-6q1-5 4-5ZM6 11h4m-2-2v4m7-1h.1m2.4-2h.1',
+  statistics: 'M4 20v-7m5 7V5m6 15V9m5 11V3',
+};
+
+interface Props {
+  lang: Locale;
+  slides: readonly { name: string; label: string; icon?: keyof typeof icons; caption?: string; alt: string }[];
+  eager?: boolean;
+  thumbnails?: boolean;
+}
+
+const { lang, slides, eager = false, thumbnails = false } = Astro.props;
+const t = useText(lang).showcase;
+---
+
+<div class:list={["gallery", { thumbnails }]} data-gallery>
+  <div class="gallery-controls">
+    {slides.map(({name, label, icon, caption}, i) => (
+      <button type="button" aria-pressed={i === 0} aria-label={label} data-select>
+        {thumbnails && <Image src={shot(name)} alt="" width={200} height={115} fit="cover" />}
+        {icon && <svg class="mode-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[icon]} /></svg>}
+        {label}
+        {icon && <span class="mode-progress" aria-hidden="true" />}
+        {caption && <span class="mode-detail">{caption}</span>}
+      </button>
+    ))}
+    <button type="button" data-zoom aria-label={t.zoom}>
+      <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+    </button>
+  </div>
+  <div class="gallery-frame" aria-live="polite">
+    {slides.map(({ name, alt, icon }, i) => (
+      <div data-slide data-clip={icon} hidden={i !== 0}>
+        <ShotImg name={name} alt={alt} eager={eager && i === 0} sizes={eager ? 'min(1200px, 96vw)' : '(min-width: 960px) 680px, 95vw'} />
+      </div>
+    ))}
+    {slides[0]?.icon && (
+      <video class="tour-demo" muted playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+      <div class="tour-tools" hidden>
+        <button type="button" data-rotate data-pause={t.pause} data-resume={t.resume} aria-label={t.pause}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z" />
+            <path class="play" d="M6 3v18l14-9z" />
+          </svg>
+        </button>
+      </div>
+    )}
+  </div>
+  <dialog aria-label={t.zoom}>
+    <button type="button" aria-label={t.close} autofocus>×</button>
+  </dialog>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((gallery) => {
+    const tabs = gallery.querySelectorAll<HTMLButtonElement>('[data-select]');
+    const slides = gallery.querySelectorAll<HTMLElement>('[data-slide]');
+    const frame = gallery.querySelector<HTMLElement>('.gallery-frame')!;
+    const zoom = gallery.querySelector<HTMLButtonElement>('[data-zoom]')!;
+    const dialog = gallery.querySelector('dialog')!;
+    const tools = gallery.querySelector<HTMLElement>('.tour-tools');
+    const demo = frame.querySelector<HTMLVideoElement>('.tour-demo');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    let active = 0;
+    let progress: Animation | undefined;
+
+    function select(index: number) {
+      tabs[active].setAttribute('aria-pressed', 'false');
+      slides[active].hidden = true;
+      active = index;
+      tabs[active].setAttribute('aria-pressed', 'true');
+      slides[active].hidden = false;
+    }
+
+    tabs.forEach((tab, index) => tab.addEventListener('click', () => {
+      select(index);
+      if (progress) startCycle();
+    }));
+    zoom.addEventListener('click', () => {
+      const original = slides[active].querySelector('img')!;
+      if (demo?.classList.contains('show')) {
+        const enlarged = document.createElement('video');
+        enlarged.src = demo.currentSrc;
+        enlarged.muted = enlarged.controls = enlarged.playsInline = true;
+        enlarged.currentTime = demo.currentTime;
+        enlarged.setAttribute('aria-label', original.alt);
+        const resume = !demo.paused;
+        demo.pause();
+        dialog.append(enlarged);
+        dialog.showModal();
+        if (resume) void enlarged.play().catch(() => {});
+        return;
+      }
+      const image = new Image();
+      image.src = original.src;
+      image.alt = original.alt;
+      dialog.append(image);
+      dialog.showModal();
+    });
+    dialog.addEventListener('click', (event) => {
+      if (!(event.target instanceof HTMLVideoElement)) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+      dialog.querySelector('video')?.pause();
+      dialog.querySelector('img, video')?.remove();
+    });
+
+    // Keep the theme gallery and static design previews manual.
+    if (!tools || !demo || !document.documentElement.matches('[data-design=orbit], [data-design=fusion]')) return;
+    tools.append(zoom);
+    tools.hidden = false;
+    const toggle = tools.querySelector<HTMLButtonElement>('[data-rotate]')!;
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    const saveData = connection?.saveData === true;
+    const player = demo;
+    const webm = player.canPlayType('video/webm; codecs="vp9"');
+    let paused = motion.matches || saveData;
+    const posterDuration = 8_000;
+    let posterOnly = false;
+    let visible = false;
+    let ready = false;
+    let elapsed = false;
+    let nextReady = false;
+    let nextRequested = false;
+
+    function canPlay() {
+      return !paused && visible && !document.hidden && !dialog.open;
+    }
+
+    function finishSlide() {
+      elapsed = true;
+      syncPlayback();
+    }
+
+    // Follow the media clock. Loading, buffering and pauses don't eat into a clip.
+    player.addEventListener('playing', () => {
+      if (player.paused || !canPlay() || !progress || posterOnly) return;
+      player.classList.add('show');
+      progress.effect?.updateTiming({ duration: player.duration * 1000 });
+      progress.currentTime = player.currentTime * 1000;
+      progress.play();
+    });
+    player.addEventListener('waiting', () => progress?.pause());
+    player.addEventListener('ended', () => {
+      if (player.ended) finishSlide();
+    });
+
+    function usePoster() {
+      if (!player.src || posterOnly) return;
+      posterOnly = true;
+      player.classList.remove('show');
+      player.pause();
+      if (canPlay()) progress?.play();
+    }
+    player.addEventListener('error', usePoster);
+
+    function syncPlayback() {
+      const playing = canPlay();
+      if (playing && elapsed && nextReady) {
+        select((active + 1) % slides.length);
+        startCycle();
+        return;
+      }
+      if (playing && !elapsed) {
+        if (!nextRequested) {
+          nextRequested = true;
+          const cycle = progress;
+          const next = slides[(active + 1) % slides.length].querySelector('img')!;
+          next.loading = 'eager';
+          next.decode().catch(() => {}).then(() => {
+            if (cycle !== progress) return;
+            nextReady = true;
+            syncPlayback();
+          });
+        }
+        if (posterOnly) {
+          progress?.play();
+        } else if (ready) {
+          if (!player.src) {
+            const format = webm ? (frame.clientWidth <= 650 ? '-mobile.webm' : '.webm') : '.mp4';
+            player.src = '/tour/' + slides[active].dataset.clip + format;
+          }
+          if (player.paused && !player.ended) {
+            const cycle = progress;
+            void player.play().catch((error) => {
+              if (cycle === progress && error.name !== 'AbortError') usePoster();
+            });
+          }
+        }
+      } else {
+        progress?.pause();
+        player.pause();
+      }
+      toggle.dataset.paused = String(paused);
+      toggle.title = paused ? toggle.dataset.resume! : toggle.dataset.pause!;
+      toggle.setAttribute('aria-label', toggle.title);
+      frame.setAttribute('aria-live', playing ? 'off' : 'polite');
+    }
+
+    function startCycle() {
+      progress?.cancel();
+      posterOnly = ready = elapsed = nextReady = nextRequested = false;
+      player.classList.remove('show');
+      if (player.src) {
+        player.pause();
+        player.removeAttribute('src');
+        player.load();
+      }
+      const current = slides[active].querySelector('img')!;
+      const line = tabs[active].querySelector('.mode-progress')!;
+      progress = line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], {
+        duration: posterDuration, fill: 'forwards',
+      });
+      const cycle = progress;
+      cycle.pause();
+      cycle.onfinish = () => {
+        if (cycle === progress && posterOnly) finishSlide();
+      };
+      // Count only time spent viewing the image. Ignore late loads after a manual switch.
+      current.decode().catch(() => {}).then(() => {
+        if (cycle !== progress) return;
+        ready = true;
+        syncPlayback();
+      });
+      syncPlayback();
+    }
+
+    toggle.addEventListener('click', () => {
+      paused = !paused;
+      syncPlayback();
+    });
+    motion.addEventListener('change', () => {
+      paused = motion.matches || saveData;
+      syncPlayback();
+    });
+    document.addEventListener('visibilitychange', syncPlayback);
+    zoom.addEventListener('click', syncPlayback);
+    dialog.addEventListener('close', syncPlayback);
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      syncPlayback();
+    }).observe(frame);
+    startCycle();
+  });
+</script>
+
+<style>
+  .mode-detail,.mode-icon,.mode-progress{display:none}
+  .gallery-frame{position:relative}
+  .tour-demo{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;opacity:0;pointer-events:none}
+  .tour-demo.show{opacity:1}
+  dialog :global(video){display:block;width:100%;max-height:92dvh;background:#090a0c}
+  .tour-tools:not([hidden]){position:absolute;right:12px;bottom:12px;display:flex;align-items:center;background:#0a0d11e8;border:1px solid #ffffff30;border-radius:7px;overflow:hidden}
+  .tour-tools button{position:static;display:grid;place-items:center;padding:0;width:38px;height:36px;color:#f5f7ff;border-radius:0}
+  .tour-tools button:hover,.tour-tools button:focus-visible{background:#364351;outline-offset:-2px}
+  .tour-tools [data-paused=true] .pause,.tour-tools [data-paused=false] .play{display:none}
+  .tour-tools [data-zoom]{border-left:1px solid #ffffff26}
+  @media(max-width:760px){
+    .tour-tools:not([hidden]){right:5px;bottom:5px}
+    .tour-tools button{width:34px;height:32px}
+    .tour-tools svg{width:16px;height:16px}
+  }
+  .thumbnails{display:flex;flex-direction:column-reverse;gap:15px;position:relative}
+  .thumbnails .gallery-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:static;margin:0;padding:0}
+  .thumbnails [data-zoom]{right:10px;top:10px;color:white;background:#090b10e0;border-radius:5px}
+  .thumbnails [data-select]{display:flex;align-items:center;gap:10px;text-align:left;min-width:0;background:none;padding:0;font-size:14px}
+  .thumbnails [data-select] img{width:38%;max-width:82px;border-radius:4px;height:auto}
+  .thumbnails [aria-pressed=true]::before{display:none}
+  .thumbnails [aria-pressed=true] img{outline:2px solid var(--accent);outline-offset:2px}
+  .thumbnails .gallery-frame{box-shadow:none}
+  @media(max-width:1200px){
+    .thumbnails [data-select]{flex-direction:column;align-items:start;font-size:clamp(12px,3vw,15px)}
+    .thumbnails [data-select] img{width:100%;max-width:none}
+  }
+  .gallery{min-width:0}
+  :where(.gallery-controls){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 8px;margin:0 0 14px;position:relative}
+  button{appearance:none;border:0;cursor:pointer;background:none;color:var(--muted);font:580 15px/1.3 var(--head);padding:10px 15px;border-radius:8px;transition:background .15s,color .15s}
+  button:hover,button[aria-pressed=true]{background:var(--surface-2);color:var(--text)}
+  [aria-pressed=true]::before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);margin:0 8px 2px 0;border-radius:2px}
+  [data-zoom]{display:grid;place-items:center;position:absolute;right:0;padding:10px}
+  .gallery-frame{background:var(--surface);box-shadow:0 22px 65px -24px #0009;border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden;aspect-ratio:1905/1033}
+  .gallery-frame :global(img){width:100%;height:auto}
+  dialog{padding:0;border:0;background:none;width:min(96vw,2000px);max-width:none;max-height:none;cursor:zoom-out}
+  dialog::backdrop{background:#05060bf2}
+  dialog :global(img){width:100%;max-height:92dvh;object-fit:contain}
+  dialog button{font-size:28px;position:absolute;right:8px;top:8px;color:white;background:#13131e}
+  :global(body:has(dialog[open])){overflow:hidden}
+  @media (max-width:760px){
+    :where(.gallery-controls){gap:1px;margin-bottom:10px;padding-right:29px}
+    button{font-size:clamp(11px,3.1vw,14px);padding:9px 6px}
+    [aria-pressed=true]::before{display:none}
+    [data-zoom]{padding:6px}
+    .gallery-frame{border-radius:8px}
+  }
+</style>
