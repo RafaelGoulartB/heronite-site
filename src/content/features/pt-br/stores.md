@@ -3,14 +3,14 @@ title: "Launcher de jogos: Steam, Epic, GOG e mais | Heronite"
 description: "Launcher de jogos para todas as lojas no Linux e no Windows: Steam sem login, Epic, GOG e Amazon numa biblioteca, e importação do Heroic e do Lutris."
 eyebrow: Lojas e launchers
 headline: "Um launcher de jogos para todas as lojas"
-lead: "Steam, Epic, GOG, Amazon, Battle.net, EA, Ubisoft e Rockstar numa biblioteca só, no Linux e no Windows. No Windows, os jogos da Microsoft Store e do PC Game Pass também."
+lead: "Steam, Epic, GOG, Amazon, itch.io, Battle.net, EA, Ubisoft e Rockstar numa biblioteca só, no Linux e no Windows. No Windows, os jogos da Microsoft Store e do PC Game Pass também."
 navLabel: Lojas e launchers
-summary: "Steam, Epic, GOG, Amazon, Battle.net, EA app, Ubisoft Connect e Rockstar numa biblioteca, jogos do app Xbox no Windows e importação de outros launchers."
+summary: "Steam, Epic, GOG, Amazon, itch.io, Battle.net, EA app, Ubisoft Connect e Rockstar numa biblioteca, jogos do app Xbox no Windows e importação de outros launchers."
 order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "A Biblioteca do modo console do Heronite: uma grade de capas de jogos, de A Plague Tale, Alan Wake e Baldur's Gate 3 até Black Myth: Wukong, com os filtros Mostrar, Ordenar e Status acima e 207 jogos na lista."
 og: /og/stores.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Steam sem login
     text: O Heronite encontra a versão nativa da Steam (pacote da distro), o Flatpak ou o Snap, e a Steam continua abrindo os jogos.
@@ -41,6 +41,7 @@ related:
 | Epic Games | Sim | Sim | Faça login; o Heronite instala os jogos |
 | GOG | Sim | Sim | Faça login; o Heronite instala os jogos |
 | Amazon Games | Sim | Sim | Faça login; o Heronite instala os jogos |
+| [itch.io](/pt-br/guides/itch-io-games/) | Sim | Sim | Entre com uma chave de API e instale com o butler |
 | Battle.net | Sim | Sim | Faça login; o app da loja instala os jogos |
 | EA app | Sim | Sim | Faça login; o app da loja instala os jogos |
 | Ubisoft Connect | Sim | Sim | Faça login; o app da loja instala os jogos |
@@ -98,7 +99,7 @@ Sim. Ligue um launcher em **Configurações → Outros launchers**. O Heronite n
 | Lutris (Linux) | Jogos da biblioteca dele |
 | Bottles (Linux) | Os programas de cada bottle |
 | Faugus (Linux) | Jogos da lista dele |
-| Playnite (Windows) | Jogos instalados que não estão ocultos, com capas e tempo de jogo |
+| Playnite (Windows) | Jogos instalados ou não, notas, artes e sessões do Game Activity |
 
 Cada launcher do Linux pode ser a instalação normal ou o Flatpak. Os jogos do Playnite continuam abrindo pelo Playnite. O Heronite ignora os jogos da Steam desses launchers, porque eles já vêm pela Steam. Para migrar, veja as comparações com o [Heroic](/pt-br/compare/heroic/), o [Lutris](/pt-br/compare/lutris/) e o [Playnite](/pt-br/compare/playnite/).
 

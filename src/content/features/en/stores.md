@@ -3,14 +3,14 @@ title: "Game Launcher for All Stores on Linux | Heronite"
 description: "A game launcher for all stores on Linux and Windows: Steam with no login, Epic, GOG and Amazon in one library, plus Heroic and Lutris imports."
 eyebrow: Stores and launchers
 headline: "A game launcher for all stores"
-lead: "Steam, Epic, GOG, Amazon, Battle.net, EA, Ubisoft and Rockstar games in one library, on Linux and Windows. On Windows, Microsoft Store and PC Game Pass games too."
+lead: "Steam, Epic, GOG, Amazon, itch.io, Battle.net, EA, Ubisoft and Rockstar games in one library, on Linux and Windows. On Windows, Microsoft Store and PC Game Pass games too."
 navLabel: Stores and launchers
-summary: "Steam, Epic, GOG, Amazon, Battle.net, EA app, Ubisoft Connect and Rockstar in one library, Xbox app games on Windows, and imports from other launchers."
+summary: "Steam, Epic, GOG, Amazon, itch.io, Battle.net, EA app, Ubisoft Connect and Rockstar in one library, Xbox app games on Windows, and imports from other launchers."
 order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "Heronite's console mode Library: a grid of game covers from A Plague Tale, Alan Wake and Baldur's Gate 3 to Black Myth: Wukong, with Show, Sort and Status filters above and 207 games in the list."
 og: /og/stores.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Steam with no login
     text: Heronite reads Steam's regular install, Flatpak or Snap, and Steam still starts its games.
@@ -41,6 +41,7 @@ related:
 | Epic Games | Yes | Yes | Log in; Heronite installs the games |
 | GOG | Yes | Yes | Log in; Heronite installs the games |
 | Amazon Games | Yes | Yes | Log in; Heronite installs the games |
+| [itch.io](/guides/itch-io-games/) | Yes | Yes | Sign in with an API key and install with butler |
 | Battle.net | Yes | Yes | Log in; the store app installs the games |
 | EA app | Yes | Yes | Log in; the store app installs the games |
 | Ubisoft Connect | Yes | Yes | Log in; the store app installs the games |
@@ -98,7 +99,7 @@ Yes. Turn on a launcher in **Settings → Other launchers**. Heronite never chan
 | Lutris (Linux) | Games in its library |
 | Bottles (Linux) | The programs in each bottle |
 | Faugus (Linux) | Games in its list |
-| Playnite (Windows) | Installed games that are not hidden, with covers and play time |
+| Playnite (Windows) | Installed and uninstalled games, ratings, artwork and Game Activity sessions |
 
 Each Linux launcher can be the normal install or the Flatpak. Playnite games still launch through Playnite. Heronite skips the launchers' Steam games, because the Steam import already has them. To switch, see the [Heroic](/compare/heroic/), [Lutris](/compare/lutris/) and [Playnite](/compare/playnite/) comparisons.
 

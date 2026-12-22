@@ -4,7 +4,7 @@ navLabel: "Stores and launchers"
 description: "How Heronite handles Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft, Rockstar, the Microsoft Store, Heroic, Lutris and Playnite."
 section: Guides
 order: 1
-updated: 2026-11-04
+updated: 2026-12-22
 ---
 
 Heronite puts your games from Steam, Epic Games, GOG, Amazon Games, store apps and other launchers into one library.
@@ -76,7 +76,7 @@ Turn on a launcher in **Settings → Other launchers** with **Bring its games in
 | Lutris (Linux) | Games from its library (`pga.db`) |
 | Bottles (Linux) | Programs of each bottle |
 | Faugus (Linux) | Games from its list |
-| Playnite (Windows) | Installed games that are not hidden, with covers and play time |
+| Playnite (Windows) | Installed and uninstalled games, ratings, artwork and Game Activity sessions |
 
 Close Playnite before you turn its import on: while it runs, it holds its library open and Heronite reads nothing. Playnite games still launch through Playnite.
 
@@ -85,3 +85,7 @@ Heronite skips their Steam games, since the Steam import already adds them, so n
 ## Add games you already have
 
 Press <kbd>Ctrl</kbd> <kbd>N</kbd> to add a program, or choose **Add from folder** in the ☰ menu to add every game in a folder: Windows programs and, on Linux, AppImages, start scripts, and Linux programs.
+
+## itch.io
+
+In **Stores → itch.io**, connect your account using an API key. [Install itch.io games with butler](/guides/itch-io-games/) from your Collection.
