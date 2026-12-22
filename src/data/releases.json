@@ -1,5 +1,91 @@
 [
  {
+  "tag_name": "v2.3.0",
+  "name": "Heronite v2.3.0",
+  "published_at": "2026-12-19T22:14:31Z",
+  "html_url": "https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.3.0",
+  "body": "**Linux:** `Heronite-x86_64.AppImage` runs on any distribution (recommended). Or the package for your system: `.deb` (Debian, Ubuntu, Mint), `.rpm` (Fedora, openSUSE), `.pkg.tar.zst` (Arch, CachyOS). On Nix and NixOS, the flake now downloads Heronite from a binary cache instead of compiling it.\n\n**Windows 10 and 11:** `Heronite-Setup-x86_64.exe` installs Heronite for your user, no administrator rights needed (recommended). `Heronite-Portable-x86_64.zip` runs from any folder you extract it to and keeps its library and settings in that folder. They are not code-signed yet, so Windows SmartScreen may say \"Windows protected your PC\": choose **More info**, then **Run anyway**.\n\n## ✨ Highlights\n\n- **Extensions can do much more:** they can add their own pages and header tabs, hide parts of Heronite, add collections, filters and sort orders to the library, answer searches in the command palette, have keyboard shortcuts, bring achievements and play history to games, and add store libraries whose games start with your emulators\n- **Achievement notices everywhere:** new achievements show over the game without turning on the overlay, Epic Games unlocks show while you play, and when nothing can be drawn over the game a desktop notification tells you instead\n- **Polish:** Heronite is now available in Polski\n- **Add a game by its name:** Add game → No files yet puts a game in your library before you have its files, as Plan to Play\n- **Choose what Play does:** rename the game's own way to start and place it among its actions, or make an action the main one. Steam games can start with your own command, in Settings → General\n- **Settings for each store client game (Linux):** games of the EA app, Ubisoft Connect, Battle.net and Rockstar Games have their own Launch, Performance and GPU settings\n- **A screen saver for OLED screens:** console mode's screen saver can show a slideshow or dim the screen, starts after 1 to 60 minutes, and moves the clock with each picture\n- **Much less memory on large libraries:** a 40,000-game library uses about 300 MB instead of up to 1.7 GB\n\n## 🧩 New official extensions\n\n- **Viewer Mode:** your library without Play, Install or Uninstall, for a computer that's not for playing. Turn it on and off with `Ctrl+Alt+V`\n- **PlayStation Library:** the PS4 and PS5 games your PlayStation account played, with their play time and trophies\n- Install them from **☰ → Add-ons**\n\n## 🛠 Improvements\n\n- Time format: System default, 24-hour or 12-hour, in Settings → General, for the desktop and console mode\n- Choose the controller button that opens the overlay on Windows\n- Start GOG Galaxy's games through GOG Galaxy on Windows, so games that need it start (on by default)\n- Console mode: the Dashboard's tiles can show square or portrait covers, and the Power menu, now \"Power & exit\", can keep Heronite running in the tray\n- How Long To Beat is its own block in Settings → Appearance → Game sections, and can be moved or turned off\n- Add games from a folder: big folders are searched whole, programs of a game's actions show as already in the Collection, and programs you hide stay hidden\n- Playnite's import brings each game's full details, age ratings, completion statuses and pictures\n- Intro videos and trailers play with their sound on Windows\n- Less CPU while a game runs: the \"playing\" dot and console mode's activity pill stop redrawing the window\n- Performance, stability and compatibility improvements\n\n## 🐛 Fixes\n\n- Ubisoft Connect 175 and later: the games you own but haven't installed come into the Collection again\n- A game unlinked from Steam leaves Steam's store group and stops playing the wrong trailers\n- SteamGridDB no longer gives a game the pictures of another game with a similar name\n- Find art no longer gives \"Grand Theft Auto VI\" the cover of Vice City, and a new search replaces the art an earlier one found\n- After the overlay used the Guide button, other programs no longer see it as held (Linux)\n- The tray no longer lists games removed from the library, and its Favourites submenu opens on a click (Windows)\n- The View menu's More lists stay inside the window\n- Extensions allowed to see hidden games find them even when \"Show hidden games\" is off\n\n## 📥 Download\n\n| Platform | Package | Download |\n|:---|:---|:---|\n| 🪟 Windows | Installer | [Heronite-Setup-x86_64.exe](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.3.0/Heronite-Setup-x86_64.exe) |\n| 🪟 Windows | Portable | [Heronite-Portable-x86_64.zip](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.3.0/Heronite-Portable-x86_64.zip) |\n| 🐧 Linux | AppImage (any distro) | [Heronite-x86_64.AppImage](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.3.0/Heronite-x86_64.AppImage) |\n| 🐧 Arch / CachyOS | .pkg.tar.zst | [heronite-2.3.0-1-x86_64.pkg.tar.zst](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.3.0/heronite-2.3.0-1-x86_64.pkg.tar.zst) |\n| 🐧 Debian / Ubuntu | .deb | [heronite_2.3.0-1_amd64.deb](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.3.0/heronite_2.3.0-1_amd64.deb) |\n| 🐧 Fedora / openSUSE | .rpm | [heronite-2.3.0-1.x86_64.rpm](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.3.0/heronite-2.3.0-1.x86_64.rpm) |\n\n## 💜 Thanks\n\nThanks to @wojko6 for the Polish translation!\n\n**Enjoying Heronite?** [Star it on GitHub](https://github.com/RafaelGoulartB/Heronite) and share your feedback and ideas in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions).\n",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "heronite-2.3.0-1-x86_64.pkg.tar.zst",
+    "size": 45856007,
+    "download_count": 357
+   },
+   {
+    "name": "heronite-2.3.0-1-x86_64.pkg.tar.zst.minisig",
+    "size": 316,
+    "download_count": 9
+   },
+   {
+    "name": "heronite-2.3.0-1.x86_64.rpm",
+    "size": 42430936,
+    "download_count": 88
+   },
+   {
+    "name": "heronite-2.3.0-1.x86_64.rpm.minisig",
+    "size": 308,
+    "download_count": 9
+   },
+   {
+    "name": "Heronite-Portable-x86_64.zip",
+    "size": 40056519,
+    "download_count": 146
+   },
+   {
+    "name": "Heronite-Portable-x86_64.zip.minisig",
+    "size": 309,
+    "download_count": 9
+   },
+   {
+    "name": "Heronite-Setup-x86_64.exe",
+    "size": 28115152,
+    "download_count": 907
+   },
+   {
+    "name": "Heronite-Setup-x86_64.exe.minisig",
+    "size": 306,
+    "download_count": 9
+   },
+   {
+    "name": "Heronite-x86_64.AppImage",
+    "size": 44247544,
+    "download_count": 904
+   },
+   {
+    "name": "Heronite-x86_64.AppImage.minisig",
+    "size": 305,
+    "download_count": 12
+   },
+   {
+    "name": "Heronite-x86_64.AppImage.zsync",
+    "size": 151461,
+    "download_count": 422
+   },
+   {
+    "name": "heronite_2.3.0-1_amd64.deb",
+    "size": 42427596,
+    "download_count": 177
+   },
+   {
+    "name": "heronite_2.3.0-1_amd64.deb.minisig",
+    "size": 307,
+    "download_count": 8
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 567,
+    "download_count": 1281
+   },
+   {
+    "name": "SHA256SUMS.minisig",
+    "size": 291,
+    "download_count": 1152
+   }
+  ]
+ },
+ {
   "tag_name": "v2.2.0",
   "name": "Heronite v2.2.0",
   "published_at": "2026-12-12T20:56:21Z",
@@ -11,77 +97,77 @@
    {
     "name": "heronite-2.2.0-1-x86_64.pkg.tar.zst",
     "size": 44534020,
-    "download_count": 214
+    "download_count": 726
    },
    {
     "name": "heronite-2.2.0-1-x86_64.pkg.tar.zst.minisig",
     "size": 316,
-    "download_count": 7
+    "download_count": 13
    },
    {
     "name": "heronite-2.2.0-1.x86_64.rpm",
     "size": 41266834,
-    "download_count": 49
+    "download_count": 195
    },
    {
     "name": "heronite-2.2.0-1.x86_64.rpm.minisig",
     "size": 308,
-    "download_count": 5
+    "download_count": 6
    },
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 38695313,
-    "download_count": 81
+    "download_count": 244
    },
    {
     "name": "Heronite-Portable-x86_64.zip.minisig",
     "size": 309,
-    "download_count": 7
+    "download_count": 8
    },
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 27262850,
-    "download_count": 386
+    "download_count": 1254
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
     "size": 306,
-    "download_count": 5
+    "download_count": 7
    },
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 43047416,
-    "download_count": 577
+    "download_count": 1765
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
     "size": 305,
-    "download_count": 6
+    "download_count": 10
    },
    {
     "name": "Heronite-x86_64.AppImage.zsync",
     "size": 147359,
-    "download_count": 202
+    "download_count": 978
    },
    {
     "name": "heronite_2.2.0-1_amd64.deb",
     "size": 41272466,
-    "download_count": 104
+    "download_count": 442
    },
    {
     "name": "heronite_2.2.0-1_amd64.deb.minisig",
     "size": 307,
-    "download_count": 9
+    "download_count": 23
    },
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 748
+    "download_count": 1653
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 736
+    "download_count": 1553
    }
   ]
  },
@@ -97,7 +183,7 @@
    {
     "name": "heronite-2.1.0-1-x86_64.pkg.tar.zst",
     "size": 42782295,
-    "download_count": 1015
+    "download_count": 1017
    },
    {
     "name": "heronite-2.1.0-1-x86_64.pkg.tar.zst.minisig",
@@ -107,7 +193,7 @@
    {
     "name": "heronite-2.1.0-1.x86_64.rpm",
     "size": 39561745,
-    "download_count": 322
+    "download_count": 325
    },
    {
     "name": "heronite-2.1.0-1.x86_64.rpm.minisig",
@@ -117,7 +203,7 @@
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 36873110,
-    "download_count": 228
+    "download_count": 232
    },
    {
     "name": "Heronite-Portable-x86_64.zip.minisig",
@@ -127,7 +213,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 25991370,
-    "download_count": 1406
+    "download_count": 1413
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -137,7 +223,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 41392632,
-    "download_count": 2524
+    "download_count": 2531
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -152,7 +238,7 @@
    {
     "name": "heronite_2.1.0-1_amd64.deb",
     "size": 39552184,
-    "download_count": 644
+    "download_count": 649
    },
    {
     "name": "heronite_2.1.0-1_amd64.deb.minisig",
@@ -162,12 +248,12 @@
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 1396
+    "download_count": 1398
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 1326
+    "download_count": 1328
    }
   ]
  },
@@ -183,7 +269,7 @@
    {
     "name": "heronite-2.0.0-1-x86_64.pkg.tar.zst",
     "size": 38776493,
-    "download_count": 666
+    "download_count": 667
    },
    {
     "name": "heronite-2.0.0-1-x86_64.pkg.tar.zst.minisig",
@@ -203,7 +289,7 @@
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 33158158,
-    "download_count": 188
+    "download_count": 190
    },
    {
     "name": "Heronite-Portable-x86_64.zip.minisig",
@@ -223,7 +309,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 37538296,
-    "download_count": 1530
+    "download_count": 1532
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -238,7 +324,7 @@
    {
     "name": "heronite_2.0.0-1_amd64.deb",
     "size": 35836564,
-    "download_count": 435
+    "download_count": 436
    },
    {
     "name": "heronite_2.0.0-1_amd64.deb.minisig",
@@ -248,12 +334,12 @@
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 707
+    "download_count": 709
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 680
+    "download_count": 682
    }
   ]
  },
@@ -309,7 +395,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 35703288,
-    "download_count": 929
+    "download_count": 933
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -375,7 +461,7 @@
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 30437118,
-    "download_count": 137
+    "download_count": 138
    },
    {
     "name": "Heronite-Portable-x86_64.zip.minisig",
@@ -385,7 +471,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 21827053,
-    "download_count": 552
+    "download_count": 553
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -420,12 +506,12 @@
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 629
+    "download_count": 630
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 603
+    "download_count": 604
    }
   ]
  },
@@ -901,7 +987,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 17720754,
-    "download_count": 276
+    "download_count": 279
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -967,7 +1053,7 @@
    {
     "name": "heronite-1.1.1-1.x86_64.rpm",
     "size": 27866522,
-    "download_count": 56
+    "download_count": 58
    },
    {
     "name": "heronite-1.1.1-1.x86_64.rpm.minisig",
@@ -987,7 +1073,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 17388216,
-    "download_count": 230
+    "download_count": 231
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -1464,7 +1550,7 @@
    {
     "name": "heronite_0.14.0-1_amd64.deb",
     "size": 24145934,
-    "download_count": 82
+    "download_count": 102
    },
    {
     "name": "heronite_0.14.0-1_amd64.deb.minisig",
