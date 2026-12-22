@@ -8,6 +8,7 @@ The website of [Heronite](https://github.com/RafaelGoulartB/Heronite), built wit
 npm install
 npm run dev -- --background  # http://localhost:4321
 npm run build        # static site in dist/, then the Pagefind search index
+npm run check:seo    # metadata, language links, sitemap, social cards and internal paths
 npm run check:links  # after a build: every internal link and #anchor must resolve
 npm run preview      # serve dist/
 ```
@@ -18,6 +19,11 @@ In development, open `/pt-br/?design=fusion` or replace `fusion` with `orbit`,
 `lookout`, `arcade`, `studio`, `folio` or `mosaic`. The choice follows internal
 navigation in the same tab. The static build has one design and no preview routes. Set the default
 on the html element in `src/layouts/Base.astro`.
+
+To compare the new build with a previously published sitemap, save the
+old `sitemap-0.xml` and run `npm run check:seo -- /path/to/sitemap-0.xml`.
+The command fails if any published URL disappears.
+The build also runs the metadata and reachability checks. See the [search research and measurement plan](docs/seo-research.md) for the queries behind the guides.
 
 ## Where things are
 
