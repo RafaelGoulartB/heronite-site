@@ -42,6 +42,7 @@ const packages = [
       {packages.length === 3
         ? packages.map((p) => <a class="btn btn-ghost btn-pkg" href={p.href}>{p.label}</a>)
         : <a class="btn btn-ghost" href={site.releases}>{t.packages}</a>}
+      <a class="btn btn-ghost btn-pkg" href={localize(lang, '/docs/installation/#nix--nixos')}>NixOS</a>
     </div>
     <p class="fine" set:html={fill(t.linuxFineHtml, { releases: site.releases, install: localize(lang, '/docs/installation/') })} />
     <p class="deck-line"><Icon name="steam" /><span set:html={fill(t.deckHtml, { guide: localize(lang, '/guides/steam-deck/') })} /></p>

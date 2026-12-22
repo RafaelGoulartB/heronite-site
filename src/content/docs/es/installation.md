@@ -4,7 +4,7 @@ navLabel: "Instalación"
 description: "Cómo instalar Heronite en Windows 10 y 11 o cualquier distro de Linux: instalador, zip portable, AppImage, .deb, .rpm y Arch, actualizar y desinstalar."
 section: Start
 order: 1
-updated: 2026-11-04
+updated: 2026-12-22
 ---
 
 Cada [versión](https://github.com/RafaelGoulartB/Heronite/releases/latest) incluye paquetes para Linux y Windows. Todos son de 64 bits (x86_64).
@@ -42,6 +42,10 @@ El archivo `portable.txt` junto a `heronite.exe` hace portable a una copia. Bór
 | Arch, Manjaro, EndeavourOS, CachyOS | `heronite-<version>-1-x86_64.pkg.tar.zst` | `sudo pacman -U heronite-*-x86_64.pkg.tar.zst` |
 
 Instala antes un controlador de Vulkan que funcione: Mesa para AMD e Intel, el controlador propietario para NVIDIA. Heronite usa Vulkan para mostrar su ventana. Los paquetes instalan el programa como `heronite-rs`.
+
+### Nix / NixOS
+
+Ejecuta el flake oficial con `nix run github:RafaelGoulartB/Heronite`. Para instalarlo en el sistema, consulta el [NixOS módulo](https://github.com/RafaelGoulartB/Heronite#%EF%B8%8F-nixos-and-nix) (`programs.heronite`).
 
 ### Herramientas opcionales para más funciones
 

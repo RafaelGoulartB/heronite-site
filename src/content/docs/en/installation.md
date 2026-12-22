@@ -4,7 +4,7 @@ navLabel: "Installation"
 description: "Install Heronite on Windows 10 and 11 or any Linux distribution: installer, portable zip, AppImage, .deb, .rpm and Arch packages, updates, removal."
 section: Start
 order: 1
-updated: 2026-11-04
+updated: 2026-12-22
 ---
 
 Every [release](https://github.com/RafaelGoulartB/Heronite/releases/latest) has packages for Linux and Windows. All of them are 64-bit (x86_64).
@@ -42,6 +42,10 @@ The `portable.txt` file next to `heronite.exe` makes a copy portable. Delete it 
 | Arch, Manjaro, EndeavourOS, CachyOS | `heronite-<version>-1-x86_64.pkg.tar.zst` | `sudo pacman -U heronite-*-x86_64.pkg.tar.zst` |
 
 Install a working Vulkan driver first: Mesa for AMD and Intel, the proprietary driver for NVIDIA. Heronite draws its window with Vulkan. The packages install the program as `heronite-rs`.
+
+### Nix / NixOS
+
+Run the official flake with `nix run github:RafaelGoulartB/Heronite`. For a system installation, see the [NixOS module](https://github.com/RafaelGoulartB/Heronite#%EF%B8%8F-nixos-and-nix) (`programs.heronite`).
 
 ### Optional tools for extra features
 
