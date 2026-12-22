@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/wine-manager.webp
 heroAlt: "Heronite's Wine Manager listing Proton-CachyOS, GE-Proton, DW-Proton, UMU-Proton, Proton-EM and Proton-Sarek, with a table of Proton-CachyOS versions, release dates, sizes and Install buttons."
 og: /og/lutris.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Imports your Lutris games
     text: On Linux, the games in Lutris's library carry over and stay in sync.
@@ -77,6 +77,8 @@ Both are free, open source (GPL-3.0) launchers. Both run Windows games through W
 ![Heronite's Collection with games grouped into Playing and On Going, and one game open with its details and play timeline.](../../../assets/screenshots/collection.webp)
 
 *The Collection: grouped games, play time and a session timeline.*
+
+Choosing between two Linux launchers for a particular game? [Compare Heroic and Lutris](/compare/heroic-vs-lutris/) by store and installer.
 
 ## How do I switch from Lutris to Heronite?
 

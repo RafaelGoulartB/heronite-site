@@ -10,10 +10,10 @@ order: 1
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "Heronite's Collection: game covers grouped into Playing and On Going with play time under each, and ELDEN RING open with its cover, Play button, details and a timeline of play sessions."
 og: /og/playnite.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Imports from Playnite
-    text: On Windows, Heronite imports your installed Playnite games with their play time.
+    text: Import games, ratings, images and Game Activity sessions on Windows.
   - title: Wine and Proton built in
     text: On Linux, pick a Wine or Proton build per game.
   - title: Find anything fast
@@ -24,7 +24,7 @@ faq:
   - q: Which launcher can I use instead of Playnite on Linux?
     a: Heronite, which brings your stores, emulators and own games into one library. Heroic and Lutris also run on Linux.
   - q: Does Heronite have add-ons and themes like Playnite?
-    a: No add-on system. You can edit console mode themes and share them as files.
+    a: Yes. Heronite has its own [extensions and themes](/addons/). Playnite plugins need a Heronite version to work here.
   - q: Does Heronite work on the Steam Deck?
     a: Yes. It runs as an AppImage in SteamOS desktop mode, and in Gaming Mode as a non-Steam game. See the [Steam Deck guide](/guides/steam-deck/).
 related:
@@ -46,8 +46,8 @@ related:
 | Emulation | Yes | Yes |
 | Play time tracking | Statistics and a journal | Yes |
 | Console mode | Yes, with themes | Yes, fullscreen mode |
-| Plugins and scripts | No | Yes |
-| Themes | Console mode themes | Yes |
+| Add-ons | [Heronite extensions](/addons/extensions/) | Plugins and scripts |
+| Themes | Desktop and console mode | Yes |
 | Runs Windows games on Linux | Yes, through Wine or Proton | Not applicable |
 | Import from the other launcher | Yes, on Windows | Not applicable |
 
@@ -84,16 +84,22 @@ Both are free and open source. Both pull games from several stores into one libr
 
 *Console mode home: a featured game and a shelf to continue playing.*
 
+## What if I'm moving from Windows to Linux?
+
+Direct Playnite import works on Windows. If you still have your Windows PC, import the library there and [back up your game saves](/features/saves-and-backups/) before changing systems.
+
+On Linux, connect your stores in Heronite and test one game first. For a Windows-only title, choose [Wine or Proton](/features/wine-and-proton/) and check that your save loads where you left off. A shortcut that relies on Playnite on Windows needs a launch method that works on Linux.
+
 ## How do I switch from Playnite to Heronite?
 
-On Windows, Heronite imports the games Playnite has installed. It only reads Playnite's files, so Playnite keeps working.
+On Windows, Heronite can also import uninstalled games and store games. The import only reads Playnite’s files.
 
 1. **Log in to your stores.** Open **Stores** (<kbd>Ctrl</kbd> <kbd>4</kbd>) and log in to Epic Games, GOG and Amazon Games. Steam needs no login.
 2. **Import Playnite's games.** Close Playnite, then in **Settings → Other launchers** turn on **Bring its games in** under Playnite. Its installed games appear with their covers and play time, and still launch through Playnite.
 3. **Add any other games.** Press <kbd>Ctrl</kbd> <kbd>N</kbd> to add a program, or choose **Add from folder** in the ☰ menu to add every game in a folder.
 4. **Detect your emulators and scan your ROM folders.** On the **Emulators** page (<kbd>Ctrl</kbd> <kbd>5</kbd>), press **Detect emulators**, then **Scan now**.
 
-Heronite leaves out Playnite's Steam, Epic, GOG and Amazon games, because it imports those from the stores directly. Tags, completion status and notes stay in Playnite.
+Heronite can bring in ratings, completion statuses, artwork and sessions recorded by Game Activity. For achievements, use the [Import PA Achievements extension](/addons/extensions/) with a CSV export from PlayniteAchievements.
 
 On Windows, Heronite adds games installed by the Epic Games Launcher, GOG Galaxy or the Amazon Games app, without downloading them again. For Epic games you never played in Heronite, it can take in the play time Epic recorded.
 

@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/command-palette.webp
 heroAlt: "Heronite's Ctrl+K palette searching “contr”: Control from Epic and CONTROL Ultimate Edition from Steam in the same list, with play time and actions to play, open settings or the game's folder."
 og: /og/heroic.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Same store tools
     text: Both log in and download through the same open source tools.
@@ -75,6 +75,8 @@ Both are GPL-3.0 and use the same open source store tools: legendary for Epic Ga
 - **You want a deeper play history.** Heronite records every session for [statistics](/features/play-time-tracking/), a yearly backlog goal, a journal and a year in review.
 - **You want console mode you can restyle.** [Console mode](/features/console-mode/) has eight layouts and seven themes you can edit and share as a file.
 - **You play on several PCs.** **Settings → Cloud** keeps one library on each, such as both systems of a dual boot ([saves and backups](/features/saves-and-backups/)).
+
+Choosing between two Linux launchers for a particular game? [Compare Heroic and Lutris](/compare/heroic-vs-lutris/) by store and installer.
 
 ## How do I switch from Heroic to Heronite?
 

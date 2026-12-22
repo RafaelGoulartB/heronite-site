@@ -1,5 +1,5 @@
 ---
-title: "Launcher e biblioteca de jogos para Linux | Heronite"
+title: "Launcher para reunir seus jogos no Linux e Windows | Heronite"
 description: "Gerencie todos os jogos de PC numa biblioteca no Linux e no Windows. Agrupe, filtre e edite em lote jogos da Steam, Epic, GOG, Amazon e emuladores."
 eyebrow: Biblioteca de jogos
 headline: "Um gerenciador de biblioteca de jogos para Linux e Windows"
@@ -7,10 +7,10 @@ lead: "O Heronite é um launcher de jogos e gerenciador de biblioteca para Linux
 navLabel: Biblioteca de jogos
 summary: "Uma Coleção para todas as lojas, emuladores e jogos avulsos, com presets, grupos, edição em lote e paleta de comandos."
 order: 1
-hero: ../../../assets/screenshots/collection.webp
-heroAlt: "A Coleção do Heronite: capas de jogos agrupadas em Jogando e Em andamento com o tempo de jogo embaixo de cada uma, e ELDEN RING aberto com capa, botão Jogar, detalhes e uma linha do tempo das sessões de jogo."
+hero: ../../../assets/screenshots/focus-ori.webp
+heroAlt: "Modo Foco do Heronite com Ori and the Will of the Wisps, capa, capturas e estimativas do How Long To Beat."
 og: /og/game-library.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Agrupe do seu jeito
     text: Por status, loja, gênero ou série, em lista ou em grade.
@@ -43,6 +43,16 @@ related:
 - **Microsoft Store e PC Game Pass (Windows):** o Heronite adiciona os jogos instalados pelo app Xbox, sem login.
 - **Emuladores:** o Heronite [detecta](/pt-br/features/emulation/) os emuladores e escaneia suas pastas de ROMs.
 - **Outros launchers:** os jogos do Heroic, Lutris, Bottles e Faugus no Linux, e os do Playnite no Windows, são importados e ficam sincronizados.
+
+## Preciso reinstalar meus jogos para juntar as bibliotecas?
+
+Comece pelo que já está instalado. Se você joga pela Steam e usa o Lutris para um jogo antigo, deixe os dois instalados. No Linux, abra **Configurações → Outros launchers** e ative a importação do Lutris. Abra o jogo pela Coleção para testar. O Lutris continua cuidando da configuração que você já usava.
+
+Para decidir como trazer os outros jogos, veja [quando usar Heroic ou Lutris](/pt-br/compare/heroic-vs-lutris/) ou [como importar do Playnite no Windows](/pt-br/compare/playnite/).
+
+## Como organizar jogos que ainda não instalei?
+
+Abra **Adicionar jogo → Sem arquivos ainda** e informe o nome. O jogo entra como **Planejo jogar**. Use o filtro de status para ver a fila. [Extensões](/pt-br/addons/extensions/) também podem adicionar filtros e opções de ordenação.
 
 ## Como adicionar um jogo que não é de uma loja?
 

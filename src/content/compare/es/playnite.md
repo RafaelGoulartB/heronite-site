@@ -10,10 +10,10 @@ order: 1
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "La Colección de Heronite: portadas de juegos agrupadas en Jugando y En curso con el tiempo de juego debajo, y ELDEN RING abierto con su portada, el botón Jugar, los detalles y una línea de tiempo de sesiones de juego."
 og: /og/playnite.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Importa desde Playnite"
-    text: "En Windows, Heronite importa tus juegos instalados de Playnite con su tiempo de juego."
+    text: Importa juegos, valoraciones, imágenes y sesiones de Game Activity en Windows.
   - title: "Wine y Proton integrados"
     text: "En Linux, elige una versión de Wine o Proton para cada juego."
   - title: "Encuentra todo rápido"
@@ -24,7 +24,7 @@ faq:
   - q: "¿Qué lanzador puedo usar en lugar de Playnite en Linux?"
     a: "Heronite, que reúne tus tiendas, emuladores y tus propios juegos en una biblioteca. Heroic y Lutris también funcionan en Linux."
   - q: "¿Heronite tiene complementos y temas como Playnite?"
-    a: "No tiene un sistema de complementos. Puedes editar los temas del modo consola y compartirlos como archivos."
+    a: Sí. Heronite tiene sus propias [extensiones y temas](/addons/). Los complementos de Playnite necesitan una versión para Heronite.
   - q: "¿Heronite funciona en la Steam Deck?"
     a: "Sí. Funciona como AppImage en el modo escritorio de SteamOS, y en el Modo Juego como juego que no es de Steam. Mira la [guía de la Steam Deck](/guides/steam-deck/)."
 related:
@@ -46,8 +46,8 @@ related:
 | Emulación | Sí | Sí |
 | Registro del tiempo de juego | Estadísticas y un diario | Sí |
 | Modo consola | Sí, con temas | Sí, modo pantalla completa |
-| Complementos y scripts | No | Sí |
-| Temas | Temas del modo consola | Sí |
+| Complementos | [Extensiones de Heronite](/es/addons/extensions/) | Plugins y scripts |
+| Temas | Escritorio y modo consola | Sí |
 | Ejecuta juegos de Windows en Linux | Sí, con Wine o Proton | No aplica |
 | Importar desde el otro lanzador | Sí, en Windows | No aplica |
 
@@ -84,16 +84,22 @@ Los dos son gratuitos y de código abierto. Los dos reúnen juegos de varias tie
 
 *Inicio del modo consola: un juego destacado y un estante para seguir jugando.*
 
+## ¿Y si paso de Windows a Linux?
+
+La importación directa de Playnite funciona en Windows. Si todavía tienes acceso al PC anterior, importa la biblioteca allí y [haz una copia de tus partidas](/es/features/saves-and-backups/) antes de cambiar de sistema.
+
+En Linux, conecta tus tiendas en Heronite y prueba primero un juego. Para un título exclusivo de Windows, elige [Wine o Proton](/es/features/wine-and-proton/) y comprueba que la partida continúa donde la dejaste. Un acceso directo que depende de Playnite en Windows necesita otro método de inicio en Linux.
+
 ## ¿Cómo cambio de Playnite a Heronite?
 
-En Windows, Heronite importa los juegos que Playnite tiene instalados. Solo lee los archivos de Playnite, así que Playnite sigue funcionando.
+En Windows, Heronite también puede importar juegos de tiendas y juegos sin instalar. La importación solo lee los archivos de Playnite.
 
 1. **Inicia sesión en tus tiendas.** Abre **Tiendas** (<kbd>Ctrl</kbd> <kbd>4</kbd>) e inicia sesión en Epic Games, GOG y Amazon Games. Steam no necesita iniciar sesión.
 2. **Importa los juegos de Playnite.** Cierra Playnite y, en **Ajustes → Otros launchers**, activa **Importar sus juegos** en Playnite. Los juegos instalados de Playnite aparecen con sus carátulas y su tiempo de juego, y se siguen iniciando con Playnite.
 3. **Añade el resto de tus juegos.** Pulsa <kbd>Ctrl</kbd> <kbd>N</kbd> para añadir un programa, o elige **Añadir desde una carpeta** en el menú ☰ para añadir todos los juegos de una carpeta.
 4. **Detecta tus emuladores y escanea tus carpetas de ROMs.** En la página **Emuladores** (<kbd>Ctrl</kbd> <kbd>5</kbd>), haz clic en **Detectar emuladores** y luego en **Escanear ahora**.
 
-Heronite deja fuera los juegos de Steam, Epic, GOG y Amazon de Playnite, porque los importa directamente de las tiendas. Las etiquetas, el estado de completado y las notas se quedan en Playnite.
+Heronite puede importar valoraciones, estados de finalización, imágenes y sesiones de Game Activity. Para los logros, usa la [extensión Import PA Achievements](/es/addons/extensions/) con el CSV exportado por PlayniteAchievements.
 
 En Windows, Heronite añade los juegos instalados con el Epic Games Launcher, GOG Galaxy o la app de Amazon Games, sin descargarlos otra vez. Para los juegos de Epic que nunca jugaste en Heronite, puede traer el tiempo de juego que Epic registró.
 

@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/command-palette.webp
 heroAlt: "La paleta Ctrl+K de Heronite buscando “contr”: Control de Epic y CONTROL Ultimate Edition de Steam en la misma lista, con el tiempo de juego y acciones para jugar, abrir los ajustes o la carpeta del juego."
 og: /og/heroic.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: "Las mismas herramientas"
     text: "Los dos inician sesión y descargan con las mismas herramientas de código abierto."
@@ -75,6 +75,8 @@ Los dos son GPL-3.0 y usan las mismas herramientas de código abierto no oficial
 - **Quieres un historial de juego más completo.** Heronite registra cada sesión para las [estadísticas](/es/features/play-time-tracking/), una meta anual de backlog, un diario y un resumen del año.
 - **Quieres un modo consola que puedas personalizar.** El [modo consola](/es/features/console-mode/) tiene ocho diseños y siete temas que puedes editar y compartir como archivo.
 - **Juegas en varios PC.** **Ajustes → Nube** mantiene una sola biblioteca en cada uno, por ejemplo en los dos sistemas de un arranque dual ([partidas guardadas y copias](/es/features/saves-and-backups/)).
+
+Si dudas entre dos lanzadores de Linux, [compara Heroic y Lutris](/es/compare/heroic-vs-lutris/) según la tienda y el instalador de cada juego.
 
 ## ¿Cómo cambio de Heroic a Heronite?
 

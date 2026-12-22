@@ -61,6 +61,9 @@ const downloadText = new Intl.NumberFormat(numberFormat, { notation: 'compact', 
 
 // The stores by how they get into the library: read with no login, logged in once, or run in their
 // own Wine prefix on Linux.
+// The migration rows describe one launcher each. The direct comparison has its own link.
+const migrationPages = compare.filter((entry) => Object.hasOwn(t.switch.lines, slugOf(entry)));
+const linuxComparison = compare.find((entry) => slugOf(entry) === 'heroic-vs-lutris');
 const storeGroups = [stores.slice(0, 1), stores.slice(1, 4), stores.slice(4)];
 
 // A store logo for the guides that are about one store.
@@ -233,9 +236,10 @@ const softwareApplication = {
       <div class="switch-copy">
         <h2 class="h2" id="h-switch">{t.switch.headline}</h2>
         <p class="lead">{t.switch.lead}</p>
+        {linuxComparison && <a class="more-link" href={articleUrl('compare', slugOf(linuxComparison), lang)}>{linuxComparison.data.navLabel} &rarr;</a>}
       </div>
       <ul class="switch-list">
-        {compare.map((c) => {
+        {migrationPages.map((c) => {
           const slug = slugOf(c);
           return (
             <li>

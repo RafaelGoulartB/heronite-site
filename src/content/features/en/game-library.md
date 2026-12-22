@@ -1,5 +1,5 @@
 ---
-title: "Linux Game Launcher and Library Manager | Heronite"
+title: "All-in-One Game Launcher for Linux and Windows | Heronite"
 description: "Manage every PC game in one library on Linux and Windows. Group, filter, search and bulk edit Steam, Epic, GOG, Amazon and emulated games together."
 eyebrow: Game library
 headline: "One game library manager for Linux and Windows"
@@ -7,10 +7,10 @@ lead: "Heronite is a Linux and Windows game launcher and library manager. Its Co
 navLabel: Game library
 summary: "One Collection for every store, emulator and loose game, with views, groups, bulk edits and a command palette."
 order: 1
-hero: ../../../assets/screenshots/collection.webp
-heroAlt: "Heronite's Collection: game covers grouped into Playing and On Going with play time under each, and ELDEN RING open with its cover, Play button, details and a timeline of play sessions."
+hero: ../../../assets/screenshots/focus-ori.webp
+heroAlt: "Focus view in Heronite with Ori and the Will of the Wisps, its artwork, screenshots and How Long To Beat estimates."
 og: /og/game-library.jpg
-updated: 2026-11-04
+updated: 2026-12-22
 highlights:
   - title: Grouped your way
     text: Group by status, store, genre or series, as a list or a grid.
@@ -43,6 +43,16 @@ related:
 - **Microsoft Store and PC Game Pass (Windows):** Heronite adds games installed by the Xbox app, with no login.
 - **Emulators:** Heronite [detects them](/features/emulation/) and scans your ROM folders.
 - **Other launchers:** Heroic, Lutris, Bottles and Faugus games on Linux, and Playnite games on Windows, imported and kept in sync.
+
+## Do I need to reinstall games to combine my libraries?
+
+Start with what is already installed. If you play Steam games and use Lutris for an older title, keep both installed. On Linux, open **Settings → Other launchers** and enable Lutris import. Launch the game from your Collection to test it. Lutris still handles the setup you already use.
+
+For the rest of your library, see [when to use Heroic or Lutris](/compare/heroic-vs-lutris/) or [how to import from Playnite on Windows](/compare/playnite/).
+
+## Can I track games before I install them?
+
+Open **Add game → No files yet** and enter a name. Heronite adds the game as **Plan to Play**. Use the status filter to see your backlog. [Extensions](/addons/extensions/) can add filters and sort orders of their own.
 
 ## How do I add a game that is not from a store?
 
