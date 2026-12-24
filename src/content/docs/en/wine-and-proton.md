@@ -4,7 +4,7 @@ navLabel: "Wine and Proton"
 description: "Run Windows games on Linux with Heronite: Wine Manager, Proton builds, prefixes, per-game options like DXVK and gamescope, sandbox and anti-cheat."
 section: Guides
 order: 3
-updated: 2026-11-04
+updated: 2026-12-24
 ---
 
 Heronite runs Windows games on Linux through Wine or Proton. Change any option below per game in **Game settings → Compatibility**, or for all games in Settings. When a game won't start, Heronite suggests a fix: see [Troubleshooting](/docs/troubleshooting/#a-game-wont-start-linux).
@@ -47,6 +47,8 @@ The Wine Manager lists your prefixes. In **Game settings → Compatibility**, th
 - Wayland instead of X11 (needs a Wine build with Wayland support)
 - Scripts to run before and after the game, and programs to run alongside it (like trainers)
 - Launch presets to reuse in other games
+
+To see frame rate and temperatures in a game, [configure MangoHud](/docs/mangohud/). When using **Run .exe in prefix**, you can choose from the last eight programs run in that prefix.
 
 ## Sandbox
 

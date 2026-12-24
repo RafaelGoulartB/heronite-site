@@ -10,7 +10,7 @@ order: 4
 hero: ../../../assets/screenshots/game-settings.webp
 heroAlt: "Configurações do jogo Control na aba Compatibilidade: a versão do Proton definida como GE-Proton-latest com nota Platinum no ProtonDB, o prefixo Wine e a pasta dele, os botões Winecfg e Winetricks e o campo de ID do umu."
 og: /og/wine-and-proton.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Versões compartilhadas com a Steam
     text: Coloque versões do Proton na compatibilitytools.d da Steam para a Steam usar também.
@@ -91,6 +91,10 @@ Abra **Configurações do jogo → Desempenho** e selecione **MAKO FG** na gera�
 5. Em **Geração de quadros**, ligue **Geração de quadros do Lossless Scaling**.
 
 Funciona com jogos Vulkan, DXVK e VKD3D, não com OpenGL.
+
+### Como ver FPS e temperatura no Linux?
+
+Abra **Configurações → MangoHud** para escolher as métricas e testar o layout sobre a arte do jogo. O [guia do MangoHud](/pt-br/docs/mangohud/) mostra como ativá-lo também nos jogos da Steam, inclusive na versão Flatpak.
 
 ## Posso colocar um jogo do Windows em um sandbox?
 

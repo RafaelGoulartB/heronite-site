@@ -4,7 +4,7 @@ navLabel: "Wine e Proton"
 description: "Wine e Proton no Linux com o Heronite para rodar jogos do Windows: Gerenciador do Wine, versões do Proton, prefixos, DXVK, gamescope, sandbox e anti-cheat."
 section: Guides
 order: 3
-updated: 2026-11-04
+updated: 2026-12-24
 ---
 
 O Heronite roda jogos do Windows no Linux pelo Wine ou pelo Proton. Mude qualquer opção abaixo por jogo em **Configurações do jogo → Compatibilidade**, ou para todos os jogos em Configurações. Quando um jogo não abre, o Heronite sugere uma correção: veja [Solução de problemas](/pt-br/docs/troubleshooting/#um-jogo-não-abre-linux).
@@ -47,6 +47,8 @@ O Gerenciador do Wine lista seus prefixos. Em **Configurações do jogo → Comp
 - Wayland em vez de X11 (precisa de uma versão do Wine com suporte a Wayland)
 - Scripts para rodar antes e depois do jogo, e programas para rodar junto com ele (como trainers)
 - Presets de inicialização para reutilizar em outros jogos
+
+Para acompanhar FPS e temperatura sobre o jogo, [configure o MangoHud](/pt-br/docs/mangohud/). Ao usar **Executar .exe no prefixo**, você pode escolher entre os oito últimos programas executados naquele prefixo.
 
 ## Sandbox
 

@@ -4,7 +4,7 @@ navLabel: "Stores and launchers"
 description: "How Heronite handles Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft, Rockstar, the Microsoft Store, Heroic, Lutris and Playnite."
 section: Guides
 order: 1
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 Heronite puts your games from Steam, Epic Games, GOG, Amazon Games, store apps and other launchers into one library.
@@ -16,6 +16,8 @@ No login needed. Heronite reads your Steam libraries and keeps them in sync, and
 - **Linux:** it finds Steam in `~/.steam/steam`, `~/.local/share/Steam`, the Flatpak (`~/.var/app/com.valvesoftware.Steam/.local/share/Steam`), and the Snap (`~/snap/steam/common/.local/share/Steam`).
 - **Windows:** it finds Steam from the registry, or in `C:\Program Files (x86)\Steam`.
 
+If both native Steam and Flatpak Steam are installed, Heronite launches each game through the client that installed it. On Linux, see how to [set up MangoHud for Steam](/docs/mangohud/).
+
 ### Run a trainer with a Steam game (Windows)
 
 1. Open the game's **Game settings → Launch**.
@@ -23,6 +25,8 @@ No login needed. Heronite reads your Steam libraries and keeps them in sync, and
 3. Play the game from Heronite.
 
 Heronite closes the trainer when the game ends. **Scripts** on the same tab run before the game starts and after it exits. A game started from Steam itself gets neither.
+
+Turn off an entry in **Programs alongside the game** to skip launching it. The entry and its delay stay in the list until you turn it back on.
 
 ## Log in to Epic Games, GOG, and Amazon Games
 
