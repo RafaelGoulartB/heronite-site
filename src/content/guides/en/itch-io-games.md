@@ -10,7 +10,7 @@ order: 8
 hero: "../../../assets/screenshots/library-grid.webp"
 heroAlt: "Heronite showing the library in grid view."
 og: "/og/itch-io-games.jpg"
-updated: "2026-12-22"
+updated: 2026-12-24
 related: ["/features/stores/", "/guides/steam-deck/", "/guides/install-ge-proton/"]
 ---
 
@@ -25,6 +25,12 @@ related: ["/features/stores/", "/guides/steam-deck/", "/guides/install-ge-proton
 Select the game and press **Install**. Follow its progress in the same download queue as Epic and GOG. Heronite uses butler for downloads and updates.
 
 On Linux, prefer the native Linux build when available. For Windows games, choose a compatible [Wine or Proton build](/features/wine-and-proton/) in the game’s settings. If the game fails to launch, check which file the developer offers and [try GE-Proton](/guides/install-ge-proton/).
+
+## Can I keep two versions of the same itch.io game?
+
+Open **Files and versions…** in the game's actions. If the developer offers several builds, install the one you want to try alongside your current copy. You can launch each file separately.
+
+Choose **Make main** on the build you want **Play** to start. The builds share game settings and playtime in Heronite. To remove only one build, uninstall that file from the list. Uninstalling the whole game removes every build.
 
 ## Why is a game missing?
 

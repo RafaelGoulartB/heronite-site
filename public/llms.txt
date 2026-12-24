@@ -1,6 +1,6 @@
 # Heronite
 
-> Heronite is a free, open source (GPL-3.0) game launcher for Linux and Windows, written in Rust. It brings Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect, Rockstar Games, emulated and DRM-free games into one library, records every play session, and has a controller-first console mode.
+> Heronite is a free, open source (GPL-3.0) game launcher for Linux and Windows, written in Rust. It brings Steam, Epic Games, GOG, Amazon Games, itch.io, Battle.net, EA app, Ubisoft Connect, Rockstar Games, emulated and DRM-free games into one library, records every play session, and has a controller-first console mode.
 
 ## Start
 - [Download](https://heronite.app/download/): Windows installer and portable zip, Linux AppImage, .deb, .rpm and Arch packages
@@ -10,12 +10,16 @@
 
 ## Add-ons
 - [Add-ons](https://heronite.app/addons/): desktop themes, console mode themes and metadata sources, and how installing them stays safe
+- [Extensions](https://heronite.app/addons/extensions/): browse extensions and see what they add to game pages
 - [Desktop themes](https://heronite.app/addons/desktop-themes/): install Bento Grid, Classic Client, Frosted Glass or any .heronite-theme; make one
 - [Console mode themes](https://heronite.app/addons/console-themes/): install Green Arc, Dusk Shelves or any .heronite-console-theme; make one in Settings
 - [Metadata sources](https://heronite.app/addons/metadata-sources/): Wikipedia, VNDB and DLsite; write a source.toml and source.js
 - [Make and share an add-on](https://heronite.app/addons/make-and-share/): add an entry to Heronite's list (heronite-addons) by pull request
 
 ## Guides
+- [Emulators and ROMs](https://heronite.app/features/emulation/): install emulators and group ROM versions and discs by game
+- [Software](https://heronite.app/features/game-library/#software): launch companion apps without counting playtime
+- [MangoHud on Linux](https://heronite.app/docs/mangohud/): set up the performance overlay for native and Flatpak Steam
 - [Guides](https://heronite.app/guides/): Epic Games, GOG, Amazon, Battle.net, EA app, Ubisoft Connect and Rockstar on Linux; Steam Deck; installing GE-Proton
 
 ## Comparisons

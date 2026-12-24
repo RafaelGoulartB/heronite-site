@@ -10,7 +10,7 @@ order: 8
 hero: "../../../assets/screenshots/library-grid.webp"
 heroAlt: "Biblioteca do Heronite em grade."
 og: "/og/itch-io-games.jpg"
-updated: "2026-12-22"
+updated: 2026-12-24
 related: ["/features/stores/", "/guides/steam-deck/", "/guides/install-ge-proton/"]
 ---
 
@@ -25,6 +25,12 @@ related: ["/features/stores/", "/guides/steam-deck/", "/guides/install-ge-proton
 Selecione o jogo e clique em **Instalar**. Acompanhe o progresso na mesma fila de downloads da Epic e da GOG. O Heronite usa o butler para baixar e atualizar os jogos.
 
 No Linux, prefira a versão nativa quando disponível. Para jogos de Windows, escolha uma versão compatível do [Wine ou Proton](/pt-br/features/wine-and-proton/) nas configurações do jogo. Se o jogo não abrir, confira o arquivo oferecido pelo desenvolvedor e [teste o GE-Proton](/pt-br/guides/install-ge-proton/).
+
+## Como manter duas versões do mesmo jogo?
+
+Nas ações do jogo, abra **Arquivos e versões…**. Se o desenvolvedor oferece mais de uma opção, instale a que quer testar sem remover a atual. Você pode abrir cada arquivo separadamente.
+
+Use **Tornar principal** na versão que o botão **Jogar** deve iniciar. As versões compartilham as configurações e o tempo de jogo no Heronite. Para remover só uma delas, desinstale o arquivo nessa lista. Desinstalar o jogo inteiro remove todas as versões.
 
 ## Por que um jogo não aparece?
 

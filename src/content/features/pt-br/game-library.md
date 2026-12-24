@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Modo Foco do Heronite com Ori and the Will of the Wisps, capa, capturas e estimativas do How Long To Beat."
 og: /og/game-library.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Agrupe do seu jeito
     text: Por status, loja, gênero ou série, em lista ou em grade.
@@ -69,6 +69,12 @@ Para adicionar vários jogos de uma vez, escolha **Adicionar de uma pasta** no m
 
 *Adicionando um jogo do Windows no Linux.*
 
+## Software
+
+Quer abrir o OBS antes de jogar sem contar esse tempo nas [estatísticas](/pt-br/features/play-time-tracking/)? Abra **☰ → Software**, escolha um programa detectado ou use **Adicionar um programa…**. Também funciona com gerenciadores de mods e ferramentas de controle.
+
+Ative **Mostrar também na biblioteca** para encontrar o programa na Coleção. Se preferir abrir seus favoritos pela barra superior, procure **Software** no menu ☰ e escolha **Fixar na barra superior**. Outras páginas e ações do menu também podem ser fixadas.
+
 ## Como agrupar, filtrar e ordenar meus jogos?
 
 O **Foco** é uma lista com um painel de detalhes: capa, capturas de tela, descrição e uma linha do tempo das sessões de jogo. A **grade** mostra só as capas.
@@ -82,6 +88,12 @@ Nos dois modos, agrupe os jogos por:
 - Ano de lançamento ou outro campo
 
 Salve filtros e ordenações como **presets**, como *Jogando agora*, *Pendentes*, *Finalizados* ou *Favoritos*.
+
+### Como organizar jogos por nota ou atividade recente?
+
+Dê notas com meias estrelas ou use uma escala de 0 a 100. Selecione vários jogos para avaliá-los de uma vez e agrupe a Coleção por nota para encontrar seus favoritos.
+
+**Atividade recente** usa a data em que você adicionou o jogo ou jogou pela última vez, a que for mais recente. Quando disponível, a data da compra na Epic, GOG ou itch.io conta como data de adição. Experimente a ordenação na prévia das opções de visualização.
 
 ## Como pesquisar na Coleção?
 

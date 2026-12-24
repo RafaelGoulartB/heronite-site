@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "Heronite's console mode: a carousel of the games in progress with Control in focus between Brotato and Crash Team Racing, its store, play time and status underneath, and tabs for All, Installed, Favourites and Playing."
 og: /og/console-mode.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Built for a controller
     text: The D-pad moves, A confirms, B goes back and LB and RB switch tabs.
@@ -88,6 +88,8 @@ Details such as score, developer and last played sit to the right.
 ![Heronite console game page for ELDEN RING with a list of Play, Status, Favourite, Game settings, Playtime and Back up saves (Ludusavi), and a details panel with score, developer, last played and features.](../../../assets/screenshots/console-game.webp)
 
 *ELDEN RING's game page in console mode.*
+
+The top bar shows network and Bluetooth status, computer battery and controller charge when available. To find a file on another drive, open the file picker and select that drive.
 
 ## Which layouts and tabs does console mode have?
 

@@ -10,7 +10,7 @@ order: 0
 hero: "../../../assets/screenshots/extensions.webp"
 heroAlt: "Catálogo de extensões do Heronite com as permissões de Boot Video e as entradas Custom Importer, Import PA Achievements e Library Exporter."
 og: "/og/extensions.jpg"
-updated: "2026-12-22"
+updated: 2026-12-24
 related: ["/addons/make-and-share/", "/guides/playstation-library/", "/compare/playnite/"]
 ---
 
@@ -34,6 +34,8 @@ As extensões rodam separadas do launcher. Todas passam por revisão antes de en
 - **Steam News** adiciona notícias e notas de atualização à página do jogo. Mude a posição do bloco em **Configurações → Aparência → Seções do jogo**.
 - **Boot Video** reproduz um vídeo ao abrir o app ou o modo console. **Viewer Mode** oculta as ações de jogar, instalar e desinstalar. Use `Ctrl+Alt+V` para alternar.
 - [PlayStation Library](/pt-br/guides/playstation-library/) lista os jogos de PS4 e PS5 que você jogou, com tempo de jogo e troféus.
+
+Extensões também podem exibir dados diretamente em **Informações rápidas** e **Detalhes** na página do jogo. Os campos dependem da extensão instalada.
 
 ## Posso criar a minha?
 

@@ -4,7 +4,7 @@ navLabel: "Getting started"
 description: "Set up your game library on Linux or Windows: log in to Epic, GOG and Amazon, add other games, learn the shortcuts, organize and play."
 section: Start
 order: 2
-updated: 2026-11-04
+updated: 2026-12-24
 ---
 
 Heronite builds your game library from Steam, your emulators, and the stores you log in to. [Install Heronite](/docs/installation/) first, on Linux or Windows.
@@ -72,3 +72,9 @@ The **command palette** (<kbd>Ctrl</kbd> <kbd>K</kbd>) opens any page, runs any 
 ## Use a controller (console mode)
 
 Turn on [console mode](/docs/console-mode/) from the command palette or the ☰ menu, or start Heronite with `--console`. To open it at startup or when a controller connects, use **Settings → Console mode**.
+
+## How do I run a program when Heronite starts?
+
+Use **Settings → Hooks** to run a program or script when Heronite opens, exits, gains or loses focus, or when any game starts or ends. Closing the window while Heronite stays in the tray does not trigger the exit action.
+
+For a shortcut to open OBS or a mod manager manually, use [Software](/features/game-library/#software).

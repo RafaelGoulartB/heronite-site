@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "O modo console do Heronite: um carrossel dos jogos em andamento com Control em foco entre Brotato e Crash Team Racing, a loja, o tempo de jogo e o status embaixo, e abas Todos, Instalados, Favoritos e Jogando."
 og: /og/console-mode.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Feito para controle
     text: O direcional move, A confirma, B volta e LB e RB trocam de aba.
@@ -88,6 +88,8 @@ Detalhes como nota, desenvolvedor e último jogo ficam à direita.
 ![A página do jogo ELDEN RING no modo console do Heronite com uma lista de Jogar, Status, Favorito, Configurações do jogo, Tempo de jogo e Fazer backup dos saves (Ludusavi), e um painel de detalhes com nota, desenvolvedor, último jogo e recursos.](../../../assets/screenshots/console-game.webp)
 
 *A página de ELDEN RING no modo console.*
+
+A barra superior mostra a conexão de rede, o Bluetooth, a bateria do computador e a carga do controle quando disponíveis. Para encontrar um arquivo em outro disco, abra o seletor de arquivos e escolha a unidade.
 
 ## Quais layouts e abas o modo console tem?
 

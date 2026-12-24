@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "A Biblioteca do modo console do Heronite: uma grade de capas de jogos, de A Plague Tale, Alan Wake e Baldur's Gate 3 até Black Myth: Wukong, com os filtros Mostrar, Ordenar e Status acima e 207 jogos na lista."
 og: /og/stores.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Steam sem login
     text: O Heronite encontra a versão nativa da Steam (pacote da distro), o Flatpak ou o Snap, e a Steam continua abrindo os jogos.
@@ -74,6 +74,12 @@ Não. O Heronite traz suas bibliotecas da Steam sem login e as mantém sincroniz
 ![A página de um jogo na Coleção do Heronite mostrando uma linha Biblioteca com Steam, o status Jogando e um botão Jogar ao lado da capa.](../../../assets/screenshots/collection.webp)
 
 *A página de um jogo da Steam, ao lado de jogos de outras lojas.*
+
+## Como ver quais DLCs da Steam eu tenho?
+
+Abra a página do jogo e procure **DLC**. Pesquise pelo nome de uma expansão ou filtre a lista para ver o que já está instalado e quanto espaço ocupa. Os dados continuam disponíveis depois de fechar a Steam.
+
+Se quiser a lista mais perto do topo, arraste a seção em **Configurações → Aparência → Seções do jogo**.
 
 ## Dá para jogar Battle.net, EA, Ubisoft e Rockstar?
 

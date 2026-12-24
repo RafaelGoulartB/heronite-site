@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "La Biblioteca del modo consola de Heronite: una cuadrícula de carátulas, desde A Plague Tale, Alan Wake y Baldur's Gate 3 hasta Black Myth: Wukong, con los filtros Mostrar, Ordenar y Estado arriba y 207 juegos en la lista."
 og: /og/stores.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Steam sin iniciar sesión
     text: Heronite lee la instalación normal de Steam, el Flatpak o el Snap, y Steam sigue iniciando sus juegos.
@@ -74,6 +74,12 @@ No. Heronite trae tus bibliotecas de Steam y las mantiene sincronizadas. En Linu
 ![La página de un juego en la Colección de Heronite, con una fila Biblioteca que dice Steam, el estado Jugando y un botón Jugar junto a la carátula.](../../../assets/screenshots/collection.webp)
 
 *La página de un juego de Steam, junto a juegos de otras tiendas.*
+
+## ¿Cómo veo qué DLC de Steam tengo?
+
+Abre la página del juego y busca **DLC**. Busca una expansión por nombre o filtra la lista para ver qué tienes instalado y cuánto espacio ocupa. Puedes consultarla incluso después de cerrar Steam.
+
+Para colocar la lista más arriba, arrastra la sección en **Ajustes → Apariencia → Secciones del juego**.
 
 ## ¿Puedo jugar a juegos de Battle.net, EA, Ubisoft y Rockstar?
 

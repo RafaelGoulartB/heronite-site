@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "Heronite's console mode Library: a grid of game covers from A Plague Tale, Alan Wake and Baldur's Gate 3 to Black Myth: Wukong, with Show, Sort and Status filters above and 207 games in the list."
 og: /og/stores.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Steam with no login
     text: Heronite reads Steam's regular install, Flatpak or Snap, and Steam still starts its games.
@@ -74,6 +74,12 @@ No. Heronite reads your Steam libraries and keeps them in sync. On Linux, it fin
 ![A game page in Heronite's Collection showing a Library row that says Steam, a Playing status and a Play button next to the cover.](../../../assets/screenshots/collection.webp)
 
 *A Steam game's page, next to games from other stores.*
+
+## How do I see which Steam DLC I own?
+
+Open the game's page and find **DLC**. Search for an expansion by name or filter the list to see what is installed and how much space it uses. You can still check the list after closing Steam.
+
+To move the list higher on the page, drag the section in **Settings → Appearance → Game sections**.
 
 ## Can I run Battle.net, EA, Ubisoft and Rockstar games?
 

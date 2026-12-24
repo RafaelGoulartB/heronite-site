@@ -10,7 +10,7 @@ order: 0
 hero: "../../../assets/screenshots/extensions.webp"
 heroAlt: "The Extensions browser in Heronite showing Boot Video permissions and the Custom Importer, Import PA Achievements and Library Exporter entries."
 og: "/og/extensions.jpg"
-updated: "2026-12-22"
+updated: 2026-12-24
 related: ["/addons/make-and-share/", "/guides/playstation-library/", "/compare/playnite/"]
 ---
 
@@ -34,6 +34,8 @@ Extensions run separately from the launcher. Each extension in the [catalogue](h
 - **Steam News** adds patch notes and news to the game page. Move that section in **Settings → Appearance → Game sections**.
 - **Boot Video** plays a video when the app or console mode starts. **Viewer Mode** hides Play, Install and Uninstall. Press `Ctrl+Alt+V` to toggle it.
 - [PlayStation Library](/guides/playstation-library/) lists the PS4 and PS5 games you played, their play time and trophies.
+
+Extensions can also display information in **Quick facts** and **Details** on a game's page. The fields depend on the extension you installed.
 
 ## Can I build my own?
 

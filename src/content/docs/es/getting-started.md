@@ -4,7 +4,7 @@ navLabel: "Primeros pasos"
 description: "Configura tu biblioteca de juegos en Linux o Windows: inicia sesión en Epic, GOG y Amazon, añade otros juegos, aprende los atajos, organiza y juega."
 section: Start
 order: 2
-updated: 2026-11-04
+updated: 2026-12-24
 ---
 
 Heronite crea tu biblioteca de juegos con Steam, tus emuladores y las tiendas en las que inicias sesión. Primero [instala Heronite](/es/docs/installation/), en Linux o Windows.
@@ -72,3 +72,9 @@ La **paleta de comandos** (<kbd>Ctrl</kbd> <kbd>K</kbd>) abre cualquier página,
 ## Usa un mando (modo consola)
 
 Activa el [modo consola](/es/docs/console-mode/) desde la paleta de comandos o el menú ☰, o inicia Heronite con `--console`. Para que se abra al iniciar o cuando se conecte un mando, usa **Ajustes → Modo consola**.
+
+## ¿Cómo abro un programa al iniciar Heronite?
+
+Usa **Ajustes → Hooks** para ejecutar un programa o script cuando Heronite se abre, se cierra, gana o pierde el foco, o cuando empieza o termina cualquier juego. Cerrar la ventana y dejar Heronite en la bandeja no activa la acción de salida.
+
+Si prefieres abrir OBS o un gestor de mods manualmente, crea un acceso directo en [Software](/es/features/game-library/#software).

@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "El modo consola de Heronite: un carrusel de los juegos en curso con Control enfocado entre Brotato y Crash Team Racing, su tienda, tiempo de juego y estado debajo, y pestañas Todos, Instalados, Favoritos y Jugando."
 og: /og/console-mode.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Pensado para un mando
     text: La cruceta mueve, A confirma, B vuelve y LB y RB cambian de pestaña.
@@ -88,6 +88,8 @@ Los detalles, como la puntuación, el desarrollador y la última partida, están
 ![La página de ELDEN RING en el modo consola de Heronite con una lista de Jugar, Estado, Favorito, Ajustes del juego, Tiempo de juego y Copia de guardados (Ludusavi), y un panel de detalles con puntuación, desarrollador, última vez jugado y características.](../../../assets/screenshots/console-game.webp)
 
 *La página de ELDEN RING en el modo consola.*
+
+La barra superior muestra el estado de la red y del Bluetooth, la batería del equipo y la carga del mando cuando están disponibles. Para buscar un archivo en otro disco, abre el selector de archivos y elige la unidad.
 
 ## ¿Qué diseños y pestañas tiene el modo consola?
 

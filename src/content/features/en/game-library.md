@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Focus view in Heronite with Ori and the Will of the Wisps, its artwork, screenshots and How Long To Beat estimates."
 og: /og/game-library.jpg
-updated: 2026-12-22
+updated: 2026-12-24
 highlights:
   - title: Grouped your way
     text: Group by status, store, genre or series, as a list or a grid.
@@ -69,6 +69,12 @@ To add many games at once, choose **Add from folder** in the ☰ menu.
 
 *Adding a Windows game on Linux.*
 
+## Software
+
+Want to open OBS before you play without adding recording time to your [game statistics](/features/play-time-tracking/)? Open **☰ → Software** and choose a detected program or **Add a program…**. You can also add a mod manager or a controller mapper.
+
+Turn on **Show in the library too** to find the program in your Collection. For quick access to your favorites, find **Software** in the ☰ menu and choose **Pin to the top bar**. You can pin other pages and actions from the same menu.
+
 ## How do I group, filter and sort my games?
 
 **Focus** is a list with a details panel: cover, screenshots, description and a timeline of play sessions. The **grid** shows covers only.
@@ -82,6 +88,12 @@ On either layout, group games by:
 - Release year or another field
 
 Save filters and sorting as **views**, such as *Playing now*, *Backlog*, *Finished* or *Favourites*.
+
+### How do I organize games by rating or recent activity?
+
+Use half stars or a scale out of 100. Select several games to rate them together, then group the Collection by rating to find your favorites.
+
+**Recent activity** uses the later of two dates, when you added a game and when you last played it. For Epic, GOG and itch.io, the purchase date counts as the date added when available. Try the sort order in the live preview in View options.
 
 ## How do I search the Collection?
 
