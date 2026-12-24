@@ -1,19 +1,19 @@
 ---
 title: "Emulator Frontend and ROM Launcher for Linux | Heronite"
-description: "Emulator frontend and ROM launcher for Linux and Windows: finds RetroArch, Dolphin and PCSX2, scans ROM folders and adds art to every game."
+description: "Install emulators in Heronite for Linux and Windows. Organize ROMs by system, group game versions and discs, and track progress with RetroAchievements."
 eyebrow: Emulation
 headline: "Emulator frontend and ROM launcher for Linux"
-lead: "Heronite is an emulator frontend for Linux and Windows. It detects your emulators and scans your ROM folders for retro and console games."
+lead: "Heronite brings PC and console games together on Linux and Windows. Install emulators from the app or use the ones you already have."
 navLabel: Emulation
-summary: "Detects 22 emulators and RetroArch cores, scans ROM folders, merges multi-disc games and shows RetroAchievements."
+summary: "Browse 24 emulators, scan your ROM folders and organize games by system, version and disc."
 order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "Heronite's Emulators page with cards for PCSX2 and RPCS3, each marked Native and Ready, listing its ROM folder with Scan now and Review buttons, and buttons to detect emulators, scan a folder and add a ROM folder."
 og: /og/emulation.jpg
-updated: 2026-11-13
+updated: 2026-12-24
 highlights:
-  - title: 22 emulators detected
-    text: RetroArch, Dolphin, PCSX2, Ryujinx and more, found on PATH or as Flatpaks.
+  - title: 24 emulators in the catalog
+    text: Check what is already installed before downloading another emulator.
   - title: Scans for ROMs
     text: Point it at your ROM folders and every game gets art.
   - title: Multi-disc, merged
@@ -26,7 +26,7 @@ faq:
   - q: Is there a RetroArch frontend for Linux and Windows?
     a: Yes. Heronite finds RetroArch and its cores, and picks a default core for each system.
   - q: Does Heronite include emulators or ROMs?
-    a: No. You install the emulators and bring your ROMs.
+    a: Heronite ships without ROMs or preinstalled emulators. Install emulators from the catalog and add your own ROMs.
   - q: Can I use an emulator that is not on the list?
     a: Yes. Add a custom emulator by giving Heronite the program and its arguments.
 related:
@@ -40,17 +40,16 @@ Emulated games join the same library as your PC games, with play time and a time
 ## How do I set up emulation in Heronite?
 
 1. [Download Heronite](/download/) for Linux or Windows.
-2. Install the emulators you want.
-3. Put your ROMs in one subfolder per system.
-4. Open the **Emulators** page (<kbd>Ctrl</kbd> <kbd>5</kbd>).
-5. Choose **Detect emulators…** to find the ones installed on your PC.
-6. Press **Add ROM folder**, then choose the emulator and the folder with its ROMs.
+2. Open the **Emulators** page (<kbd>Ctrl</kbd> <kbd>5</kbd>).
+3. If you already have an emulator, choose **Detect emulators…**. Otherwise, choose **Add emulator → Install an emulator…**, pick an emulator and select an available installation method.
+4. While the download runs in the background, sort your ROMs into a subfolder for each system.
+5. Press **Add ROM folder**, then choose the emulator and the folder with its ROMs.
 
 Heronite scans the folder and adds its games. **Scan all folders now** picks up games you add later.
 
 ## Which emulators does Heronite support?
 
-Heronite supports the 22 emulators below and any custom one. Install them from your distribution, Flathub or their websites. Heronite finds them on `PATH`, as Flatpaks and as RetroArch cores.
+The catalog lists the 24 emulators below. Installation options depend on the emulator and your operating system. You can also add a custom emulator.
 
 | Emulator | Systems |
 |---|---|
@@ -65,6 +64,7 @@ Heronite supports the 22 emulators below and any custom one. Install them from y
 | Vita3K | PlayStation Vita |
 | Cemu | Wii U |
 | Ryujinx | Switch |
+| Eden | Switch |
 | Mupen64Plus | Nintendo 64 |
 | M64Py | Nintendo 64 |
 | gopher64 | Nintendo 64 |
@@ -73,6 +73,7 @@ Heronite supports the 22 emulators below and any custom one. Install them from y
 | DeSmuME | Nintendo DS |
 | mGBA | Game Boy, Game Boy Advance |
 | Xemu | Xbox |
+| Xenia | Xbox 360 |
 | Flycast | Dreamcast |
 | MAME | Arcade |
 | ScummVM | Adventure games |
@@ -125,6 +126,8 @@ On the first start, Heronite scans common ROM folders if they exist. On Linux th
 ## How are multi-disc games and save states handled?
 
 Games read from `.m3u`, `.cue` and `.gdi` files show up once in your library instead of once per disc. A game's page lets you continue from a **save state**, so you pick up where you left off.
+
+Filter by system to see one console at a time. You can group ROM versions for several games at once and combine discs stored in separate folders into one library entry. Your files stay in place.
 
 ## Do emulated games get covers and achievements?
 

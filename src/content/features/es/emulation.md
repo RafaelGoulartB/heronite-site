@@ -1,19 +1,19 @@
 ---
 title: "Frontend de emuladores y ROMs para Linux | Heronite"
-description: "Frontend de emuladores y lanzador de ROMs para Linux y Windows: encuentra RetroArch, Dolphin y PCSX2, escanea carpetas de ROMs y añade arte a cada juego."
+description: "Instala emuladores desde Heronite en Linux y Windows. Organiza tus ROMs por sistema, agrupa versiones y discos y consulta tus logros de RetroAchievements."
 eyebrow: Emulación
 headline: "Frontend de emuladores y lanzador de ROMs para Linux"
-lead: "Heronite es un frontend de emuladores para Linux y Windows. Detecta tus emuladores y escanea tus carpetas de ROMs de juegos retro y de consola."
+lead: "Heronite reúne juegos de PC y consola en Linux y Windows. Instala emuladores desde la aplicación o usa los que ya tienes."
 navLabel: Emulación
-summary: "Detecta 22 emuladores y núcleos de RetroArch, escanea carpetas de ROMs, une los juegos de varios discos y muestra RetroAchievements."
+summary: "Elige entre 24 emuladores, escanea las carpetas de ROMs y organiza tus juegos por sistema, versión y disco."
 order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "La página de Emuladores de Heronite con tarjetas de PCSX2 y RPCS3, cada una marcada como Nativo y Listo, con su carpeta de ROMs y los botones Escanear ahora y Revisar, y botones para detectar emuladores, escanear una carpeta y añadir una carpeta de ROMs."
 og: /og/emulation.jpg
-updated: 2026-11-13
+updated: 2026-12-24
 highlights:
-  - title: 22 emuladores detectados
-    text: RetroArch, Dolphin, PCSX2, Ryujinx y más, en el PATH o como Flatpak.
+  - title: 24 emuladores en el catálogo
+    text: Comprueba cuáles tienes instalados antes de descargar otro.
   - title: Escanea ROMs
     text: Añade tus carpetas de ROMs y cada juego recibe su arte.
   - title: Varios discos, unidos
@@ -26,7 +26,7 @@ faq:
   - q: ¿Hay un frontend de RetroArch para Linux y Windows?
     a: Sí. Heronite encuentra RetroArch y sus núcleos, y elige un núcleo por defecto para cada sistema.
   - q: ¿Heronite incluye emuladores o ROMs?
-    a: No. Tú instalas los emuladores y pones tus ROMs.
+    a: Heronite no incluye ROMs ni emuladores preinstalados. Puedes instalar emuladores desde el catálogo y añadir tus propias ROMs.
   - q: ¿Puedo usar un emulador que no está en la lista?
     a: Sí. Añade un emulador personalizado con su programa y sus argumentos.
 related:
@@ -40,17 +40,16 @@ Los juegos emulados se suman a la misma biblioteca que tus juegos de PC, con tie
 ## ¿Cómo configuro la emulación en Heronite?
 
 1. [Descarga Heronite](/es/download/) para Linux o Windows.
-2. Instala los emuladores que quieras.
-3. Pon tus ROMs en una subcarpeta por sistema.
-4. Abre la página **Emuladores** (<kbd>Ctrl</kbd> <kbd>5</kbd>).
-5. Elige **Detectar emuladores…** para encontrar los que tienes instalados.
-6. Haz clic en **Añadir carpeta de ROMs** y elige el emulador y la carpeta con sus ROMs.
+2. Abre la página **Emuladores** (<kbd>Ctrl</kbd> <kbd>5</kbd>).
+3. Si ya tienes un emulador, elige **Detectar emuladores…**. Para descargar otro, pulsa **Añadir emulador → Instalar un emulador…**, elige el emulador y uno de los métodos disponibles.
+4. Mientras la descarga continúa en segundo plano, organiza las ROMs en una subcarpeta por sistema.
+5. Haz clic en **Añadir carpeta de ROMs** y elige el emulador y la carpeta con sus ROMs.
 
 Heronite escanea la carpeta y añade sus juegos. **Escanear todas las carpetas ahora** encuentra los juegos que añadas después.
 
 ## ¿Qué emuladores son compatibles con Heronite?
 
-Heronite admite los 22 emuladores de abajo y cualquiera personalizado. Instálalos desde tu distribución, Flathub o sus sitios web. Heronite los encuentra en el `PATH`, como Flatpak y como núcleos de RetroArch.
+El catálogo incluye los 24 emuladores siguientes. Las opciones de instalación dependen del emulador y del sistema operativo. También puedes añadir un emulador personalizado.
 
 | Emulador | Sistemas |
 |---|---|
@@ -65,6 +64,7 @@ Heronite admite los 22 emuladores de abajo y cualquiera personalizado. Instálal
 | Vita3K | PlayStation Vita |
 | Cemu | Wii U |
 | Ryujinx | Switch |
+| Eden | Switch |
 | Mupen64Plus | Nintendo 64 |
 | M64Py | Nintendo 64 |
 | gopher64 | Nintendo 64 |
@@ -73,6 +73,7 @@ Heronite admite los 22 emuladores de abajo y cualquiera personalizado. Instálal
 | DeSmuME | Nintendo DS |
 | mGBA | Game Boy, Game Boy Advance |
 | Xemu | Xbox |
+| Xenia | Xbox 360 |
 | Flycast | Dreamcast |
 | MAME | Arcade |
 | ScummVM | Juegos de aventura |
@@ -125,6 +126,8 @@ Las [carpetas de ROMs](/es/docs/emulation/#carpetas-de-roms) tienen la lista com
 ## ¿Cómo maneja Heronite los juegos de varios discos y los estados guardados?
 
 Los juegos leídos desde archivos `.m3u`, `.cue` y `.gdi` aparecen una sola vez en tu biblioteca, no una vez por disco. La página de un juego te deja continuar desde un **estado guardado**, para seguir donde lo dejaste.
+
+Filtra por sistema para ver los juegos de una consola. Puedes agrupar versiones de ROMs de varios juegos a la vez y reunir discos de carpetas distintas en una sola entrada sin mover los archivos.
 
 ## ¿Los juegos emulados tienen carátulas y logros?
 

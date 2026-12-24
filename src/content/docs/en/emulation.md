@@ -4,10 +4,12 @@ navLabel: "Emulation"
 description: "Emulators and ROMs in Heronite: supported emulators, default RetroArch cores, ROM folder layout, multi-disc games and RetroAchievements."
 section: Guides
 order: 2
-updated: 2026-11-13
+updated: 2026-12-24
 ---
 
-Heronite adds your ROMs to the library with their art: it detects installed emulators and scans your ROM folders. Install the emulators first, from your distribution, Flathub, or their websites. Heronite finds them on `PATH`, as Flatpaks, and as RetroArch cores.
+Open **Emulators** with <kbd>Ctrl</kbd> <kbd>5</kbd>. Choose **Detect emulators…** for existing installations or **Add emulator → Install an emulator…** to browse the catalog. Choose a method available on your PC.
+
+Linux options include AppImage, Flatpak and distribution packages. On Windows, look for a portable build, winget or Scoop. Updating or removing an emulator downloaded by Heronite keeps your saves.
 
 ## Supported emulators
 
@@ -24,6 +26,7 @@ Heronite adds your ROMs to the library with their art: it detects installed emul
 | Vita3K | PlayStation Vita |
 | Cemu | Wii U |
 | Ryujinx | Switch |
+| Eden | Switch |
 | Mupen64Plus | Nintendo 64 |
 | M64Py | Nintendo 64 |
 | gopher64 | Nintendo 64 |
@@ -32,6 +35,7 @@ Heronite adds your ROMs to the library with their art: it detects installed emul
 | DeSmuME | Nintendo DS |
 | mGBA | Game Boy, Game Boy Advance |
 | Xemu | Xbox |
+| Xenia | Xbox 360 |
 | Flycast | Dreamcast |
 | MAME | Arcade |
 | ScummVM | Adventure games |

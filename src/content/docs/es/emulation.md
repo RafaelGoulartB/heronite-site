@@ -4,10 +4,12 @@ navLabel: "Emulación"
 description: "Emuladores y ROMs en Heronite: emuladores compatibles, núcleos de RetroArch por defecto, carpetas de ROMs, juegos de varios discos y RetroAchievements."
 section: Guides
 order: 2
-updated: 2026-11-13
+updated: 2026-12-24
 ---
 
-Heronite añade tus ROMs a la biblioteca con su arte: detecta los emuladores instalados y escanea tus carpetas de ROMs. Instala antes los emuladores, desde tu distribución, Flathub o sus webs. Heronite los encuentra en `PATH`, como Flatpaks y como núcleos de RetroArch.
+Abre **Emuladores** con <kbd>Ctrl</kbd> <kbd>5</kbd>. Elige **Detectar emuladores…** para buscar instalaciones existentes o **Añadir emulador → Instalar un emulador…** para ver el catálogo. Selecciona un método disponible en tu PC.
+
+En Linux, las opciones incluyen AppImage, Flatpak y paquetes de la distribución. En Windows, busca una versión portátil, winget o Scoop. Al actualizar o eliminar un emulador descargado por Heronite, se conservan tus partidas.
 
 ## Emuladores compatibles
 
@@ -24,6 +26,7 @@ Heronite añade tus ROMs a la biblioteca con su arte: detecta los emuladores ins
 | Vita3K | PlayStation Vita |
 | Cemu | Wii U |
 | Ryujinx | Switch |
+| Eden | Switch |
 | Mupen64Plus | Nintendo 64 |
 | M64Py | Nintendo 64 |
 | gopher64 | Nintendo 64 |
@@ -32,6 +35,7 @@ Heronite añade tus ROMs a la biblioteca con su arte: detecta los emuladores ins
 | DeSmuME | Nintendo DS |
 | mGBA | Game Boy, Game Boy Advance |
 | Xemu | Xbox |
+| Xenia | Xbox 360 |
 | Flycast | Dreamcast |
 | MAME | Arcade |
 | ScummVM | Aventuras gráficas |
