@@ -221,16 +221,16 @@ const en = {
       "See your PS4 and PS5 play time and trophies alongside PC games.",
       "Compare your hardware with a game’s Steam requirements."
     ],
-    "news": "New in Heronite",
+    "news": "New in Heronite 2.4",
     "newsItems": [
-      "Track a game before you install it",
-      "Tune graphics per game on Linux",
-      "See trophies from PS4 and PS5"
+      "Install emulators in Heronite",
+      "Keep your tools close",
+      "Set up MangoHud on Linux"
     ],
     "newsText": [
-      "Add a title to Plan to Play with no files on disk.",
-      "Choose MAKO FG or Lossless Scaling and adjust gamescope, HDR and sharpness.",
-      "PlayStation Library brings your console history to your PC in read-only mode."
+      "Browse 24 emulators, see what’s installed and let downloads run in the background.",
+      "Open OBS or your mod manager from the Software menu without adding to your playtime.",
+      "Pick the stats you want and preview the overlay on your game’s artwork."
     ]
   },
   home: {
@@ -242,7 +242,9 @@ const en = {
       'itch.io library import on Linux and Windows',
       'One library for Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect and Rockstar Games',
       'Microsoft Store and PC Game Pass games on Windows',
-      'Emulator frontend with ROM folder scanning',
+      "Catalog of 24 emulators and ROM organization by system",
+      "MangoHud settings with live preview on Linux",
+      "Steam DLC ownership and storage per game",
       'Wine and Proton manager for Linux',
       'Play time tracking, statistics and year in review',
       'Controller-first console mode with themes',
@@ -283,7 +285,7 @@ const en = {
     otherDownloads: 'All downloads',
     downloads: '{count} downloads',
     releases: '{count} releases',
-    emulators: { title: 'Emulators', note: 'RetroArch, PCSX2, Dolphin, RPCS3 and 18 more, plus any game you add.' },
+    emulators: { title: 'Emulators', note: 'RetroArch, PCSX2, Dolphin, RPCS3 and 20 more, plus any game you add.' },
     extras: {
       headline: 'Stores, emulators and saves',
       lead: 'Connect your accounts, choose a Proton version for each game and back up your saves.',
@@ -295,8 +297,8 @@ const en = {
           alt: 'The Collection grouped by store: Control and Civilization VI under Epic Games, POSTAL 2 under GOG, Battlefield 6 and Beat Saber under Steam, and a search for “control” finding Control on Epic and CONTROL Ultimate Edition on Steam',
         },
         emulation: {
-          title: 'ROM folders become games',
-          text: 'Heronite finds your emulators and turns ROM folders into games with covers.',
+          title: "Emulators and ROMs",
+          text: "Install an emulator or use one you already have. Filter by system and group multiple discs under one game.",
           alt: 'PCSX2 with 10 games from 1 ROM folder, and the emulated games in the Collection: Burnout 3, Castlevania, God of War II, Gran Turismo 4, Shadow of the Colossus and more, with God of War II open as a PlayStation 2 game',
         },
         'wine-and-proton': {

@@ -219,16 +219,16 @@ const ptBr: Dict = {
       "Veja tempo de jogo e troféus de PS4 e PS5 junto aos jogos de PC.",
       "Compare seu hardware com os requisitos do jogo na Steam."
     ],
-    "news": "Novidades do Heronite",
+    "news": "Novidades do Heronite 2.4",
     "newsItems": [
-      "Adicione jogos antes de instalá-los",
-      "Ajuste os gráficos por jogo no Linux",
-      "Veja seus troféus de PS4 e PS5"
+      "Instale emuladores pelo Heronite",
+      "Deixe seus programas à mão",
+      "Configure o MangoHud no Linux"
     ],
     "newsText": [
-      "Basta o nome para colocar um jogo em Planejo jogar.",
-      "Escolha MAKO FG ou Lossless Scaling e ajuste gamescope, HDR e nitidez.",
-      "A extensão PlayStation Library traz seu histórico para o PC em modo de leitura."
+      "Escolha entre 24 emuladores e acompanhe a instalação em segundo plano.",
+      "Abra o OBS ou seu gerenciador de mods pelo menu Software sem somar horas de jogo.",
+      "Escolha quais dados mostrar e veja como o painel fica sobre a arte do jogo."
     ]
   },
   home: {
@@ -240,7 +240,9 @@ const ptBr: Dict = {
       'Importação de jogos do itch.io no Linux e no Windows',
       'Uma biblioteca para Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect e Rockstar Games',
       'Jogos da Microsoft Store e do PC Game Pass no Windows',
-      'Frontend de emuladores com busca de ROMs em pastas',
+      "Catálogo de 24 emuladores e organização de ROMs por sistema",
+      "Configuração do MangoHud no Linux com prévia ao vivo",
+      "DLCs da Steam por jogo e espaço ocupado",
       'Gerenciador de Wine e Proton para Linux',
       'Registro de tempo de jogo, estatísticas e retrospectiva do ano',
       'Modo console para controle, com temas',
@@ -281,7 +283,7 @@ const ptBr: Dict = {
     otherDownloads: 'Todos os downloads',
     downloads: '{count} downloads',
     releases: '{count} versões',
-    emulators: { title: 'Emuladores', note: 'RetroArch, PCSX2, Dolphin, RPCS3 e mais 18, além de qualquer jogo que você adicionar.' },
+    emulators: { title: 'Emuladores', note: 'RetroArch, PCSX2, Dolphin, RPCS3 e mais 20, além de qualquer jogo que você adicionar.' },
     extras: {
       headline: 'Lojas, emuladores e saves',
       lead: 'Conecte suas contas, escolha a versão do Proton para cada jogo e faça backup dos saves.',
@@ -293,8 +295,8 @@ const ptBr: Dict = {
           alt: 'A Coleção agrupada por loja: Control e Civilization VI na Epic Games, POSTAL 2 na GOG, Battlefield 6 e Beat Saber na Steam, e uma busca por “control” encontrando o Control na Epic e o CONTROL Ultimate Edition na Steam',
         },
         emulation: {
-          title: 'Pastas de ROMs viram jogos',
-          text: 'O Heronite encontra seus emuladores e transforma pastas de ROMs em jogos com capa.',
+          title: "Emuladores e ROMs",
+          text: "Instale um emulador ou use o que já tem. Filtre os jogos por sistema e reúna vários discos em uma só entrada.",
           alt: 'O PCSX2 com 10 jogos de 1 pasta de ROMs, e os jogos emulados na Coleção: Burnout 3, Castlevania, God of War II, Gran Turismo 4, Shadow of the Colossus e outros, com God of War II aberto como jogo de PlayStation 2',
         },
         'wine-and-proton': {
