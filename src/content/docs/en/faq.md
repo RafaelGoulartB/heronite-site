@@ -4,7 +4,7 @@ navLabel: "FAQ"
 description: "Is Heronite free? Short answers on Steam Deck support, anti-cheat, how it differs from Heroic, Lutris and Playnite, login safety and portable use."
 section: Start
 order: 3
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 Short answers about Heronite, a game launcher for Linux and Windows.
@@ -56,7 +56,7 @@ Yes, with the Windows portable copy. See [Files and folders](/docs/files-and-fol
 
 ## Which languages does Heronite support?
 
-English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish and Polish. To help translate, see [Translating](/docs/translating/).
+English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish, Polish and Japanese. To help translate, see [Translating](/docs/translating/).
 
 ## Where do I ask for help or suggest a feature?
 

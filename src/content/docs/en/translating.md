@@ -4,10 +4,10 @@ navLabel: "Translating"
 description: "Translate Heronite: how the JSON language files work, how to fix a translation, check your work, and add a new language by pull request."
 section: Contribute
 order: 1
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
-Heronite speaks English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish and Polish. Fixes and new languages are welcome: you only edit JSON files.
+Heronite speaks English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish, Polish and Japanese. Fixes and new languages are welcome: you only edit JSON files.
 
 ## How do the language files work?
 

@@ -4,10 +4,10 @@ navLabel: "Traducir"
 description: "Traduce Heronite: cómo funcionan los archivos de idioma JSON, cómo corregir una traducción, comprobar tu trabajo y añadir un idioma con un pull request."
 section: Contribute
 order: 1
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
-Heronite está en inglés, portugués (Brasil), español, alemán, francés, chino simplificado, ruso, turco y polaco. Las correcciones y los idiomas nuevos son bienvenidos: solo editas archivos JSON.
+Heronite está en inglés, portugués (Brasil), español, alemán, francés, chino simplificado, ruso, turco, polaco y japonés. Las correcciones y los idiomas nuevos son bienvenidos: solo editas archivos JSON.
 
 ## ¿Cómo funcionan los archivos de idioma?
 

@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/command-palette.webp
 heroAlt: "La paleta Ctrl+K de Heronite buscando “contr”: Control de Epic y CONTROL Ultimate Edition de Steam en la misma lista, con el tiempo de juego y acciones para jugar, abrir los ajustes o la carpeta del juego."
 og: /og/heroic.jpg
-updated: 2026-12-22
+updated: 2026-12-26
 highlights:
   - title: "Las mismas herramientas"
     text: "Los dos inician sesión y descargan con las mismas herramientas de código abierto."
@@ -65,7 +65,7 @@ Los dos son GPL-3.0 y usan las mismas herramientas de código abierto no oficial
 - **Usas macOS.** Heroic funciona en macOS 14 o posterior, con los juegos de Windows a través de CrossOver.
 - **Quieres extras de las tiendas.** Heroic tiene pantallas de ofertas, logros de GOG en la página del juego y soporte experimental de ZOOM Platform en Linux.
 - **Quieres una configuración de Wine y Steam Deck probada.** El sitio de Heroic destaca los ajustes automáticos de Wine y el soporte de Steam Deck.
-- **Necesitas otro idioma.** Heroic está traducido a casi 40 idiomas; Heronite, a inglés, portugués (Brasil), español y alemán.
+- **Necesitas italiano o coreano.** [Heroic ofrece ambos](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher#language-support). Aún no están entre los [diez idiomas de Heronite](/es/docs/translating/).
 - **Quieres versiones frecuentes.** Heroic publica versiones a menudo, lo que ayuda cuando una tienda cambia algo.
 
 ### Elige Heronite si…
