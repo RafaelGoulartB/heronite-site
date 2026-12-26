@@ -10,14 +10,14 @@ order: 8
 hero: "../../../assets/screenshots/library-grid.webp"
 heroAlt: "Biblioteca de Heronite en cuadrícula."
 og: "/og/itch-io-games.jpg"
-updated: 2026-12-24
+updated: 2026-12-26
 related: ["/features/stores/", "/guides/steam-deck/", "/guides/install-ge-proton/"]
 ---
 
 ## Importa tu biblioteca de itch.io
 
 1. [Descarga Heronite](/es/download/) y abre **Tiendas → itch.io**. En Steam Deck, empieza en el [modo escritorio](/es/guides/steam-deck/).
-2. Usa el enlace de Heronite para abrir la página de claves de API de itch.io. Crea una clave para Heronite y pégala en la aplicación. Mantenla en privado.
+2. Inicia sesión en el navegador y autoriza a Heronite en itch.io. También funciona en modo consola. Si lo prefieres, puedes seguir usando una clave de API.
 3. Vuelve a la Colección y filtra por **itch.io**. Busca un juego que compraste o reclamaste con esa cuenta.
 
 ## Instala y abre un juego

@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "Heronite's Statistics Overview for October 2026: 32h 56m time played, a 16-day streak and 61 sessions, cards for Journeys, Goal for 2026, Discovery and Album, and a colour-coded day-by-day chart of hours per game."
 og: /og/play-time-tracking.jpg
-updated: 2026-12-22
+updated: 2026-12-26
 highlights:
   - title: Week, month, year
     text: Total time, streaks and a day-by-day chart for each period.
@@ -46,6 +46,8 @@ Connect Epic or GOG under **Stores**. For a standalone PC game, press <kbd>Ctrl<
 Launch the game from Heronite, play and quit normally. Check the session length on the game's timeline. To compare it with other games, open **Statistics** and select **All time**.
 
 Heronite keeps this record locally. [Adding the game to Steam](/guides/add-non-steam-games/) creates a shortcut without transferring these hours to your Steam profile. Earlier playtime from other launchers is only available when the source provides it for import.
+
+For Steam games, you can also enable tracking when you launch a game outside Heronite. Keep Heronite running while you play. If a launcher closes as soon as the game opens, you can change how Heronite detects that game’s running process.
 
 ## Where do I see my gaming statistics?
 

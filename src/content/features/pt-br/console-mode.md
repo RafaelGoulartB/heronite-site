@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "O modo console do Heronite: um carrossel dos jogos em andamento com Control em foco entre Brotato e Crash Team Racing, a loja, o tempo de jogo e o status embaixo, e abas Todos, Instalados, Favoritos e Jogando."
 og: /og/console-mode.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Feito para controle
     text: O direcional move, A confirma, B volta e LB e RB trocam de aba.
@@ -42,6 +42,10 @@ related:
 - Em **Configurações → Modo console**, escolha desligado, perguntar ou ligado para abrir na inicialização ou quando um controle for conectado.
 
 Para usar o PC na TV, conecte o controle e teste a navegação na biblioteca antes de abrir um jogo. Se o controle funciona no menu e para de responder dentro do jogo, confira o suporte a controle e o mapeamento no próprio jogo. No Steam Deck, você também pode [criar um atalho individual na Steam](/pt-br/guides/add-non-steam-games/) para escolher um layout do Steam Input por jogo.
+
+## Perfis de controle no Linux
+
+Abra **Configurações → Controle → Perfis de controle → Gerenciar**. Com o [InputPlumber](https://github.com/RafaelGoulartB/Heronite/blob/v2.5.0/docs/CONTROLLERS.md), escolha qual controle o jogo reconhece, remapeie botões, teste analógicos e gatilhos e troque o perfil por jogo. Se um toque contar duas vezes, confira se o Steam Input ou outro mapeador também está ativo.
 
 ## O que fazem os botões do controle?
 

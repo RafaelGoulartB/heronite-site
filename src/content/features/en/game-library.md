@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Focus view in Heronite with Ori and the Will of the Wisps, its artwork, screenshots and How Long To Beat estimates."
 og: /og/game-library.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Grouped your way
     text: Group by status, store, genre or series, as a list or a grid.
@@ -49,6 +49,8 @@ related:
 Start with what is already installed. If you play Steam games and use Lutris for an older title, keep both installed. On Linux, open **Settings → Other launchers** and enable Lutris import. Launch the game from your Collection to test it. Lutris still handles the setup you already use.
 
 For the rest of your library, see [when to use Heroic or Lutris](/compare/heroic-vs-lutris/) or [how to import from Playnite on Windows](/compare/playnite/).
+
+For console games rebuilt for PC, [import your RecompLauncher or Quiver library](/guides/import-recomps/) to keep existing folders and bring over recorded playtime.
 
 ## Can I track games before I install them?
 
@@ -121,6 +123,14 @@ Covers, backgrounds and logos come from the stores and from Steam and Lutris met
 - [IGDB](https://www.igdb.com) for descriptions, genres and series
 
 Each game shows **How Long To Beat** times, **ProtonDB** ratings on Linux, **anti-cheat status** from Are We Anti-Cheat Yet? and **achievements** from Steam and RetroAchievements. Add the keys in **Settings → Metadata**; [Metadata and art](/docs/metadata-and-art/) has the steps.
+
+## Animated covers
+
+Turn on **Settings → Appearance → Animated covers**. Filter SteamGridDB results for animated artwork or use your own GIF, animated WebP, APNG or video. Covers also animate in console mode. If you only see a still image, check that FFmpeg is available.
+
+## Custom fields and the Bar layout
+
+Add a field such as the game engine or purchase price, display it in Details and use it to filter games or build smart categories. Metadata updates preserve your fields. Choose **Bar** in the view options to expand the selected game's details below the grid.
 
 ## Can I keep notes on a game?
 

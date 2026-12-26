@@ -4,7 +4,7 @@ navLabel: "Tiendas y launchers"
 description: "Cómo funciona Heronite con Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft, Rockstar, Microsoft Store, Heroic, Lutris y Playnite."
 section: Guides
 order: 1
-updated: 2026-12-24
+updated: 2026-12-26
 ---
 
 Heronite reúne en una sola biblioteca tus juegos de Steam, Epic Games, GOG, Amazon Games, las apps de las tiendas y otros launchers.
@@ -92,4 +92,4 @@ Pulsa <kbd>Ctrl</kbd> <kbd>N</kbd> para añadir un programa, o elige **Añadir d
 
 ## itch.io
 
-Conecta tu cuenta con una clave de API en **Tiendas → itch.io**. [Instala juegos de itch.io con butler](/es/guides/itch-io-games/) desde la Colección.
+En **Tiendas → itch.io**, inicia sesión en el navegador o con una clave de API. [Instala juegos de itch.io con butler](/es/guides/itch-io-games/) desde la Colección.

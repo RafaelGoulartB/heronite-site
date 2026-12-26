@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "A Biblioteca do modo console do Heronite: uma grade de capas de jogos, de A Plague Tale, Alan Wake e Baldur's Gate 3 até Black Myth: Wukong, com os filtros Mostrar, Ordenar e Status acima e 207 jogos na lista."
 og: /og/stores.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Steam sem login
     text: O Heronite encontra a versão nativa da Steam (pacote da distro), o Flatpak ou o Snap, e a Steam continua abrindo os jogos.
@@ -41,7 +41,7 @@ related:
 | Epic Games | Sim | Sim | Faça login; o Heronite instala os jogos |
 | GOG | Sim | Sim | Faça login; o Heronite instala os jogos |
 | Amazon Games | Sim | Sim | Faça login; o Heronite instala os jogos |
-| [itch.io](/pt-br/guides/itch-io-games/) | Sim | Sim | Entre com uma chave de API e instale com o butler |
+| [itch.io](/pt-br/guides/itch-io-games/) | Sim | Sim | Entre pelo navegador ou com uma chave de API e instale com o butler |
 | Battle.net | Sim | Sim | Faça login; o app da loja instala os jogos |
 | EA app | Sim | Sim | Faça login; o app da loja instala os jogos |
 | Ubisoft Connect | Sim | Sim | Faça login; o app da loja instala os jogos |

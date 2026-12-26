@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "El modo consola de Heronite: un carrusel de los juegos en curso con Control enfocado entre Brotato y Crash Team Racing, su tienda, tiempo de juego y estado debajo, y pestañas Todos, Instalados, Favoritos y Jugando."
 og: /og/console-mode.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Pensado para un mando
     text: La cruceta mueve, A confirma, B vuelve y LB y RB cambian de pestaña.
@@ -42,6 +42,10 @@ related:
 - En **Ajustes → Modo consola**, elige desactivado, preguntar o activado para abrirlo al arrancar o al conectar un mando.
 
 Si juegas en la TV, conecta el mando y prueba la navegación por la biblioteca antes de abrir un juego. Si el mando funciona en el menú y deja de responder dentro del juego, revisa la compatibilidad y la asignación de botones del propio juego. En Steam Deck también puedes [crear un acceso directo en Steam](/es/guides/add-non-steam-games/) para elegir una configuración de Steam Input por juego.
+
+## Perfiles de mando en Linux
+
+Abre **Ajustes → Mando → Perfiles de mando → Gestionar**. Con [InputPlumber](https://github.com/RafaelGoulartB/Heronite/blob/v2.5.0/docs/CONTROLLERS.md) puedes elegir qué mando detecta el juego, reasignar botones, probar palancas y gatillos y cambiar de perfil por juego. Si se duplica una pulsación, comprueba si Steam Input u otro programa de asignación también está activo.
 
 ## ¿Qué hacen los botones del mando?
 

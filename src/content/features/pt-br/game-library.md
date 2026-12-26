@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Modo Foco do Heronite com Ori and the Will of the Wisps, capa, capturas e estimativas do How Long To Beat."
 og: /og/game-library.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Agrupe do seu jeito
     text: Por status, loja, gênero ou série, em lista ou em grade.
@@ -49,6 +49,8 @@ related:
 Comece pelo que já está instalado. Se você joga pela Steam e usa o Lutris para um jogo antigo, deixe os dois instalados. No Linux, abra **Configurações → Outros launchers** e ative a importação do Lutris. Abra o jogo pela Coleção para testar. O Lutris continua cuidando da configuração que você já usava.
 
 Para decidir como trazer os outros jogos, veja [quando usar Heroic ou Lutris](/pt-br/compare/heroic-vs-lutris/) ou [como importar do Playnite no Windows](/pt-br/compare/playnite/).
+
+Para jogos de console adaptados ao PC, [importe a biblioteca do RecompLauncher ou Quiver](/pt-br/guides/import-recomps/) e aproveite as pastas existentes e as horas já registradas.
 
 ## Como organizar jogos que ainda não instalei?
 
@@ -121,6 +123,14 @@ Capas, fundos e logos vêm das lojas e dos metadados da Steam e do Lutris. As de
 - [IGDB](https://www.igdb.com) para descrições, gêneros e séries
 
 Cada jogo mostra tempos do **How Long To Beat**, notas do **ProtonDB** no Linux, **status do anti-cheat** do Are We Anti-Cheat Yet? e **conquistas** da Steam e do RetroAchievements. Adicione as chaves em **Configurações → Metadados**; [Metadados e imagens](/pt-br/docs/metadata-and-art/) mostra o passo a passo.
+
+## Capas animadas
+
+Ative **Configurações → Aparência → Capas animadas**. Filtre a busca do SteamGridDB por imagens animadas ou use seu próprio GIF, WebP animado, APNG ou vídeo. As capas também se movem no modo console. Se a capa ficar parada, confira se o FFmpeg está disponível.
+
+## Campos personalizados e layout Barra
+
+Adicione um campo como a engine do jogo ou o preço pago. Exiba o valor em Detalhes, filtre por ele ou use-o em categorias inteligentes. Atualizar os metadados preserva seus campos. Escolha **Barra** nas opções de visualização para expandir os detalhes do jogo selecionado abaixo da grade.
 
 ## Posso fazer anotações sobre um jogo?
 

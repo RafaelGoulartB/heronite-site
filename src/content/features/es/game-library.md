@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Modo Foco de Heronite con Ori and the Will of the Wisps, carátula, capturas y estimaciones de How Long To Beat."
 og: /og/game-library.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Agrupada a tu manera
     text: Agrupa por estado, tienda, género o serie, en lista o en cuadrícula.
@@ -49,6 +49,8 @@ related:
 Empieza por lo que ya tienes instalado. Si juegas en Steam y usas Lutris para un título antiguo, conserva ambos. En Linux, abre **Ajustes → Otros launchers** y activa la importación de Lutris. Inicia el juego desde tu Colección para probarlo. Lutris sigue gestionando la configuración que ya usabas.
 
 Para el resto de la biblioteca, consulta [cuándo usar Heroic o Lutris](/es/compare/heroic-vs-lutris/) o [cómo importar desde Playnite en Windows](/es/compare/playnite/).
+
+Para juegos de consola adaptados a PC, [importa tu biblioteca de RecompLauncher o Quiver](/es/guides/import-recomps/) y conserva las carpetas y las horas registradas.
 
 ## ¿Cómo organizo juegos que aún no he instalado?
 
@@ -121,6 +123,14 @@ Las carátulas, los fondos y los logos vienen de las tiendas y de los metadatos 
 - [IGDB](https://www.igdb.com) para descripciones, géneros y series
 
 Cada juego muestra los tiempos de **How Long To Beat**, las valoraciones de **ProtonDB** en Linux, el **estado del anti-cheat** según Are We Anti-Cheat Yet? y los **logros** de Steam y RetroAchievements. Añade las claves en **Ajustes → Metadatos**; [Metadatos y arte](/es/docs/metadata-and-art/) tiene los pasos.
+
+## Portadas animadas
+
+Activa **Ajustes → Apariencia → Portadas animadas**. Filtra la búsqueda de SteamGridDB por imágenes animadas o usa tu propio GIF, WebP animado, APNG o vídeo. Las portadas también se animan en modo consola. Si solo ves una imagen fija, comprueba que FFmpeg esté disponible.
+
+## Campos personalizados y diseño Barra
+
+Añade un campo como el motor del juego o el precio que pagaste. Muéstralo en Detalles, filtra por él o úsalo en categorías inteligentes. Las actualizaciones de metadatos conservan tus campos. Elige **Barra** en las opciones de vista para ampliar los detalles del juego seleccionado debajo de la cuadrícula.
 
 ## ¿Puedo guardar notas sobre un juego?
 

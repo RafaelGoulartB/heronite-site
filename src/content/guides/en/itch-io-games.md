@@ -10,14 +10,14 @@ order: 8
 hero: "../../../assets/screenshots/library-grid.webp"
 heroAlt: "Heronite showing the library in grid view."
 og: "/og/itch-io-games.jpg"
-updated: 2026-12-24
+updated: 2026-12-26
 related: ["/features/stores/", "/guides/steam-deck/", "/guides/install-ge-proton/"]
 ---
 
 ## Import your itch.io library
 
 1. [Download Heronite](/download/) and open **Stores → itch.io**. On Steam Deck, start in [Desktop Mode](/guides/steam-deck/).
-2. Use the link in Heronite to open the API keys page on itch.io. Create a key for Heronite and paste it into the app. Keep it private.
+2. Sign in through your browser and approve Heronite on itch.io. This also works in console mode. You can still sign in with an API key if you prefer.
 3. Return to the Collection and filter by **itch.io**. Look for a game you bought or claimed with that account.
 
 ## Install and run a game

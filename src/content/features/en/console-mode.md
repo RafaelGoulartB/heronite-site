@@ -10,7 +10,7 @@ order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "Heronite's console mode: a carousel of the games in progress with Control in focus between Brotato and Crash Team Racing, its store, play time and status underneath, and tabs for All, Installed, Favourites and Playing."
 og: /og/console-mode.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Built for a controller
     text: The D-pad moves, A confirms, B goes back and LB and RB switch tabs.
@@ -42,6 +42,10 @@ related:
 - In **Settings → Console mode**, choose off, ask or on to open it at startup or when a controller connects.
 
 For a living room PC, connect your controller and test library navigation before launching a game. If the controller works in the menu but stops responding in the game, check the game's own controller support and button mapping. On Steam Deck, you can also [create a separate Steam shortcut](/guides/add-non-steam-games/) for each game to give it its own Steam Input layout.
+
+## Controller profiles on Linux
+
+Go to **Settings → Controller → Controller profiles → Manage**. With [InputPlumber](https://github.com/RafaelGoulartB/Heronite/blob/v2.5.0/docs/CONTROLLERS.md), you can choose which controller games see, remap buttons, test sticks and triggers and switch layouts per game. If one press registers twice, check whether Steam Input or another mapper is also active.
 
 ## What do the controller buttons do?
 

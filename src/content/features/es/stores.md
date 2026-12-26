@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "La Biblioteca del modo consola de Heronite: una cuadrícula de carátulas, desde A Plague Tale, Alan Wake y Baldur's Gate 3 hasta Black Myth: Wukong, con los filtros Mostrar, Ordenar y Estado arriba y 207 juegos en la lista."
 og: /og/stores.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Steam sin iniciar sesión
     text: Heronite lee la instalación normal de Steam, el Flatpak o el Snap, y Steam sigue iniciando sus juegos.
@@ -41,7 +41,7 @@ related:
 | Epic Games | Sí | Sí | Inicias sesión; Heronite instala los juegos |
 | GOG | Sí | Sí | Inicias sesión; Heronite instala los juegos |
 | Amazon Games | Sí | Sí | Inicias sesión; Heronite instala los juegos |
-| [itch.io](/es/guides/itch-io-games/) | Sí | Sí | Inicia sesión con una clave de API e instala con butler |
+| [itch.io](/es/guides/itch-io-games/) | Sí | Sí | Inicia sesión en el navegador o con una clave de API e instala con butler |
 | Battle.net | Sí | Sí | Inicias sesión; la app de la tienda instala los juegos |
 | EA app | Sí | Sí | Inicias sesión; la app de la tienda instala los juegos |
 | Ubisoft Connect | Sí | Sí | Inicias sesión; la app de la tienda instala los juegos |

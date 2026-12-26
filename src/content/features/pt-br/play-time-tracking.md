@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "A Visão geral das Estatísticas do Heronite em outubro de 2026: 32h 56m de tempo jogado, uma sequência de 16 dias e 61 sessões, cartões de Jornadas, Meta de 2026, Descobertas e Álbum, e um gráfico colorido dia a dia das horas por jogo."
 og: /og/play-time-tracking.jpg
-updated: 2026-12-22
+updated: 2026-12-26
 highlights:
   - title: Semana, mês, ano
     text: Tempo total, sequências e um gráfico dia a dia de cada período.
@@ -46,6 +46,8 @@ Se o jogo veio da Epic ou da GOG, entre na sua conta em **Lojas**. Para um jogo 
 Abra o jogo pelo Heronite, jogue e feche normalmente. Confira a duração da sessão na linha do tempo do jogo. Para comparar com outros jogos, abra **Estatísticas** e escolha **Todo o período**.
 
 O registro fica no Heronite. [Adicionar o jogo à Steam](/pt-br/guides/add-non-steam-games/) cria um atalho e não transfere essas horas para o perfil da Steam. Sessões antigas abertas por fora só entram no histórico se a loja ou o launcher de origem fornecer esses dados.
+
+Nos jogos da Steam, você também pode ativar o registro de partidas iniciadas fora do Heronite. Mantenha o Heronite aberto enquanto joga. Se o launcher fechar assim que o jogo abrir, ajuste como o Heronite identifica o processo desse jogo.
 
 ## Onde vejo minhas estatísticas de jogo?
 

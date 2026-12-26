@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "Heronite's console mode Library: a grid of game covers from A Plague Tale, Alan Wake and Baldur's Gate 3 to Black Myth: Wukong, with Show, Sort and Status filters above and 207 games in the list."
 og: /og/stores.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: Steam with no login
     text: Heronite reads Steam's regular install, Flatpak or Snap, and Steam still starts its games.
@@ -41,7 +41,7 @@ related:
 | Epic Games | Yes | Yes | Log in; Heronite installs the games |
 | GOG | Yes | Yes | Log in; Heronite installs the games |
 | Amazon Games | Yes | Yes | Log in; Heronite installs the games |
-| [itch.io](/guides/itch-io-games/) | Yes | Yes | Sign in with an API key and install with butler |
+| [itch.io](/guides/itch-io-games/) | Yes | Yes | Sign in via browser or API key and install with butler |
 | Battle.net | Yes | Yes | Log in; the store app installs the games |
 | EA app | Yes | Yes | Log in; the store app installs the games |
 | Ubisoft Connect | Yes | Yes | Log in; the store app installs the games |
