@@ -26,7 +26,7 @@ const en = {
     topLabel: 'Heronite, back to top',
   },
   footer: {
-    about: 'A free, open source game launcher for Linux and Windows. In English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish and Polish.',
+    about: 'A free, open source game launcher for Linux and Windows. In English, Portuguese (Brazil), Spanish, German, French, Simplified Chinese, Russian, Turkish, Polish and Japanese.',
     features: 'Features',
     addons: 'Add-ons',
     guides: 'Guides',
@@ -221,16 +221,16 @@ const en = {
       "See your PS4 and PS5 play time and trophies alongside PC games.",
       "Compare your hardware with a game’s Steam requirements."
     ],
-    "news": "New in Heronite 2.4",
+    "news": "New in Heronite 2.5",
     "newsItems": [
-      "Install emulators in Heronite",
-      "Keep your tools close",
-      "Set up MangoHud on Linux"
+      "Recomp launcher",
+      "Animated covers",
+      "Controller profiles on Linux"
     ],
     "newsText": [
-      "Browse 24 emulators, see what’s installed and let downloads run in the background.",
-      "Open OBS or your mod manager from the Software menu without adding to your playtime.",
-      "Pick the stats you want and preview the overlay on your game’s artwork."
+      "Search RecompLauncher and Quiver together. Install native PC ports or import your games and playtime.",
+      "Find animated covers on SteamGridDB or use your own GIFs and videos, even in console mode.",
+      "Remap buttons with InputPlumber and switch layouts automatically for each game."
     ]
   },
   home: {
@@ -238,6 +238,9 @@ const en = {
     description: 'A free, open source game launcher for Linux and Windows. Steam, Epic, GOG, Amazon, Battle.net and emulators in one fast native app, with play stats and a couch mode.',
     appDescription: 'A free, open source game launcher for Linux and Windows that brings Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect, Rockstar Games and emulators into one library.',
     featureList: [
+      "Recomp launcher with RecompLauncher and Quiver Launcher catalogs",
+      "Animated covers from SteamGridDB",
+      "Per-game controller profiles with InputPlumber on Linux",
       'Community extensions, desktop themes and metadata sources',
       'itch.io library import on Linux and Windows',
       'One library for Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect and Rockstar Games',
@@ -261,7 +264,7 @@ const en = {
         'Heronite finds the games installed on your PC.',
         'Sign in once to install, update and play.',
         'On Linux, each launcher runs in its own Wine prefix.',
-        'Import itch.io games and add your ROM folders.',
+        'Add itch.io games, ROM folders and native PC ports.',
       ],
     },
     libraryIntro: 'Browse your Steam, Epic, GOG and itch.io libraries alongside your emulated games. Works on Steam Deck, too.',
@@ -387,7 +390,7 @@ const en = {
       },
       {
         q: 'Which games and stores does it support?',
-        a: 'Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect and Rockstar Games on Linux and Windows; Microsoft Store and PC Game Pass games on Windows; emulated games from RetroArch, PCSX2, Dolphin, RPCS3 and many other emulators; and any game you add yourself. See [stores and launchers](/features/stores/).',
+        a: 'Heronite brings Steam, Epic Games, GOG, Amazon Games, itch.io, Battle.net, EA app, Ubisoft Connect and Rockstar Games together on Linux and Windows. On Windows it also finds Microsoft Store and PC Game Pass games. You can add your own games, emulated games and [recomps and native PC ports](/features/recomp-launcher/). See [supported stores](/features/stores/).',
       },
       {
         q: 'Can I play Epic Games and GOG games on Linux with Heronite?',

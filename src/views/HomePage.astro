@@ -55,7 +55,11 @@ const featured = [
   { name: 'Celeste', key: 'celeste', cover: celeste },
   { name: 'Firewatch', key: 'firewatch', cover: firewatch },
 ];
-const recent = ['/features/emulation/', '/features/game-library/#software', '/docs/mangohud/'];
+const recent = [
+  '/features/recomp-launcher/',
+  '/features/game-library/#' + { en: 'animated-covers', 'pt-br': 'capas-animadas', es: 'portadas-animadas' }[lang],
+  '/features/console-mode/#' + { en: 'controller-profiles-on-linux', 'pt-br': 'perfis-de-controle-no-linux', es: 'perfiles-de-mando-en-linux' }[lang],
+];
 const to = (path: string) => localize(lang, path);
 
 // The closing strip uses covers packed from the app's screenshots.
@@ -221,7 +225,8 @@ const softwareApplication = {
         <div class="store-group">
           <div>
             <a href={to('/guides/itch-io-games/')}>itch.io</a>
-            <a href={to('/features/emulation/')}>{t.emulators.title} ↗</a>
+            <a href={to('/features/emulation/')}>{t.emulators.title}</a>
+            <a href={to('/features/recomp-launcher/')}>Recomps ↗</a>
           </div>
           <p class="fusion-only">{t.fusion.integrations[3]}</p>
         </div>

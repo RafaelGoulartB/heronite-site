@@ -24,7 +24,7 @@ const es: Dict = {
     topLabel: 'Heronite, volver arriba',
   },
   footer: {
-    about: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows. En inglés, portugués (Brasil), español, alemán, francés, chino simplificado, ruso, turco y polaco.',
+    about: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows. En inglés, portugués (Brasil), español, alemán, francés, chino simplificado, ruso, turco, polaco y japonés.',
     features: 'Funciones',
     addons: 'Complementos',
     guides: 'Guías',
@@ -219,16 +219,16 @@ const es: Dict = {
       "Consulta tus horas y trofeos de PS4 y PS5 junto a los juegos de PC.",
       "Compara tu equipo con los requisitos del juego en Steam."
     ],
-    "news": "Novedades de Heronite 2.4",
+    "news": "Novedades de Heronite 2.5",
     "newsItems": [
-      "Instala emuladores desde Heronite",
-      "Ten tus programas a mano",
-      "Configura MangoHud en Linux"
+      "Launcher de recomps",
+      "Portadas animadas",
+      "Perfiles de mando en Linux"
     ],
     "newsText": [
-      "Elige entre 24 emuladores y sigue las descargas en segundo plano.",
-      "Abre OBS o tu gestor de mods desde el menú Software sin sumar horas de juego.",
-      "Elige qué datos mostrar y comprueba cómo queda el panel sobre la imagen del juego."
+      "Busca en RecompLauncher y Quiver a la vez. Instala ports para PC o importa juegos con sus horas registradas.",
+      "Busca portadas animadas en SteamGridDB o usa tus GIF y vídeos, también en modo consola.",
+      "Reasigna botones con InputPlumber y cambia de perfil automáticamente en cada juego."
     ]
   },
   home: {
@@ -236,6 +236,9 @@ const es: Dict = {
     description: 'Lanzador de juegos gratis y open source para Linux y Windows. Steam, Epic, GOG, Amazon, Battle.net y emuladores en una app nativa y rápida, con modo consola.',
     appDescription: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows que reúne Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect, Rockstar Games y emuladores en una sola biblioteca.',
     featureList: [
+      "Launcher de recomps con los catálogos de RecompLauncher y Quiver Launcher",
+      "Portadas animadas de SteamGridDB",
+      "Perfiles de mando por juego con InputPlumber en Linux",
       'Extensiones de la comunidad, temas de escritorio y fuentes de metadatos',
       'Importación de juegos de itch.io en Linux y Windows',
       'Una biblioteca para Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect y Rockstar Games',
@@ -259,7 +262,7 @@ const es: Dict = {
         'Heronite encuentra los juegos instalados en tu PC.',
         'Inicia sesión una vez para instalar, actualizar y jugar.',
         'En Linux, cada lanzador usa su propio prefijo de Wine.',
-        'Importa juegos de itch.io y añade tus carpetas de ROMs.',
+        'Añade juegos de itch.io, carpetas de ROMs y ports para PC.',
       ],
     },
     libraryIntro: 'Organiza tus juegos de Steam, Epic, GOG e itch.io junto con los emulados. También funciona en Steam Deck.',
@@ -385,7 +388,7 @@ const es: Dict = {
       },
       {
         q: '¿Qué juegos y tiendas admite?',
-        a: 'Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect y Rockstar Games en Linux y Windows; juegos de Microsoft Store y PC Game Pass en Windows; juegos emulados de RetroArch, PCSX2, Dolphin, RPCS3 y muchos otros emuladores; y cualquier juego que añadas tú mismo. Mira [tiendas y lanzadores](/features/stores/).',
+        a: 'Heronite reúne Steam, Epic Games, GOG, Amazon Games, itch.io, Battle.net, EA app, Ubisoft Connect y Rockstar Games en Linux y Windows. En Windows también detecta juegos de Microsoft Store y PC Game Pass. Puedes añadir tus propios juegos, juegos emulados y [recomps y ports para PC](/features/recomp-launcher/). Consulta las [tiendas compatibles](/features/stores/).',
       },
       {
         q: '¿Puedo jugar juegos de Epic Games y GOG en Linux con Heronite?',
