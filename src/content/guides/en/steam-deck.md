@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-game-panel.webp
 heroAlt: "Heronite's console mode with ELDEN RING open: Play, Status, Favourite, Game settings and Full page in a list for the controller, over the carousel of covers."
 og: /og/steam-deck.jpg
-updated: 2026-12-22
+updated: 2026-12-26
 highlights:
   - title: "Install in Desktop Mode"
     text: "Download the AppImage, make it executable and log in once with a keyboard."
@@ -120,6 +120,10 @@ Button pictures follow the controller, and Heronite knows the Steam Deck's. The 
 To keep one game as its own entry in Steam, use **Add to Steam** in the game's actions. To open console mode without the launch option, turn on the startup or controller options in **Settings → Console mode**. The in-game overlay (beta) needs a Wayland session with layer-shell support, so read [Console mode](/docs/console-mode/) before you rely on it.
 
 If you usually play one title, you can [add the Epic or GOG game to Steam](/guides/add-non-steam-games/) and start it directly in Gaming Mode. For Blizzard games, follow the [Battle.net setup for Steam Deck](/guides/battle-net-on-linux/).
+
+## How do I play recomps on Steam Deck?
+
+In Desktop Mode, open the [recomp launcher](/features/recomp-launcher/) and turn on **Only with a Linux version**. Start the port once to select your copy of the game before switching to Gaming Mode. If the port already runs on your Deck through Quiver or RecompLauncher, [import the installation](/guides/import-recomps/) instead.
 
 ## How do I sync Epic Games cloud saves between my PC and Steam Deck?
 

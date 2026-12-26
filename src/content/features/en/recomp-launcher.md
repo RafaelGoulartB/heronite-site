@@ -18,7 +18,7 @@ updated: 2026-12-26
 
 1. [Download Heronite](/download/). Press <kbd>Ctrl</kbd> <kbd>K</kbd> and select **Browse recomps**. You can search both catalogs without installing either launcher.
 2. Search by game or project name. To find *Ship of Harkinian*, for example, search for *Ocarina of Time* and filter by Nintendo 64.
-3. Open the project and check which build is available for your system. Choose **Install**. Heronite downloads the program from the project's own releases and checks the file against its published checksum when available.
+3. These are community projects. Read the project page and check the build for your system before installing. Choose **Install**. Heronite downloads the program from the project's own releases and checks the file against its published checksum when available.
 4. Launch the game from your **Collection**. Follow the project's instructions to select your own copy of the original game. The port download does not include the game files.
 
 Already installed it with [RecompLauncher](https://recomplauncher.com/) or [Quiver Launcher](https://quiverlauncher.com/)? [Import your games and playtime](/guides/import-recomps/) without downloading them again.
@@ -42,3 +42,9 @@ A listed project may only offer an installer or package that Heronite cannot ins
 ## How do I update all my recomps?
 
 Heronite checks both catalogs for new releases and combines matching projects into a single entry. Close any running games. When updates are available, press <kbd>Ctrl</kbd> <kbd>K</kbd> and select **Update all recomps**. Under **Recomps → Options**, you can change where future installs go without moving existing games.
+
+## Heronite, RecompLauncher or Quiver Launcher?
+
+Heronite is an independent, open source alternative for Linux and Windows. Choose it if you want one search across both catalogs and one library for ports, emulated games and PC stores.
+
+For a dedicated catalog of console games on Mac, [RecompLauncher](https://recomplauncher.com/get) supports Apple silicon. [Quiver Launcher](https://quiverlauncher.com/) also runs on macOS and Android and lets you subscribe to community catalogs. Each launcher is a separate project.

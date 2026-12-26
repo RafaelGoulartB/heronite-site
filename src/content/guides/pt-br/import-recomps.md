@@ -43,3 +43,4 @@ Importar não cria uma cópia de segurança. Mantenha a pasta original e [faça 
 - Abra o jogo pelo launcher original. Se a pasta mudou de lugar, confira o caminho do executável.
 - Procure na Coleção. O Heronite evita duplicar jogos que já abrem pelo mesmo executável.
 - No Quiver, instalações feitas por um instalador do Windows ou ainda em configuração podem ficar de fora. Se o programa já funciona, você pode [adicionar o executável manualmente](/pt-br/features/game-library/). Esse caminho não importa o histórico do outro launcher.
+- Se você adicionou um repositório do GitHub diretamente no Quiver, o Heronite só reconhece o projeto quando ele aparece em pelo menos um dos dois catálogos.

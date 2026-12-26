@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-game-panel.webp
 heroAlt: "El modo consola de Heronite con ELDEN RING abierto: Jugar, Estado, Favorito, Ajustes del juego y Página completa en una lista para el mando, sobre el carrusel de portadas."
 og: /og/steam-deck.jpg
-updated: 2026-12-22
+updated: 2026-12-26
 highlights:
   - title: "Instálalo en el modo escritorio"
     text: "Descarga el AppImage, hazlo ejecutable e inicia sesión una vez con un teclado."
@@ -120,6 +120,10 @@ Las imágenes de los botones siguen al mando, y Heronite conoce las de la Steam 
 Para tener un juego como entrada propia en Steam, elige **Añadir a Steam** en las acciones del juego. Para abrir el modo consola sin la opción de lanzamiento, activa las opciones de inicio o de mando en **Ajustes → Modo consola**. El overlay dentro del juego (beta) necesita una sesión Wayland con soporte de layer-shell, así que lee [Modo consola](/es/docs/console-mode/) antes de depender de él.
 
 Si sueles jugar al mismo título, puedes [añadir el juego de Epic o GOG a Steam](/es/guides/add-non-steam-games/) para abrirlo directamente en el Modo Juego. Para los juegos de Blizzard, sigue la [guía de Battle.net en Steam Deck](/es/guides/battle-net-on-linux/).
+
+## ¿Cómo juego a recomps en Steam Deck?
+
+En modo escritorio, abre el [launcher de recomps](/es/features/recomp-launcher/) y activa **Solo con versión para Linux**. Inicia el port una vez y selecciona tu copia del juego antes de volver al Modo Juego. Si ya usas Quiver o RecompLauncher en la Deck, [importa la instalación](/es/guides/import-recomps/).
 
 ## ¿Cómo sincronizo las partidas de Epic Games entre mi PC y Steam Deck?
 

@@ -18,7 +18,7 @@ updated: 2026-12-26
 
 1. [Baixe o Heronite](/pt-br/download/). Pressione <kbd>Ctrl</kbd> <kbd>K</kbd> e escolha **Explorar recomps**. Você pode consultar os dois catálogos sem instalar os outros launchers.
 2. Busque pelo jogo ou pelo nome do projeto. Para encontrar *Ship of Harkinian*, por exemplo, procure por *Ocarina of Time* e filtre pelo Nintendo 64.
-3. Abra o projeto e confira a versão disponível para o seu sistema. Clique em **Instalar**. O Heronite baixa o programa publicado pelos desenvolvedores e confere a soma de verificação quando disponível.
+3. Os projetos são da comunidade. Antes de instalar, leia a página do projeto e confira a versão para o seu sistema. Clique em **Instalar**. O Heronite baixa o programa publicado pelos desenvolvedores e confere a soma de verificação quando disponível.
 4. Abra o jogo na **Coleção** e siga as instruções do projeto para indicar sua cópia original. O download do port não inclui os arquivos do jogo.
 
 Já instalou pelo [RecompLauncher](https://recomplauncher.com/) ou [Quiver Launcher](https://quiverlauncher.com/)? [Importe os jogos com o tempo de jogo](/pt-br/guides/import-recomps/) sem baixar tudo de novo.
@@ -42,3 +42,9 @@ Um projeto pode estar listado sem ter um arquivo que o Heronite consiga instalar
 ## Como atualizar todos os recomps?
 
 O Heronite procura versões novas nos dois catálogos e reúne projetos repetidos em uma entrada. Feche os jogos abertos e, quando houver atualizações, use <kbd>Ctrl</kbd> <kbd>K</kbd> e **Atualizar todos os recomps**. Em **Recomps → Opções**, você pode escolher a pasta das próximas instalações sem mover as atuais.
+
+## Heronite, RecompLauncher ou Quiver Launcher?
+
+O Heronite é uma alternativa independente e de código aberto para Linux e Windows. Ele faz sentido para quem quer pesquisar nos dois catálogos e reunir ports, jogos emulados e jogos das lojas de PC na mesma biblioteca.
+
+Para um catálogo dedicado a jogos de console no Mac, o [RecompLauncher](https://recomplauncher.com/get) oferece uma versão para Apple Silicon. O [Quiver Launcher](https://quiverlauncher.com/) também roda no macOS e no Android e permite assinar catálogos da comunidade. Cada launcher é um projeto separado.

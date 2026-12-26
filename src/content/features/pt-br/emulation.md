@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "A página Emuladores do Heronite com cartões do PCSX2 e do RPCS3, cada um marcado como Nativo e Pronto, mostrando a pasta de ROMs com os botões Escanear agora e Revisar, e botões para detectar emuladores, escanear uma pasta e adicionar uma pasta de ROMs."
 og: /og/emulation.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: 24 emuladores no catálogo
     text: Confira quais já estão instalados antes de baixar outro.
@@ -36,6 +36,8 @@ related:
 ---
 
 Os jogos de emulador entram na mesma biblioteca dos seus jogos de PC, com tempo de jogo e linha do tempo das sessões.
+
+Quer jogar um port nativo para PC? Use o [launcher de recomps](/pt-br/features/recomp-launcher/) para buscar nos catálogos do RecompLauncher e do Quiver Launcher. Para rodar uma ROM em um emulador, siga os passos abaixo.
 
 ## Como configurar a emulação no Heronite?
 

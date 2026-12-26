@@ -43,3 +43,4 @@ Importing does not create a backup. Keep the original folder and [back up your s
 - Start the game in its original launcher. If you moved the folder, check the executable path.
 - Search your Collection. Heronite skips games that already launch from the same executable.
 - Quiver entries that use a Windows installer or are still in setup may be skipped. If the program works, you can [add the executable manually](/features/game-library/). This route does not import the other launcher's history.
+- If you added a GitHub repository directly in Quiver, the project needs a match in at least one of the two catalogs for Heronite to recognize it.

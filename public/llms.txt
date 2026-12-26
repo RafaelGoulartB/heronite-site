@@ -17,6 +17,8 @@
 - [Make and share an add-on](https://heronite.app/addons/make-and-share/): add an entry to Heronite's list (heronite-addons) by pull request
 
 ## Guides
+- [Recomp launcher](https://heronite.app/features/recomp-launcher/): install and update native PC ports from the RecompLauncher and Quiver Launcher catalogs on Linux and Windows
+- [Import recomps](https://heronite.app/guides/import-recomps/): keep game folders in place and bring over playtime from either launcher
 - [Emulators and ROMs](https://heronite.app/features/emulation/): install emulators and group ROM versions and discs by game
 - [Software](https://heronite.app/features/game-library/#software): launch companion apps without counting playtime
 - [MangoHud on Linux](https://heronite.app/docs/mangohud/): set up the performance overlay for native and Flatpak Steam

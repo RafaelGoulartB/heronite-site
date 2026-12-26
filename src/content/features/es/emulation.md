@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "La página de Emuladores de Heronite con tarjetas de PCSX2 y RPCS3, cada una marcada como Nativo y Listo, con su carpeta de ROMs y los botones Escanear ahora y Revisar, y botones para detectar emuladores, escanear una carpeta y añadir una carpeta de ROMs."
 og: /og/emulation.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: 24 emuladores en el catálogo
     text: Comprueba cuáles tienes instalados antes de descargar otro.
@@ -36,6 +36,8 @@ related:
 ---
 
 Los juegos emulados se suman a la misma biblioteca que tus juegos de PC, con tiempo de juego y una línea de tiempo de sesiones.
+
+¿Buscas un port nativo para PC? Usa el [launcher de recomps](/es/features/recomp-launcher/) para buscar en RecompLauncher y Quiver Launcher a la vez. Para ejecutar una ROM con un emulador, sigue los pasos de abajo.
 
 ## ¿Cómo configuro la emulación en Heronite?
 

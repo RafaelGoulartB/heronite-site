@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "Heronite's Emulators page with cards for PCSX2 and RPCS3, each marked Native and Ready, listing its ROM folder with Scan now and Review buttons, and buttons to detect emulators, scan a folder and add a ROM folder."
 og: /og/emulation.jpg
-updated: 2026-12-24
+updated: 2026-12-26
 highlights:
   - title: 24 emulators in the catalog
     text: Check what is already installed before downloading another emulator.
@@ -36,6 +36,8 @@ related:
 ---
 
 Emulated games join the same library as your PC games, with play time and a timeline of sessions.
+
+Looking for a native PC port of a console game? Use the [recomp launcher](/features/recomp-launcher/) to search RecompLauncher and Quiver Launcher together. Use **Emulators** for ROMs you want to play through an emulator.
 
 ## How do I set up emulation in Heronite?
 
