@@ -42,7 +42,7 @@ const ptBr: Dict = {
     discussions: 'Discussões',
     bug: 'Relatar um bug',
     privacy: 'Política de privacidade',
-    codeSigningPolicy: 'Política de assinatura de código (rascunho)',
+    codeSigningPolicy: 'Política de assinatura de código',
     licenseHtml: 'O Heronite é software livre sob a <a href="{license}">GPL-3.0</a>.',
     trademarks: 'Nomes e logotipos de lojas pertencem aos seus donos. O Heronite não é afiliado a eles.',
   },
