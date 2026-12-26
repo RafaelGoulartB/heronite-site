@@ -42,6 +42,7 @@ const es: Dict = {
     discussions: 'Discusiones',
     bug: 'Informar de un error',
     privacy: 'Política de privacidad',
+    codeSigningPolicy: 'Política de firma de código (borrador)',
     licenseHtml: 'Heronite es software libre bajo la <a href="{license}">GPL-3.0</a>.',
     trademarks: 'Los nombres y logotipos de las tiendas pertenecen a sus dueños. Heronite no está afiliado a ellos.',
   },
@@ -64,7 +65,7 @@ const es: Dict = {
     deckHtml: '¿En una Steam Deck? Sigue la <a href="{guide}">guía de la Steam Deck</a>.',
     yourSystem: 'Para tu sistema',
     version: 'Versión {version} · {date}',
-    signed: 'Firmado con minisign',
+    signed: 'Lista de hashes firmada con minisign',
   },
   article: {
     sections: { features: 'Funciones', guides: 'Guías', compare: 'Comparar', addons: 'Complementos' },
@@ -442,7 +443,7 @@ const es: Dict = {
       },
       {
         q: '¿Por qué Windows muestra un aviso de SmartScreen?',
-        a: 'Los archivos de Windows aún no tienen firma de código, así que SmartScreen no los reconoce. Elige **Más información** y luego **Ejecutar de todas formas**. Aun así, cada versión está firmada con minisign, y Heronite comprueba esa firma antes de instalar una actualización.',
+        a: 'Los archivos de Windows aún no tienen firma de código, así que SmartScreen no los reconoce. Elige **Más información** y luego **Ejecutar de todas formas**. Antes de instalar una actualización, Heronite comprueba la firma minisign de la lista de hashes de los archivos.',
       },
       {
         q: '¿Heronite se actualiza solo?',

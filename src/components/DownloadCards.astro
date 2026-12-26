@@ -59,6 +59,7 @@ const packages = [
       <a class="btn btn-ghost" href={downloads.windowsPortable}>{t.portable} <small>.zip{size('Heronite-Portable-x86_64.zip')}</small></a>
     </div>
     <p class="warn" set:html={t.warnHtml} />
+    <p class="fine"><a href={site.codeSigningPolicy}>{useText(lang).footer.codeSigningPolicy}</a></p>
   </div>
 </div>
 {release && (

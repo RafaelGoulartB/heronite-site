@@ -44,6 +44,7 @@ const en = {
     discussions: 'Discussions',
     bug: 'Report a bug',
     privacy: 'Privacy policy',
+    codeSigningPolicy: 'Code signing policy (draft)',
     licenseHtml: 'Heronite is free software under the <a href="{license}">GPL-3.0</a>.',
     trademarks: 'Store names and logos belong to their owners. Heronite is not affiliated with them.',
   },
@@ -66,7 +67,7 @@ const en = {
     deckHtml: 'On a Steam Deck? Follow the <a href="{guide}">Steam Deck guide</a>.',
     yourSystem: 'For your system',
     version: 'Version {version} · {date}',
-    signed: 'Signed with minisign',
+    signed: 'Checksums signed with minisign',
   },
   article: {
     sections: { features: 'Features', guides: 'Guides', compare: 'Compare', addons: 'Add-ons' },
@@ -444,7 +445,7 @@ const en = {
       },
       {
         q: 'Why does Windows show a SmartScreen warning?',
-        a: 'The Windows files are not code-signed yet, so SmartScreen does not recognise them. Choose **More info**, then **Run anyway**. Every release is still signed with minisign, and Heronite checks that signature before it installs an update.',
+        a: 'The Windows files are not code-signed yet, so SmartScreen does not recognise them. Choose **More info**, then **Run anyway**. Before installing an update, Heronite checks the minisign signature on the list of file checksums.',
       },
       {
         q: 'Does Heronite update itself?',
