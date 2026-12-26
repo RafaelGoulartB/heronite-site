@@ -44,7 +44,7 @@ const en = {
     discussions: 'Discussions',
     bug: 'Report a bug',
     privacy: 'Privacy policy',
-    codeSigningPolicy: 'Code signing policy (draft)',
+    codeSigningPolicy: 'Code signing policy',
     licenseHtml: 'Heronite is free software under the <a href="{license}">GPL-3.0</a>.',
     trademarks: 'Store names and logos belong to their owners. Heronite is not affiliated with them.',
   },
