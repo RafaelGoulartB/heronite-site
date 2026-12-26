@@ -42,7 +42,7 @@ const es: Dict = {
     discussions: 'Discusiones',
     bug: 'Informar de un error',
     privacy: 'Política de privacidad',
-    codeSigningPolicy: 'Política de firma de código (borrador)',
+    codeSigningPolicy: 'Política de firma de código',
     licenseHtml: 'Heronite es software libre bajo la <a href="{license}">GPL-3.0</a>.',
     trademarks: 'Los nombres y logotipos de las tiendas pertenecen a sus dueños. Heronite no está afiliado a ellos.',
   },
