@@ -1,57 +1,123 @@
 [
  {
+  "tag_name": "v2.6.0",
+  "name": "Heronite v2.6.0",
+  "published_at": "2026-12-30T20:04:47Z",
+  "html_url": "https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.6.0",
+  "body": "## ✨ Highlights\r\n\r\n<!-- main -->\r\n- **New and improved desktop themes:** three new themes and three redesigned ones change the whole app, not just its colours. Each has three palettes and adapts to the size of the window. Open ☰ → Add-ons → Themes → Get more themes and try a few: you can switch back at any time\r\n  - **Circuit (new):** a tight poster grid with pixel icons and a control bar at the bottom\r\n  - **Folio (new):** a reading room for your games, with framed covers on paper or walnut\r\n  - **Vista (new):** cinematic artwork from edge to edge, with a slim library beside it\r\n  - **Classic Client (improved):** a panoramic banner and a strip just for Play\r\n  - **Bento Grid (improved):** poster, artwork and play history in a flexible grid\r\n  - **Frosted Glass (improved):** panels that pick up the colours of the artwork behind them\r\n- **List view:** see your library as a table, next to Focus and Grid. Choose, resize and reorder the columns, click a heading to sort, and add your own custom fields or HowLongToBeat times\r\n- **Worlds for console mode:** pick a system or a genre first, then browse only its games. It is an optional theme, and you can also use it on a single tab. Tabs can now have shelves of their own, with no limit of six\r\n- **Your Steam library without Steam:** import the games you own, their play time and when you last played them with a personal Steam Web API key, even without Steam on this computer <!-- icon: store -->\r\n- **Both Epic launchers:** Heronite recognises games from the new Epic Games Launcher. On Windows, choose whether Epic's launcher or Legendary installs and starts your games\r\n- **Import from GOG Galaxy and Playnite:** on Windows, bring in your GOG Galaxy library with its artwork, play time, ratings and tags. On Linux and Windows, restore a Playnite 10 ZIP backup and choose which games to add\r\n- **Achievement moments:** keep a screenshot when you unlock an achievement, or a 30-second replay on Linux. Save all of them or only the rare ones, and find them in the Journal and your year in review. Turn it on in Settings → Achievements\r\n- **Local achievements:** find the achievement files a game keeps on this computer from the game's page. Heronite shows where it looked, never changes the files and keeps your progress if a save disappears\r\n- **Audio channels:** give your game, voice chat, media and microphone their own volume in the overlay. On Linux, replays can record them as separate named tracks\r\n- **PlayStation memory cards:** browse your PS1 and PS2 cards from DuckStation and PCSX2, and export a single save to keep it safe\r\n- **ProtonDB ratings (Linux):** sort, group and filter your whole library by how well games run, and use the ratings in smart categories. Turn it on in Settings → Metadata <!-- icon: wine -->\r\n- **Windows on ARM:** a native installer and portable version for Snapdragon and other ARM computers\r\n\r\n## 🧩 New official extensions\r\n\r\n- **Reviews & Scores:** compare critic and player reviews, rate games out of ten and filter your collection by score\r\n- **Mobile Game Library:** import your Google Play games for Android from your public Exophase profile, with covers and play time\r\n- **Hybrid Console Library:** import your Nintendo Switch and Switch 2 games from your public Exophase profile, with covers and play time\r\n- Install them from **☰ → Add-ons → Extensions**\r\n\r\n## 🛠 Improvements\r\n\r\n- Release notes have a new look, with every version in one place. Open them any time with Ctrl K\r\n- Filter your library by supported language, also in saved views and smart categories\r\n- itch.io: games installed by the itch app are recognised, and your collections can show in the library\r\n- Optionally count play time for games you start outside Heronite, whichever store they came from\r\n- Scanned ROMs get clean titles, such as \"The Legend of Zelda\", and can take them from your metadata sources\r\n- Expand or collapse all groups at once, from the toolbar or with Ctrl and the arrow keys\r\n- Pick your own colours for statuses and categories\r\n- Choose which stores and clients add games to your library, from the gear on each page\r\n- Optionally close Heronite when a game starts\r\n- The ☰ menu shows when your add-ons have updates, and each one gets the newest version that works with your Heronite\r\n- Console mode: switch the audio output before starting a game, once you turn on its button in Customize\r\n- Console mode: show whole covers in their original proportions, and watch your saved replays next to your screenshots\r\n- Replays on Linux use less memory and leave more of the processor to your game\r\n- Reset the replay's custom audio tracks to the game's sound, with the microphone off\r\n- The AppImage starts faster\r\n- Smaller downloads\r\n\r\n## 🐛 Fixes\r\n\r\n- Games follow changes to Game defaults again, and keep only what you set for each one\r\n- The date added of a Steam game is the day you bought it\r\n- Epic and GOG downloads show the size of what you selected, without false warnings about free space\r\n- \"View all\" in console mode opens only the games of that shelf\r\n- Type with a physical keyboard in console mode's text fields and in overlay notes\r\n- Steam achievements follow the account that is playing\r\n- Metadata updates no longer remove a game's languages, and missing Steam covers are not searched for again and again\r\n- Recomps in Quiver's default folders are found\r\n- The sandbox can start AppImages without FUSE and use folders on mounted drives\r\n- The AppImage shows its icon in the taskbar when opened directly\r\n- The Arch Linux package installs on systems without gcc-libs\r\n- Long menu labels fit in Russian, Turkish, French and Polish, and Russian has clearer game statuses\r\n- Updated components with known security problems\r\n\r\n## 🎨 For creators\r\n\r\n- Desktop themes can adapt to the window, bring their own components and translations, and show more of the library\r\n- Extensions can add toolbars and footers, replace parts of a game's page and place artwork behind their cards\r\n- Metadata sources can return full descriptions with headings, bold and italics\r\n- Read the [desktop guide](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/extension/desktop-api.md) to get started\r\n\r\n## 📥 Download\r\n\r\n<div align=\"center\">\r\n\r\n| Download | Details |\r\n|:---|:---|\r\n| **🐧 [Linux AppImage](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/Heronite-x86_64.AppImage)** | Any distro · Self-updating |\r\n| **🪟 [Windows Installer](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/Heronite-Setup-x86_64.exe)** | Windows 10/11 · No admin required |\r\n| **🪟 [Windows Portable](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/Heronite-Portable-x86_64.zip)** | Extract the ZIP and run |\r\n\r\n**Other installation options**\r\n\r\n| Platform | Install with |\r\n|:---|:---|\r\n| 🪟 Windows ARM64 | [Installer](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/Heronite-Setup-aarch64.exe) · [Portable](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/Heronite-Portable-aarch64.zip) |\r\n| 🪟 Windows | [Scoop](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#windows) |\r\n| 🐧 Arch Linux | [Pacman](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#arch-linux) · [.pkg.tar.zst](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/heronite-2.6.0-1-x86_64.pkg.tar.zst) |\r\n| 🐧 Debian / Ubuntu | [APT](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#downloaded-files) · [.deb](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/heronite_2.6.0-1_amd64.deb) |\r\n| 🐧 Fedora | [COPR](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#fedora) · [.rpm](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.6.0/heronite-2.6.0-1.x86_64.rpm) |\r\n| ❄️ NixOS / Nix | [Nix flake](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#nixos-and-nix) |\r\n\r\n[Installation guide](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md)\r\n\r\n</div>\r\n\r\nThe Windows files are not code-signed yet, so SmartScreen may warn about them: choose **More info**, then **Run anyway**.\r\n\r\n[Code signing policy](https://github.com/RafaelGoulartB/Heronite/blob/main/CODE_SIGNING_POLICY.md)\r\n\r\n## 💜 Thanks\r\n\r\nThanks to @bbrauchl, @Wepoi9, @VViktorr, @molostovvs, @AbdulrhmanAdel and @XxRagulxX for their contributions!\r\n\r\n**Enjoying Heronite?** [Star it on GitHub](https://github.com/RafaelGoulartB/Heronite) and share your feedback and ideas in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions).\r\n",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "heronite-2.6.0-1-x86_64.pkg.tar.zst",
+    "size": 26451188,
+    "download_count": 98
+   },
+   {
+    "name": "heronite-2.6.0-1.x86_64.rpm",
+    "size": 23396217,
+    "download_count": 24
+   },
+   {
+    "name": "Heronite-Portable-aarch64.zip",
+    "size": 25417228,
+    "download_count": 5
+   },
+   {
+    "name": "Heronite-Portable-x86_64.zip",
+    "size": 26806701,
+    "download_count": 57
+   },
+   {
+    "name": "Heronite-Setup-aarch64.exe",
+    "size": 18794633,
+    "download_count": 6
+   },
+   {
+    "name": "Heronite-Setup-x86_64.exe",
+    "size": 19857839,
+    "download_count": 211
+   },
+   {
+    "name": "Heronite-x86_64.AppImage",
+    "size": 31881720,
+    "download_count": 282
+   },
+   {
+    "name": "Heronite-x86_64.AppImage.zsync",
+    "size": 109195,
+    "download_count": 103
+   },
+   {
+    "name": "heronite_2.6.0-1_amd64.deb",
+    "size": 22907126,
+    "download_count": 40
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 756,
+    "download_count": 445
+   },
+   {
+    "name": "SHA256SUMS.minisig",
+    "size": 291,
+    "download_count": 422
+   }
+  ]
+ },
+ {
   "tag_name": "v2.5.0",
   "name": "Heronite v2.5.0",
   "published_at": "2026-12-26T06:44:24Z",
   "html_url": "https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.5.0",
-  "body": "## ✨ Highlights\n\n- **Animated covers:** bring your library to life with animated GIF, WebP, PNG and video covers, with hardware-accelerated playback where available. Find animated artwork on SteamGridDB and turn it on in Settings → Appearance. Works in console mode too\n- **Recomps:** browse, install and update fan-made recompilations and native ports of console games from RecompLauncher and Quiver Launcher. Import games you already have, along with their play time. You bring your own copy of each game\n- **A fresh look for Heronite:** redesigned Settings, Downloads, Stores and apps, Emulators, Wine Manager and the ☰ menu, with more consistent dialogs, menus and controls throughout the app\n- **Controller profiles (Linux):** remap buttons, choose which controller your games see, test your inputs and switch layouts automatically for each game with InputPlumber\n- **Custom fields:** add your own information to games, such as the engine or the price you paid. Show it in Details, filter your library by it and use it in smart categories. Metadata updates leave your fields untouched\n- **A new way to browse your library:** the new Bar layout shows the selected game in a card below the grid. Expand it to see more details without leaving your Collection\n- **Customise the in-game overlay:** choose which tabs appear, put them in your preferred order and preview the result. On Linux, change MAKO frame generation while playing and save your settings for the next launch\n- **More accurate play time:** choose how Heronite detects when each game is running, and optionally count Steam games even when you start them outside Heronite\n- **Japanese:** Heronite is now available in 日本語\n\n## 🛠 Improvements\n\n- Edit a game's description directly from its page, with support for bold, italics, headings and lists\n- Choose the shape of the picture at the top of a game's details: banner, 21:9, 16:9, 16:10 or the original picture\n- Drag pinned tabs to reorder them in the top bar, and optionally hide the window buttons\n- A new Ocean accent colour alongside the default Ice theme\n- Settings search takes you directly to the relevant tab, with search and section headers always in view\n- Downloads brings the current download, queue, updates and history together in one place\n- Wine Manager shows the versions you have installed and which games use them\n- Emulators has a guided first-time setup, library summaries and easier access to ROM folders and issues\n- Sign in to itch.io through your browser, including in console mode\n- Linux sandbox: set default filesystem permissions for your games and customise them individually, including access to specific files and folders\n- Dates and times follow your regional preferences throughout the desktop, console mode, statistics and overlay\n- SteamGridDB's picture search now lists every available cover, with a dedicated filter for animated artwork\n- Arch Linux users can install and update Heronite through a signed Pacman repository\n- Nix users can get the latest stable release already built, without compiling Heronite\n- Drawing a game's details page uses about a third less CPU per frame\n- Performance, stability and compatibility improvements\n\n## 🐛 Fixes\n\n- Games that start through a separate launcher stay tracked after the launcher closes, including Steam games\n- Games restarted by their launcher or store no longer lose their active play session\n- Play time synced from another computer during a session is no longer overwritten when the game closes\n- Waiting for a selected game to start no longer counts towards play time\n- Steam backgrounds and covers that appeared blank load again\n- The EA sign-in window opens the correct login page again\n- Signing out of itch.io stays signed out, and switching accounts clears the previous account's files and updates from view\n- A game shown in several groups no longer flickers when you move the pointer over its cover\n- The Windows tray menu opens on the correct monitor when displays use different scaling settings\n- Long installation paths wrap correctly in the uninstall dialog\n- Improved Polish translations and regional date formatting\n\n## 📥 Download\n\n<div align=\"center\">\n\n| Download | Details |\n|:---|:---|\n| **🐧 [Linux AppImage](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/Heronite-x86_64.AppImage)** | Any distro · Self-updating |\n| **🪟 [Windows Installer](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/Heronite-Setup-x86_64.exe)** | Windows 10/11 · No admin required |\n| **🪟 [Windows Portable](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/Heronite-Portable-x86_64.zip)** | Extract the ZIP and run |\n\n**Other installation options**\n\n| Platform | Install with |\n|:---|:---|\n| 🪟 Windows | [Scoop](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#windows) |\n| 🐧 Arch Linux | [Pacman](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#arch-linux) · [.pkg.tar.zst](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/heronite-2.5.0-1-x86_64.pkg.tar.zst) |\n| 🐧 Debian / Ubuntu | [APT](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#downloaded-files) · [.deb](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/heronite_2.5.0-1_amd64.deb) |\n| 🐧 Fedora | [COPR](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#fedora) · [.rpm](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/heronite-2.5.0-1.x86_64.rpm) |\n| ❄️ NixOS / Nix | [Nix flake](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#nixos-and-nix) |\n\n[Installation guide](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md)\n\n</div>\n\nThe Windows files are not code-signed yet, so SmartScreen may warn about them: choose **More info**, then **Run anyway**.\n\n## 💜 Thanks\n\nThanks to @Arda501, @AbdulrhmanAdel, @bbrauchl and @Velocifyer for their contributions, to @Wepoi9 for the Japanese translation and Windows improvements, and to @wojko6 for improving the Polish translation!\n\n**Enjoying Heronite?** [Star it on GitHub](https://github.com/RafaelGoulartB/Heronite) and share your feedback and ideas in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions).\n",
+  "body": "## ✨ Highlights\r\n\r\n- **Animated covers:** bring your library to life with animated GIF, WebP, PNG and video covers, with hardware-accelerated playback where available. Find animated artwork on SteamGridDB and turn it on in Settings → Appearance. Works in console mode too\r\n- **Recomps:** browse, install and update fan-made recompilations and native ports of console games from RecompLauncher and Quiver Launcher. Import games you already have, along with their play time. You bring your own copy of each game\r\n- **A fresh look for Heronite:** redesigned Settings, Downloads, Stores and apps, Emulators, Wine Manager and the ☰ menu, with more consistent dialogs, menus and controls throughout the app\r\n- **Controller profiles (Linux):** remap buttons, choose which controller your games see, test your inputs and switch layouts automatically for each game with InputPlumber\r\n- **Custom fields:** add your own information to games, such as the engine or the price you paid. Show it in Details, filter your library by it and use it in smart categories. Metadata updates leave your fields untouched\r\n- **A new way to browse your library:** the new Bar layout shows the selected game in a card below the grid. Expand it to see more details without leaving your Collection\r\n- **Customise the in-game overlay:** choose which tabs appear, put them in your preferred order and preview the result. On Linux, change MAKO frame generation while playing and save your settings for the next launch\r\n- **More accurate play time:** choose how Heronite detects when each game is running, and optionally count Steam games even when you start them outside Heronite\r\n- **Japanese:** Heronite is now available in 日本語\r\n\r\n## 🛠 Improvements\r\n\r\n- Edit a game's description directly from its page, with support for bold, italics, headings and lists\r\n- Choose the shape of the picture at the top of a game's details: banner, 21:9, 16:9, 16:10 or the original picture\r\n- Drag pinned tabs to reorder them in the top bar, and optionally hide the window buttons\r\n- A new Ocean accent colour alongside the default Ice theme\r\n- Settings search takes you directly to the relevant tab, with search and section headers always in view\r\n- Downloads brings the current download, queue, updates and history together in one place\r\n- Wine Manager shows the versions you have installed and which games use them\r\n- Emulators has a guided first-time setup, library summaries and easier access to ROM folders and issues\r\n- Sign in to itch.io through your browser, including in console mode\r\n- Linux sandbox: set default filesystem permissions for your games and customise them individually, including access to specific files and folders\r\n- Dates and times follow your regional preferences throughout the desktop, console mode, statistics and overlay\r\n- SteamGridDB's picture search now lists every available cover, with a dedicated filter for animated artwork\r\n- Arch Linux users can install and update Heronite through a signed Pacman repository\r\n- Nix users can get the latest stable release already built, without compiling Heronite\r\n- Drawing a game's details page uses about a third less CPU per frame\r\n- Performance, stability and compatibility improvements\r\n\r\n## 🐛 Fixes\r\n\r\n- Games that start through a separate launcher stay tracked after the launcher closes, including Steam games\r\n- Games restarted by their launcher or store no longer lose their active play session\r\n- Play time synced from another computer during a session is no longer overwritten when the game closes\r\n- Waiting for a selected game to start no longer counts towards play time\r\n- Steam backgrounds and covers that appeared blank load again\r\n- The EA sign-in window opens the correct login page again\r\n- Signing out of itch.io stays signed out, and switching accounts clears the previous account's files and updates from view\r\n- A game shown in several groups no longer flickers when you move the pointer over its cover\r\n- The Windows tray menu opens on the correct monitor when displays use different scaling settings\r\n- Long installation paths wrap correctly in the uninstall dialog\r\n- Improved Polish translations and regional date formatting\r\n\r\n## 📥 Download\r\n\r\n<div align=\"center\">\r\n\r\n| Download | Details |\r\n|:---|:---|\r\n| **🐧 [Linux AppImage](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/Heronite-x86_64.AppImage)** | Any distro · Self-updating |\r\n| **🪟 [Windows Installer](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/Heronite-Setup-x86_64.exe)** | Windows 10/11 · No admin required |\r\n| **🪟 [Windows Portable](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/Heronite-Portable-x86_64.zip)** | Extract the ZIP and run |\r\n\r\n**Other installation options**\r\n\r\n| Platform | Install with |\r\n|:---|:---|\r\n| 🪟 Windows | [Scoop](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#windows) |\r\n| 🐧 Arch Linux | [Pacman](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#arch-linux) · [.pkg.tar.zst](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/heronite-2.5.0-1-x86_64.pkg.tar.zst) |\r\n| 🐧 Debian / Ubuntu | [APT](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#downloaded-files) · [.deb](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/heronite_2.5.0-1_amd64.deb) |\r\n| 🐧 Fedora | [COPR](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#fedora) · [.rpm](https://github.com/RafaelGoulartB/Heronite/releases/download/v2.5.0/heronite-2.5.0-1.x86_64.rpm) |\r\n| ❄️ NixOS / Nix | [Nix flake](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md#nixos-and-nix) |\r\n\r\n[Installation guide](https://github.com/RafaelGoulartB/Heronite/blob/main/docs/INSTALL.md)\r\n\r\n</div>\r\n\r\nThe Windows files are not code-signed yet, so SmartScreen may warn about them: choose **More info**, then **Run anyway**.\r\n\r\n[Code signing policy](https://github.com/RafaelGoulartB/Heronite/blob/main/CODE_SIGNING_POLICY.md)\r\n\r\n## 💜 Thanks\r\n\r\nThanks to @Arda501, @AbdulrhmanAdel, @bbrauchl and @Velocifyer for their contributions, to @Wepoi9 for the Japanese translation and Windows improvements, and to @wojko6 for improving the Polish translation!\r\n\r\n**Enjoying Heronite?** [Star it on GitHub](https://github.com/RafaelGoulartB/Heronite) and share your feedback and ideas in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions).\r\n",
   "draft": false,
   "prerelease": false,
   "assets": [
    {
     "name": "heronite-2.5.0-1-x86_64.pkg.tar.zst",
     "size": 49408009,
-    "download_count": 76
+    "download_count": 469
    },
    {
     "name": "heronite-2.5.0-1.x86_64.rpm",
     "size": 45608862,
-    "download_count": 19
+    "download_count": 145
    },
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 43311042,
-    "download_count": 41
+    "download_count": 266
    },
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 30081658,
-    "download_count": 175
+    "download_count": 1357
    },
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 47733240,
-    "download_count": 170
+    "download_count": 1303
    },
    {
     "name": "Heronite-x86_64.AppImage.zsync",
     "size": 163375,
-    "download_count": 59
+    "download_count": 803
    },
    {
     "name": "heronite_2.5.0-1_amd64.deb",
     "size": 45604782,
-    "download_count": 30
+    "download_count": 258
    },
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 318
+    "download_count": 1657
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 296
+    "download_count": 1505
    }
   ]
  },
@@ -67,7 +133,7 @@
    {
     "name": "heronite-2.4.0-1-x86_64.pkg.tar.zst",
     "size": 47324387,
-    "download_count": 345
+    "download_count": 346
    },
    {
     "name": "heronite-2.4.0-1-x86_64.pkg.tar.zst.minisig",
@@ -77,7 +143,7 @@
    {
     "name": "heronite-2.4.0-1.x86_64.rpm",
     "size": 43780774,
-    "download_count": 96
+    "download_count": 97
    },
    {
     "name": "heronite-2.4.0-1.x86_64.rpm.minisig",
@@ -87,7 +153,7 @@
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 41568805,
-    "download_count": 167
+    "download_count": 170
    },
    {
     "name": "Heronite-Portable-x86_64.zip.minisig",
@@ -97,7 +163,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 29050150,
-    "download_count": 960
+    "download_count": 970
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -107,7 +173,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 45705720,
-    "download_count": 919
+    "download_count": 925
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -122,7 +188,7 @@
    {
     "name": "heronite_2.4.0-1_amd64.deb",
     "size": 43772656,
-    "download_count": 171
+    "download_count": 173
    },
    {
     "name": "heronite_2.4.0-1_amd64.deb.minisig",
@@ -132,12 +198,12 @@
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 1315
+    "download_count": 1325
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 1199
+    "download_count": 1208
    }
   ]
  },
@@ -163,7 +229,7 @@
    {
     "name": "heronite-2.3.0-1.x86_64.rpm",
     "size": 42430936,
-    "download_count": 103
+    "download_count": 105
    },
    {
     "name": "heronite-2.3.0-1.x86_64.rpm.minisig",
@@ -173,7 +239,7 @@
    {
     "name": "Heronite-Portable-x86_64.zip",
     "size": 40056519,
-    "download_count": 170
+    "download_count": 171
    },
    {
     "name": "Heronite-Portable-x86_64.zip.minisig",
@@ -183,7 +249,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 28115152,
-    "download_count": 1039
+    "download_count": 1040
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -193,7 +259,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 44247544,
-    "download_count": 1032
+    "download_count": 1036
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -218,12 +284,12 @@
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 1421
+    "download_count": 1422
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 1264
+    "download_count": 1265
    }
   ]
  },
@@ -249,7 +315,7 @@
    {
     "name": "heronite-2.2.0-1.x86_64.rpm",
     "size": 41266834,
-    "download_count": 196
+    "download_count": 197
    },
    {
     "name": "heronite-2.2.0-1.x86_64.rpm.minisig",
@@ -269,7 +335,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 27262850,
-    "download_count": 1254
+    "download_count": 1280
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -294,7 +360,7 @@
    {
     "name": "heronite_2.2.0-1_amd64.deb",
     "size": 41272466,
-    "download_count": 447
+    "download_count": 449
    },
    {
     "name": "heronite_2.2.0-1_amd64.deb.minisig",
@@ -304,12 +370,12 @@
    {
     "name": "SHA256SUMS",
     "size": 567,
-    "download_count": 1657
+    "download_count": 1658
    },
    {
     "name": "SHA256SUMS.minisig",
     "size": 291,
-    "download_count": 1557
+    "download_count": 1558
    }
   ]
  },
@@ -355,7 +421,7 @@
    {
     "name": "Heronite-Setup-x86_64.exe",
     "size": 25991370,
-    "download_count": 1413
+    "download_count": 1414
    },
    {
     "name": "Heronite-Setup-x86_64.exe.minisig",
@@ -537,7 +603,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 35703288,
-    "download_count": 933
+    "download_count": 935
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -1053,7 +1119,7 @@
    {
     "name": "Heronite-x86_64.AppImage",
     "size": 29960696,
-    "download_count": 283
+    "download_count": 284
    },
    {
     "name": "Heronite-x86_64.AppImage.minisig",
@@ -1692,7 +1758,7 @@
    {
     "name": "heronite_0.14.0-1_amd64.deb",
     "size": 24145934,
-    "download_count": 111
+    "download_count": 118
    },
    {
     "name": "heronite_0.14.0-1_amd64.deb.minisig",
