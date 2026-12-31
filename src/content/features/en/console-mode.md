@@ -164,6 +164,8 @@ Turn the overlay on in **Settings → Overlay**. The Guide button then opens a p
 
 **Replay** is off by default; turn it on in **Settings → Replay**. It keeps the last seconds of play, recorded on the GPU by [gpu-screen-recorder](https://git.dec05eba.com/gpu-screen-recorder/about/).
 
+In the overlay, adjust the volume of the game, voice chat, media and microphone separately. On Linux you can record each channel as a named audio track in a replay.
+
 The overlay needs a Wayland session whose compositor supports layer-shell, such as KDE Plasma, Hyprland or Sway. It does not work on GNOME or X11.
 
 Next: [Console mode docs](/docs/console-mode/).

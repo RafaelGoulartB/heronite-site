@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-library.webp
 heroAlt: "Heronite's console mode Library: a grid of game covers from A Plague Tale, Alan Wake and Baldur's Gate 3 to Black Myth: Wukong, with Show, Sort and Status filters above and 207 games in the list."
 og: /og/stores.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Steam with no login
     text: Heronite reads Steam's regular install, Flatpak or Snap, and Steam still starts its games.
@@ -63,6 +63,8 @@ On Windows, Heronite also adds games already installed by the Epic Games Launche
 
 Heronite downloads the open source tools Heroic uses: [legendary](https://github.com/derrod/legendary) for Epic, [gogdl](https://github.com/Heroic-Games-Launcher/heroic-gogdl) for GOG and [nile](https://github.com/imLinguin/nile) for Amazon.
 
+On Windows, open **Stores and apps → Epic Games** to choose Legendary or the Epic Games Launcher for new installs. Heronite recognizes games from both versions of the Epic launcher. Games installed only through Legendary still launch through it.
+
 ## How does Heronite download and update games?
 
 Press **Install** on a game. One download queue installs, updates, repairs, moves, imports and uninstalls your Epic, GOG and Amazon games. Heronite pauses downloads offline, retries failed ones and checks for updates every 3 hours.
@@ -74,6 +76,8 @@ No. Heronite reads your Steam libraries and keeps them in sync. On Linux, it fin
 ![A game page in Heronite's Collection showing a Library row that says Steam, a Playing status and a Play button next to the cover.](../../../assets/screenshots/collection.webp)
 
 *A Steam game's page, next to games from other stores.*
+
+Without Steam installed, you can sync your games, play time and last played dates with a personal [Steam Web API key](/docs/stores-and-launchers/#steam-web-api). Steam still installs and starts the games.
 
 ## How do I see which Steam DLC I own?
 
@@ -97,7 +101,7 @@ On Windows, Heronite finds games installed by the Xbox app or Microsoft Store, i
 
 ## Can I import games from Heroic, Lutris, Bottles, Faugus or Playnite?
 
-Yes. Turn on a launcher in **Settings → Other launchers**. Heronite never changes another launcher's files. On first start it copies Heroic's logins, settings and games added by hand once.
+Yes. Turn on a launcher in **Settings → Connected apps → Other launchers**. Heronite never changes another launcher's files. On first start it copies Heroic's logins, settings and games added by hand once.
 
 | Launcher | What Heronite imports |
 |---|---|
@@ -108,5 +112,9 @@ Yes. Turn on a launcher in **Settings → Other launchers**. Heronite never chan
 | Playnite (Windows) | Installed and uninstalled games, ratings, artwork and Game Activity sessions |
 
 Each Linux launcher can be the normal install or the Flatpak. Playnite games still launch through Playnite. Heronite skips the launchers' Steam games, because the Steam import already has them. To switch, see the [Heroic](/compare/heroic/), [Lutris](/compare/lutris/) and [Playnite](/compare/playnite/) comparisons.
+
+On Windows, turn on **GOG Galaxy** to read your local Galaxy 2 library with artwork, play time, ratings and tags. You can include uninstalled games and games from linked platforms separately.
+
+On Linux and Windows, you can also [import a Playnite 10 ZIP backup](/compare/playnite/) without Playnite installed.
 
 Next: [download Heronite](/download/) and add your first store.

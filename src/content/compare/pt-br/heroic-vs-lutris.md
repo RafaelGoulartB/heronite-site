@@ -7,7 +7,7 @@ lead: "Para jogar o que você resgatou na Epic, GOG ou Amazon, comece pelo Heroi
 navLabel: Heroic ou Lutris?
 summary: "Escolha pela loja, pelo instalador e pela forma de jogar no Steam Deck. Veja como manter os jogos que já funcionam."
 order: 4
-updated: 2026-12-22
+updated: 2026-12-31
 og: /og/heroic-vs-lutris.jpg
 hero: ../../../assets/screenshots/library-grid.webp
 heroAlt: "Biblioteca do Heronite com jogos de PC reunidos em uma grade de capas."
@@ -43,6 +43,6 @@ Se o jogo abre no desktop e falha pelo atalho, confira o destino do atalho antes
 
 ## Posso juntar as bibliotecas do Heroic e do Lutris?
 
-Sim. No Heronite para Linux, abra **Configurações → Outros launchers**. Ative **Trazer os jogos dele** para Heroic e Lutris. Teste um jogo de cada biblioteca. Por exemplo, abra um jogo da Epic instalado pelo Heroic e depois um jogo do Lutris que usa um runner específico.
+Sim. No Heronite para Linux, abra **Configurações → Apps conectados → Outros launchers**. Ative **Trazer os jogos dele** para Heroic e Lutris. Teste um jogo de cada biblioteca. Por exemplo, abra um jogo da Epic instalado pelo Heroic e depois um jogo do Lutris que usa um runner específico.
 
 O Lutris continua abrindo os jogos importados dele, então mantenha-o instalado. A importação preserva os arquivos dos jogos e os scripts de instalação onde estão. Veja [o que o Heronite importa do Heroic](/pt-br/compare/heroic/) e [o que continua no Lutris](/pt-br/compare/lutris/). Para jogar com controle, siga o [guia do Steam Deck](/pt-br/guides/steam-deck/).

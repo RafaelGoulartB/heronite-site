@@ -164,6 +164,8 @@ Ligue o overlay em **Configurações → Overlay**. Aí o botão Guide abre um p
 
 O **Replay** vem desligado; ligue em **Configurações → Replay**. Ele guarda os últimos segundos de jogo, gravados na GPU pelo [gpu-screen-recorder](https://git.dec05eba.com/gpu-screen-recorder/about/).
 
+Na sobreposição, ajuste separadamente o volume do jogo, do chat de voz, da mídia e do microfone. No Linux, o replay pode gravar cada canal em uma faixa de áudio com nome próprio.
+
 O overlay precisa de uma sessão Wayland cujo compositor suporte layer-shell, como KDE Plasma, Hyprland ou Sway. Ele não funciona no GNOME nem no X11.
 
 Próximo: [documentação do Modo console](/pt-br/docs/console-mode/).

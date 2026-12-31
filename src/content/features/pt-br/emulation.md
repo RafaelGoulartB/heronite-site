@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "A página Emuladores do Heronite com cartões do PCSX2 e do RPCS3, cada um marcado como Nativo e Pronto, mostrando a pasta de ROMs com os botões Escanear agora e Revisar, e botões para detectar emuladores, escanear uma pasta e adicionar uma pasta de ROMs."
 og: /og/emulation.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: 24 emuladores no catálogo
     text: Confira quais já estão instalados antes de baixar outro.
@@ -130,6 +130,12 @@ Na primeira vez que você abre o Heronite, ele escaneia as pastas de ROMs mais c
 Jogos lidos de arquivos `.m3u`, `.cue` e `.gdi` aparecem uma vez na sua biblioteca, e não uma vez por disco. A página do jogo deixa você continuar de um **save state**, para retomar de onde parou.
 
 Use o filtro de sistema para ver só os jogos de um console. Se tiver várias versões de uma ROM, agrupe as versões de vários jogos de uma vez. Também dá para reunir discos em pastas diferentes numa única entrada sem mover os arquivos.
+
+## Cartões de memória do PlayStation
+
+Abra um cartão de PS1 do DuckStation ou de PS2 do PCSX2. Selecione um save e exporte uma cópia para guardar o progresso daquele jogo sem precisar copiar o cartão inteiro.
+
+![Saves individuais de um cartão de memória do PlayStation.](../../../assets/screenshots/memory-cards.webp)
 
 ## Os jogos de emulador ganham capa e conquistas?
 

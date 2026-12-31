@@ -85,7 +85,7 @@ Para comparar os dois launchers de Linux por loja e tipo de instalador, veja [He
 No Linux, o Heronite importa os jogos da biblioteca do Lutris. Ele só lê os arquivos do Lutris, então o Lutris continua funcionando como antes.
 
 1. **[Instale o Heronite](/pt-br/docs/installation/) e abra.**
-2. **Ligue a importação do Lutris.** Em **Configurações → Outros launchers**, marque **Trazer os jogos dele** embaixo do Lutris. Os jogos instalados no Lutris aparecem com capas e tempo de jogo, e ficam sincronizados com a instalação normal do Lutris ou com o Flatpak.
+2. **Ligue a importação do Lutris.** Em **Configurações → Apps conectados → Outros launchers**, marque **Trazer os jogos dele** embaixo do Lutris. Os jogos instalados no Lutris aparecem com capas e tempo de jogo, e ficam sincronizados com a instalação normal do Lutris ou com o Flatpak.
 3. **Faça login nas suas lojas.** Abra **Lojas** (<kbd>Ctrl</kbd> <kbd>4</kbd>) e faça login na Epic Games, GOG e Amazon Games.
 
 Bom saber:

@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "Heronite's Statistics Overview for October 2026: 32h 56m time played, a 16-day streak and 61 sessions, cards for Journeys, Goal for 2026, Discovery and Album, and a colour-coded day-by-day chart of hours per game."
 og: /og/play-time-tracking.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Week, month, year
     text: Total time, streaks and a day-by-day chart for each period.
@@ -47,7 +47,7 @@ Launch the game from Heronite, play and quit normally. Check the session length 
 
 Heronite keeps this record locally. [Adding the game to Steam](/guides/add-non-steam-games/) creates a shortcut without transferring these hours to your Steam profile. Earlier playtime from other launchers is only available when the source provides it for import.
 
-For Steam games, you can also enable tracking when you launch a game outside Heronite. Keep Heronite running while you play. If a launcher closes as soon as the game opens, you can change how Heronite detects that game’s running process.
+You can also track games started outside Heronite, whichever store they came from. Keep Heronite running while you play. If a launcher closes as soon as the game opens, you can change how Heronite detects that game’s running process.
 
 ## Where do I see my gaming statistics?
 
@@ -96,6 +96,14 @@ The stories cover your busiest month, longest streak, longest break and game of 
 ![The last year in review story, That is a wrap, with the number of screenshots taken, the list of games beaten and a shareable card with total hours and the top three games.](../../../assets/screenshots/year-in-review-wrap.webp)
 
 *The last story ends with a card for your year, ready to share.*
+
+## How do I capture an achievement?
+
+In **Settings → Achievements**, save a screenshot for every unlock or only for rare ones. On Linux you can save a 30-second replay instead. Find these moments in the Journal and your year in review.
+
+For local achievements, open the game's page to see which files Heronite checked. It reads them without changing them and keeps your progress even if a save disappears.
+
+![Capture options for achievement moments.](../../../assets/screenshots/achievement-moments.webp)
 
 ## How do I add notes and screenshots to my play history?
 

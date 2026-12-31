@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "El Resumen de Estadísticas de Heronite de octubre de 2026: 32 h 56 min de tiempo jugado, una racha de 16 días y 61 sesiones, tarjetas de Travesías, Meta de 2026, Descubrimientos y Álbum, y un gráfico día a día de las horas por juego en distintos colores."
 og: /og/play-time-tracking.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Semana, mes, año
     text: Tiempo total, rachas y un gráfico día a día de cada periodo.
@@ -47,7 +47,7 @@ Abre el juego desde Heronite, juega y ciérralo normalmente. Comprueba la duraci
 
 Heronite guarda el registro en tu PC. [Añadir el juego a Steam](/es/guides/add-non-steam-games/) crea un acceso directo sin transferir esas horas a tu perfil de Steam. El historial anterior solo se puede importar si la tienda o el lanzador de origen lo proporciona.
 
-En juegos de Steam, también puedes activar el registro de partidas iniciadas fuera de Heronite. Mantén Heronite abierto mientras juegas. Si el launcher se cierra al abrirse el juego, ajusta cómo detecta Heronite el proceso de ese juego.
+También puedes activar el registro de partidas iniciadas fuera de Heronite para juegos de cualquier tienda. Mantén Heronite abierto mientras juegas. Si el launcher se cierra al abrirse el juego, ajusta cómo detecta Heronite el proceso de ese juego.
 
 ## ¿Dónde veo mis estadísticas de juego?
 
@@ -96,6 +96,14 @@ Las historias cubren tu mes más activo, tu racha más larga, tu pausa más larg
 ![La última historia del resumen del año, Eso es todo, con el número de capturas hechas, la lista de juegos terminados y una tarjeta para compartir con las horas totales y los tres juegos más jugados.](../../../assets/screenshots/year-in-review-wrap.webp)
 
 *La última historia acaba con una tarjeta de tu año, lista para compartir.*
+
+## ¿Cómo guardo el momento de un logro?
+
+En **Ajustes → Logros**, guarda una captura por cada logro o solo por los raros. En Linux también puedes guardar una repetición de 30 segundos. Vuelve a ver esos momentos en el Diario y en tu resumen del año.
+
+Para los logros locales, la página del juego muestra dónde ha buscado Heronite. Lee los archivos sin modificarlos y conserva tu progreso aunque desaparezca una partida guardada.
+
+![Opciones de captura al desbloquear logros.](../../../assets/screenshots/achievement-moments.webp)
 
 ## ¿Cómo añado notas y capturas a mi historial de juego?
 

@@ -83,7 +83,7 @@ Si dudas entre dos lanzadores de Linux, [compara Heroic y Lutris](/es/compare/he
 En Linux, Heronite importa tu configuración de Heroic. Solo lee los archivos de Heroic, así que Heroic sigue funcionando y puedes usar los dos.
 
 1. **Inicia Heronite.** Si existe `~/.config/heroic`, Heronite copia sus datos una vez: tus inicios de sesión en las tiendas, tus ajustes y los juegos que añadiste a mano con sus ajustes.
-2. **Activa la importación de Heroic.** En **Ajustes → Otros launchers**, activa **Importar sus juegos** en Heroic. Heronite mantiene tus juegos añadidos e instalados sincronizados con la instalación normal de Heroic o con su Flatpak.
+2. **Activa la importación de Heroic.** En **Ajustes → Apps conectadas → Otros launchers**, activa **Importar sus juegos** en Heroic. Heronite mantiene tus juegos añadidos e instalados sincronizados con la instalación normal de Heroic o con su Flatpak.
 3. **Encuentra tus juegos de tiendas instalados.** La importación también añade los registros de Heroic de los juegos de Epic, GOG y Amazon que Heroic instaló. Aparecen como instalados, en las mismas carpetas.
 
 Heronite se salta los juegos de Steam que lista Heroic y los trae con su importación de Steam, así que nada aparece dos veces.

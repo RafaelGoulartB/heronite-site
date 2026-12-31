@@ -4,7 +4,7 @@ navLabel: "Tiendas y launchers"
 description: "Cómo funciona Heronite con Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft, Rockstar, Microsoft Store, Heroic, Lutris y Playnite."
 section: Guides
 order: 1
-updated: 2026-12-26
+updated: 2026-12-31
 ---
 
 Heronite reúne en una sola biblioteca tus juegos de Steam, Epic Games, GOG, Amazon Games, las apps de las tiendas y otros launchers.
@@ -17,6 +17,18 @@ No hace falta iniciar sesión. Heronite lee tus bibliotecas de Steam y las manti
 - **Windows:** encuentra Steam en el registro, o en `C:\Program Files (x86)\Steam`.
 
 Si usas Steam nativo y Steam en Flatpak en el mismo PC, Heronite abre cada juego con el cliente que lo instaló. En Linux, consulta [cómo configurar MangoHud en Steam](/es/docs/mangohud/).
+
+### Steam Web API
+
+Para sincronizar los juegos, las horas y las fechas de la última partida sin instalar Steam, permite el acceso a los detalles de tus juegos en tu cuenta de Steam.
+
+1. Abre **Tiendas y apps → Steam → Otros métodos**. Junto a **Steam Web API**, pulsa **Configurar**.
+2. Introduce tu [SteamID64](https://store.steampowered.com/account/) y tu [clave personal de la API](https://steamcommunity.com/dev/apikey).
+3. Pulsa **Verificar**, comprueba la cuenta y el número de juegos y elige **Usar la API web**.
+
+![Opciones para sincronizar la biblioteca de Steam, incluida la Steam Web API.](../../../assets/screenshots/steam-library-source.webp)
+
+Aún necesitas el cliente de Steam para instalar y abrir los juegos.
 
 ### Ejecuta un trainer con un juego de Steam (Windows)
 
@@ -53,6 +65,8 @@ Si la ventana de inicio de sesión no se abre, usa **O inicia sesión con tu nav
 
 **Juegos que ya tenías instalados (Windows).** Heronite importa los juegos instalados con el Epic Games Launcher, GOG Galaxy o la app de Amazon Games, sin volver a descargarlos.
 
+En Windows, abre **Tiendas y apps → Epic Games** y elige entre Legendary y Epic Games Launcher para nuevas instalaciones. Heronite reconoce los juegos de ambas versiones del lanzador de Epic. Los juegos instalados solo con Legendary se siguen abriendo con él.
+
 ## Usa Battle.net, EA app, Ubisoft Connect y Rockstar Games
 
 En Linux, Heronite instala cada app de tienda en su propio prefijo de Wine (una carpeta que funciona como un Windows solo para esa app), `~/Games/Heronite/Prefixes/<tienda>`. En Windows, la app de la tienda se ejecuta directamente, sin Wine.
@@ -72,7 +86,7 @@ Heronite los lee unos segundos después de abrirse y cada diez minutos. Para lee
 
 ## Importa juegos de Heroic, Lutris, Bottles, Faugus y Playnite
 
-Activa un launcher en **Ajustes → Otros launchers** con **Importar sus juegos**. Heronite mantiene luego sus juegos sincronizados. En Linux, cada launcher puede ser una instalación normal o un Flatpak:
+Activa un launcher en **Ajustes → Apps conectadas → Otros launchers** con **Importar sus juegos**. Heronite mantiene luego sus juegos sincronizados. En Linux, cada launcher puede ser una instalación normal o un Flatpak:
 
 | Launcher | Qué importa Heronite |
 |---|---|
@@ -85,6 +99,10 @@ Activa un launcher en **Ajustes → Otros launchers** con **Importar sus juegos*
 Cierra Playnite antes de activar su importación: mientras está abierto, mantiene su biblioteca bloqueada y Heronite no lee nada. Los juegos de Playnite se siguen abriendo a través de Playnite.
 
 Heronite omite sus juegos de Steam, porque la importación de Steam ya los añade; así nada aparece dos veces. Solo lee los archivos de los otros launchers, así que siguen funcionando.
+
+En Windows, activa **GOG Galaxy** para importar la biblioteca local de Galaxy 2 con imágenes, tiempo de juego, valoraciones y etiquetas. Puedes incluir por separado los juegos sin instalar y los de plataformas vinculadas.
+
+En Linux y Windows también puedes [importar una copia ZIP de Playnite 10](/es/compare/playnite/) sin tener Playnite instalado.
 
 ## Añade los juegos que ya tienes
 

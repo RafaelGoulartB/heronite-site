@@ -83,7 +83,7 @@ Choosing between two Linux launchers for a particular game? [Compare Heroic and 
 On Linux, Heronite imports your Heroic setup. It only reads Heroic's files, so Heroic keeps working and you can use both.
 
 1. **Start Heronite.** If `~/.config/heroic` exists, Heronite copies its data once: your store logins, settings, and the games you added by hand with their settings.
-2. **Turn on the Heroic import.** In **Settings → Other launchers**, turn on **Bring its games in** under Heroic. Heronite then keeps your added and installed games in sync with Heroic's normal install or its Flatpak.
+2. **Turn on the Heroic import.** In **Settings → Connected apps → Other launchers**, turn on **Bring its games in** under Heroic. Heronite then keeps your added and installed games in sync with Heroic's normal install or its Flatpak.
 3. **Find your installed store games.** The import also adds Heroic's records of the Epic, GOG and Amazon games it installed. They show as installed, in the same folders.
 
 Heronite skips the Steam games Heroic lists and brings them in through its Steam import, so nothing shows twice.

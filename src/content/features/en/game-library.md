@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Focus view in Heronite with Ori and the Will of the Wisps, its artwork, screenshots and How Long To Beat estimates."
 og: /og/game-library.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Grouped your way
     text: Group by status, store, genre or series, as a list or a grid.
@@ -46,9 +46,9 @@ related:
 
 ## Do I need to reinstall games to combine my libraries?
 
-Start with what is already installed. If you play Steam games and use Lutris for an older title, keep both installed. On Linux, open **Settings → Other launchers** and enable Lutris import. Launch the game from your Collection to test it. Lutris still handles the setup you already use.
+Start with what is already installed. If you play Steam games and use Lutris for an older title, keep both installed. On Linux, open **Settings → Connected apps → Other launchers** and enable Lutris import. Launch the game from your Collection to test it. Lutris still handles the setup you already use.
 
-For the rest of your library, see [when to use Heroic or Lutris](/compare/heroic-vs-lutris/) or [how to import from Playnite on Windows](/compare/playnite/).
+For the rest of your library, see [when to use Heroic or Lutris](/compare/heroic-vs-lutris/) or [how to import a Playnite library on Linux or Windows](/compare/playnite/).
 
 For console games rebuilt for PC, [import your RecompLauncher or Quiver library](/guides/import-recomps/) to keep existing folders and bring over recorded playtime.
 
@@ -76,6 +76,14 @@ To add many games at once, choose **Add from folder** in the ☰ menu.
 Want to open OBS before you play without adding recording time to your [game statistics](/features/play-time-tracking/)? Open **☰ → Software** and choose a detected program or **Add a program…**. You can also add a mod manager or a controller mapper.
 
 Turn on **Show in the library too** to find the program in your Collection. For quick access to your favorites, find **Software** in the ☰ menu and choose **Pin to the top bar**. You can pin other pages and actions from the same menu.
+
+## List view
+
+Switch from Grid or Focus to **List** to compare games side by side. Drag columns to move or resize them and click a heading to sort. Add your custom fields or a HowLongToBeat column to find a game you can finish this weekend.
+
+Filter by supported language in the library, saved views and smart categories. On Linux, enable **ProtonDB** under **Settings → Metadata** to sort, group or filter by compatibility.
+
+![The Collection in List view with a row for each game.](../../../assets/screenshots/collection-list.webp)
 
 ## How do I group, filter and sort my games?
 

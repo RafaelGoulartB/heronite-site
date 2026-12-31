@@ -85,7 +85,7 @@ Choosing between two Linux launchers for a particular game? [Compare Heroic and 
 On Linux, Heronite imports the games in Lutris's library. It only reads Lutris's files, so Lutris keeps working as before.
 
 1. **[Install Heronite](/docs/installation/) and start it.**
-2. **Turn on the Lutris import.** In **Settings → Other launchers**, turn on **Bring its games in** under Lutris. Its installed games appear with their covers and play time, and stay in sync with Lutris's normal install or its Flatpak.
+2. **Turn on the Lutris import.** In **Settings → Connected apps → Other launchers**, turn on **Bring its games in** under Lutris. Its installed games appear with their covers and play time, and stay in sync with Lutris's normal install or its Flatpak.
 3. **Log in to your stores.** Open **Stores** (<kbd>Ctrl</kbd> <kbd>4</kbd>) and log in to Epic Games, GOG and Amazon Games.
 
 Good to know:

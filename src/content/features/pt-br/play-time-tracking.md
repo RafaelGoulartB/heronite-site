@@ -10,7 +10,7 @@ order: 6
 hero: ../../../assets/screenshots/statistics.webp
 heroAlt: "A Visão geral das Estatísticas do Heronite em outubro de 2026: 32h 56m de tempo jogado, uma sequência de 16 dias e 61 sessões, cartões de Jornadas, Meta de 2026, Descobertas e Álbum, e um gráfico colorido dia a dia das horas por jogo."
 og: /og/play-time-tracking.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Semana, mês, ano
     text: Tempo total, sequências e um gráfico dia a dia de cada período.
@@ -47,7 +47,7 @@ Abra o jogo pelo Heronite, jogue e feche normalmente. Confira a duração da ses
 
 O registro fica no Heronite. [Adicionar o jogo à Steam](/pt-br/guides/add-non-steam-games/) cria um atalho e não transfere essas horas para o perfil da Steam. Sessões antigas abertas por fora só entram no histórico se a loja ou o launcher de origem fornecer esses dados.
 
-Nos jogos da Steam, você também pode ativar o registro de partidas iniciadas fora do Heronite. Mantenha o Heronite aberto enquanto joga. Se o launcher fechar assim que o jogo abrir, ajuste como o Heronite identifica o processo desse jogo.
+Você pode ativar o registro de partidas iniciadas fora do Heronite para jogos de qualquer loja. Mantenha o Heronite aberto enquanto joga. Se o launcher fechar assim que o jogo abrir, ajuste como o Heronite identifica o processo desse jogo.
 
 ## Onde vejo minhas estatísticas de jogo?
 
@@ -96,6 +96,14 @@ Os stories mostram o seu mês mais cheio, a maior sequência, a maior pausa e o 
 ![O último story da retrospectiva do ano, Fim de papo, com o número de capturas de tela tiradas, a lista de jogos zerados e um cartão para compartilhar com o total de horas e os três jogos mais jogados.](../../../assets/screenshots/year-in-review-wrap.webp)
 
 *O último story termina com um cartão do seu ano, pronto para compartilhar.*
+
+## Como registrar o momento de uma conquista?
+
+Em **Configurações → Conquistas**, escolha se quer uma captura de tela a cada conquista ou só nas raras. No Linux, você também pode salvar um replay de 30 segundos. Reveja esses momentos no Diário e na retrospectiva do ano.
+
+Para conquistas locais, a página do jogo mostra onde o Heronite procurou os arquivos. Ele só lê esses arquivos e conserva seu progresso mesmo se um save desaparecer.
+
+![Opções de captura ao desbloquear conquistas.](../../../assets/screenshots/achievement-moments.webp)
 
 ## Como adiciono anotações e capturas de tela ao meu histórico de jogo?
 

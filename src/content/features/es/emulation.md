@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "La página de Emuladores de Heronite con tarjetas de PCSX2 y RPCS3, cada una marcada como Nativo y Listo, con su carpeta de ROMs y los botones Escanear ahora y Revisar, y botones para detectar emuladores, escanear una carpeta y añadir una carpeta de ROMs."
 og: /og/emulation.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: 24 emuladores en el catálogo
     text: Comprueba cuáles tienes instalados antes de descargar otro.
@@ -130,6 +130,12 @@ Las [carpetas de ROMs](/es/docs/emulation/#carpetas-de-roms) tienen la lista com
 Los juegos leídos desde archivos `.m3u`, `.cue` y `.gdi` aparecen una sola vez en tu biblioteca, no una vez por disco. La página de un juego te deja continuar desde un **estado guardado**, para seguir donde lo dejaste.
 
 Filtra por sistema para ver los juegos de una consola. Puedes agrupar versiones de ROMs de varios juegos a la vez y reunir discos de carpetas distintas en una sola entrada sin mover los archivos.
+
+## Tarjetas de memoria de PlayStation
+
+Abre una tarjeta de PS1 de DuckStation o una de PS2 de PCSX2. Elige una partida y expórtala para guardar una copia sin tener que copiar toda la tarjeta.
+
+![Partidas de una tarjeta de memoria de PlayStation.](../../../assets/screenshots/memory-cards.webp)
 
 ## ¿Los juegos emulados tienen carátulas y logros?
 

@@ -3,7 +3,7 @@
 > Heronite is a free, open source (GPL-3.0) game launcher for Linux and Windows, written in Rust. It brings Steam, Epic Games, GOG, Amazon Games, itch.io, Battle.net, EA app, Ubisoft Connect, Rockstar Games, emulated and DRM-free games into one library, records every play session, and has a controller-first console mode.
 
 ## Start
-- [Download](https://heronite.app/download/): Windows installer and portable zip, Linux AppImage, .deb, .rpm and Arch packages
+- [Download](https://heronite.app/download/): Windows x64 and Windows 11 ARM64 installers and portable ZIPs, Linux AppImage, .deb, .rpm and Arch packages
 - [Features](https://heronite.app/features/): every part of the app
 - [Documentation](https://heronite.app/docs/): installation, setup, reference and troubleshooting
 - [FAQ](https://heronite.app/docs/faq/)
@@ -11,7 +11,7 @@
 ## Add-ons
 - [Add-ons](https://heronite.app/addons/): desktop themes, console mode themes and metadata sources, and how installing them stays safe
 - [Extensions](https://heronite.app/addons/extensions/): browse extensions and see what they add to game pages
-- [Desktop themes](https://heronite.app/addons/desktop-themes/): install Bento Grid, Classic Client, Frosted Glass or any .heronite-theme; make one
+- [Desktop themes](https://heronite.app/addons/desktop-themes/): install Circuit, Folio, Vista, Bento Grid, Classic Client or Frosted Glass
 - [Console mode themes](https://heronite.app/addons/console-themes/): install Green Arc, Dusk Shelves or any .heronite-console-theme; make one in Settings
 - [Metadata sources](https://heronite.app/addons/metadata-sources/): Wikipedia, VNDB and DLsite; write a source.toml and source.js
 - [Make and share an add-on](https://heronite.app/addons/make-and-share/): add an entry to Heronite's list (heronite-addons) by pull request
@@ -20,12 +20,14 @@
 - [Recomp launcher](https://heronite.app/features/recomp-launcher/): install and update native PC ports from the RecompLauncher and Quiver Launcher catalogs on Linux and Windows
 - [Import recomps](https://heronite.app/guides/import-recomps/): keep game folders in place and bring over playtime from either launcher
 - [Emulators and ROMs](https://heronite.app/features/emulation/): install emulators and group ROM versions and discs by game
+- [List view](https://heronite.app/features/game-library/#list-view): compare games by custom fields or HowLongToBeat
+- [Steam Web API](https://heronite.app/docs/stores-and-launchers/#steam-web-api): sync games and play time without installing Steam
 - [Software](https://heronite.app/features/game-library/#software): launch companion apps without counting playtime
 - [MangoHud on Linux](https://heronite.app/docs/mangohud/): set up the performance overlay for native and Flatpak Steam
 - [Guides](https://heronite.app/guides/): Epic Games, GOG, Amazon, Battle.net, EA app, Ubisoft Connect and Rockstar on Linux; Steam Deck; installing GE-Proton
 
 ## Comparisons
-- [Heronite vs Playnite](https://heronite.app/compare/playnite/)
+- [Heronite vs Playnite](https://heronite.app/compare/playnite/): import Playnite 10 ZIP backups on Linux and Windows
 - [Heronite vs Heroic Games Launcher](https://heronite.app/compare/heroic/)
 - [Heronite vs Lutris](https://heronite.app/compare/lutris/)
 

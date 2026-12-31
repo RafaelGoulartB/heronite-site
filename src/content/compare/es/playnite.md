@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/collection.webp
 heroAlt: "La Colección de Heronite: portadas de juegos agrupadas en Jugando y En curso con el tiempo de juego debajo, y ELDEN RING abierto con su portada, el botón Jugar, los detalles y una línea de tiempo de sesiones de juego."
 og: /og/playnite.jpg
-updated: 2026-12-22
+updated: 2026-12-31
 highlights:
   - title: "Importa desde Playnite"
     text: Importa juegos, valoraciones, imágenes y sesiones de Game Activity en Windows.
@@ -86,7 +86,15 @@ Los dos son gratuitos y de código abierto. Los dos reúnen juegos de varias tie
 
 ## ¿Y si paso de Windows a Linux?
 
-La importación directa de Playnite funciona en Windows. Si todavía tienes acceso al PC anterior, importa la biblioteca allí y [haz una copia de tus partidas](/es/features/saves-and-backups/) antes de cambiar de sistema.
+Puedes importar una **copia de seguridad ZIP de Playnite 10** en Linux y Windows incluso sin tener Playnite instalado.
+
+1. Incluye la biblioteca al crear la copia en Playnite. Comprueba que el ZIP contenga `library/games.db`. Una copia de los ajustes por sí sola no incluye juegos.
+2. En Heronite, abre **Ajustes → Apps conectadas → Otros launchers**. En Playnite, pulsa **Elegir ZIP…** y abre la copia.
+3. Comprueba el número de juegos, filtra los que quieras añadir y pulsa **Importar**.
+
+![Filtros y número de juegos encontrados en la copia de Playnite.](../../../assets/screenshots/playnite-backup.webp)
+
+El ZIP recupera los datos de la biblioteca. Copia las [partidas guardadas](/es/features/saves-and-backups/) por separado e instala los juegos en el nuevo PC.
 
 En Linux, conecta tus tiendas en Heronite y prueba primero un juego. Para un título exclusivo de Windows, elige [Wine o Proton](/es/features/wine-and-proton/) y comprueba que la partida continúa donde la dejaste. Un acceso directo que depende de Playnite en Windows necesita otro método de inicio en Linux.
 
@@ -95,7 +103,7 @@ En Linux, conecta tus tiendas en Heronite y prueba primero un juego. Para un tí
 En Windows, Heronite también puede importar juegos de tiendas y juegos sin instalar. La importación solo lee los archivos de Playnite.
 
 1. **Inicia sesión en tus tiendas.** Abre **Tiendas** (<kbd>Ctrl</kbd> <kbd>4</kbd>) e inicia sesión en Epic Games, GOG y Amazon Games. Steam no necesita iniciar sesión.
-2. **Importa los juegos de Playnite.** Cierra Playnite y, en **Ajustes → Otros launchers**, activa **Importar sus juegos** en Playnite. Los juegos instalados de Playnite aparecen con sus carátulas y su tiempo de juego, y se siguen iniciando con Playnite.
+2. **Importa los juegos de Playnite.** Cierra Playnite y, en **Ajustes → Apps conectadas → Otros launchers**, activa **Importar sus juegos** en Playnite. Los juegos instalados de Playnite aparecen con sus carátulas y su tiempo de juego, y se siguen iniciando con Playnite.
 3. **Añade el resto de tus juegos.** Pulsa <kbd>Ctrl</kbd> <kbd>N</kbd> para añadir un programa, o elige **Añadir desde una carpeta** en el menú ☰ para añadir todos los juegos de una carpeta.
 4. **Detecta tus emuladores y escanea tus carpetas de ROMs.** En la página **Emuladores** (<kbd>Ctrl</kbd> <kbd>5</kbd>), haz clic en **Detectar emuladores** y luego en **Escanear ahora**.
 

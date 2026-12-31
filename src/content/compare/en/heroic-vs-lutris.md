@@ -7,7 +7,7 @@ lead: "Start with Heroic for a library of Epic, GOG or Amazon games. Look at Lut
 navLabel: Heroic vs Lutris
 summary: "Choose by store, installer and how you want to play on Steam Deck. See how to keep your existing setups."
 order: 4
-updated: 2026-12-22
+updated: 2026-12-31
 og: /og/heroic-vs-lutris.jpg
 hero: ../../../assets/screenshots/library-grid.webp
 heroAlt: "Heronite showing a combined library of PC games in a cover grid."
@@ -43,6 +43,6 @@ If the game runs in Desktop Mode but not from the shortcut, check what the short
 
 ## Can I keep games from both launchers?
 
-Yes. In Heronite on Linux, go to **Settings → Other launchers**. Turn on **Bring its games in** for Heroic and Lutris. First check one game from each library. For example, open an Epic game already installed by Heroic, then a Lutris game with a custom runner.
+Yes. In Heronite on Linux, go to **Settings → Connected apps → Other launchers**. Turn on **Bring its games in** for Heroic and Lutris. First check one game from each library. For example, open an Epic game already installed by Heroic, then a Lutris game with a custom runner.
 
 Lutris still launches its imported entries, so leave it installed. The import does not copy the game files or replace the installer scripts. See exactly [what carries over from Heroic](/compare/heroic/) and [what stays in Lutris](/compare/lutris/). For a controller, follow the [Steam Deck setup](/guides/steam-deck/).

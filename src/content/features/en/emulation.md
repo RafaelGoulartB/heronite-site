@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/emulators.webp
 heroAlt: "Heronite's Emulators page with cards for PCSX2 and RPCS3, each marked Native and Ready, listing its ROM folder with Scan now and Review buttons, and buttons to detect emulators, scan a folder and add a ROM folder."
 og: /og/emulation.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: 24 emulators in the catalog
     text: Check what is already installed before downloading another emulator.
@@ -130,6 +130,12 @@ On the first start, Heronite scans common ROM folders if they exist. On Linux th
 Games read from `.m3u`, `.cue` and `.gdi` files show up once in your library instead of once per disc. A game's page lets you continue from a **save state**, so you pick up where you left off.
 
 Filter by system to see one console at a time. You can group ROM versions for several games at once and combine discs stored in separate folders into one library entry. Your files stay in place.
+
+## PlayStation memory cards
+
+Browse a PS1 memory card from DuckStation or a PS2 card from PCSX2. Select a save and export it to keep a separate copy without backing up the entire card.
+
+![Individual saves on a PlayStation memory card.](../../../assets/screenshots/memory-cards.webp)
 
 ## Do emulated games get covers and achievements?
 

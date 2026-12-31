@@ -10,7 +10,7 @@ order: 1
 hero: ../../../assets/screenshots/focus-ori.webp
 heroAlt: "Modo Foco de Heronite con Ori and the Will of the Wisps, carátula, capturas y estimaciones de How Long To Beat."
 og: /og/game-library.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Agrupada a tu manera
     text: Agrupa por estado, tienda, género o serie, en lista o en cuadrícula.
@@ -46,9 +46,9 @@ related:
 
 ## ¿Tengo que reinstalar los juegos para unir mis bibliotecas?
 
-Empieza por lo que ya tienes instalado. Si juegas en Steam y usas Lutris para un título antiguo, conserva ambos. En Linux, abre **Ajustes → Otros launchers** y activa la importación de Lutris. Inicia el juego desde tu Colección para probarlo. Lutris sigue gestionando la configuración que ya usabas.
+Empieza por lo que ya tienes instalado. Si juegas en Steam y usas Lutris para un título antiguo, conserva ambos. En Linux, abre **Ajustes → Apps conectadas → Otros launchers** y activa la importación de Lutris. Inicia el juego desde tu Colección para probarlo. Lutris sigue gestionando la configuración que ya usabas.
 
-Para el resto de la biblioteca, consulta [cuándo usar Heroic o Lutris](/es/compare/heroic-vs-lutris/) o [cómo importar desde Playnite en Windows](/es/compare/playnite/).
+Para el resto de la biblioteca, consulta [cuándo usar Heroic o Lutris](/es/compare/heroic-vs-lutris/) o [cómo importar desde Playnite en Linux o Windows](/es/compare/playnite/).
 
 Para juegos de consola adaptados a PC, [importa tu biblioteca de RecompLauncher o Quiver](/es/guides/import-recomps/) y conserva las carpetas y las horas registradas.
 
@@ -76,6 +76,14 @@ Para añadir muchos juegos a la vez, elige **Añadir desde una carpeta** en el m
 ¿Quieres abrir OBS antes de jugar sin sumar ese tiempo a tus [estadísticas de juego](/es/features/play-time-tracking/)? En **☰ → Software**, elige un programa detectado o pulsa **Añadir un programa…**. También puedes añadir gestores de mods y herramientas para el mando.
 
 Activa **Mostrar también en la biblioteca** para encontrar el programa en tu Colección. Para tener tus favoritos a mano, busca **Software** en el menú ☰ y elige **Fijar en la barra superior**. También puedes fijar otras páginas y acciones del menú.
+
+## Lista
+
+En la Colección, cambia de Cuadrícula o Enfoque a **Lista**. Arrastra las columnas para moverlas o ajustar su ancho y pulsa en el encabezado para ordenar los juegos. Añade campos personalizados o la duración de HowLongToBeat para encontrar un juego que puedas terminar el fin de semana.
+
+Filtra por idioma en la biblioteca, las vistas guardadas y las categorías inteligentes. En Linux, activa **ProtonDB** en **Ajustes → Metadatos** para ordenar, agrupar o filtrar por compatibilidad.
+
+![La Colección en lista, con una fila por juego.](../../../assets/screenshots/collection-list.webp)
 
 ## ¿Cómo agrupo, filtro y ordeno mis juegos?
 
