@@ -4,7 +4,7 @@ navLabel: "FAQ"
 description: "Is Heronite free? Short answers on Steam Deck support, anti-cheat, how it differs from Heroic, Lutris and Playnite, login safety and portable use."
 section: Start
 order: 3
-updated: 2026-12-26
+updated: 2026-12-31
 ---
 
 Short answers about Heronite, a game launcher for Linux and Windows.
@@ -15,7 +15,7 @@ Yes. It is open source under the [GPL-3.0 license](https://github.com/RafaelGoul
 
 ## Which systems does it run on?
 
-Linux (any distribution, x86_64) and Windows 10 and 11 (x86_64). See [Installation](/docs/installation/).
+Linux (any distribution, x86_64), Windows 10 and 11 (x64), and Windows 11 on ARM (ARM64). See [Installation](/docs/installation/).
 
 ## Does it work on the Steam Deck?
 

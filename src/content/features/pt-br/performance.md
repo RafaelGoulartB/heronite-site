@@ -10,7 +10,7 @@ order: 8
 hero: ../../../assets/screenshots/command-palette.webp
 heroAlt: "A paleta de comandos do Heronite aberta sobre a Coleção, buscando \"contr\" e listando Control e outros jogos parecidos, com ações para jogar Control, abrir as configurações ou a pasta dele."
 og: /og/performance.jpg
-updated: 2026-11-04
+updated: 2026-12-31
 highlights:
   - title: Cerca de 215 ms
     text: Tempo mediano da abertura até a biblioteca na tela.
@@ -78,7 +78,7 @@ Sim. Defina estas [variáveis de ambiente](/pt-br/docs/environment-variables/):
 
 ## O que o Heronite precisa para rodar?
 
-O Heronite roda em Linux (qualquer distribuição, x86_64) e Windows 10 e 11 (x86_64). No Linux ele usa Vulkan para mostrar a tela, então você precisa de um driver Vulkan funcionando: Mesa para AMD e Intel, ou o driver proprietário para NVIDIA.
+O Heronite roda em Linux (qualquer distribuição, x86_64) e Windows 10 e 11 (x64) e Windows 11 em ARM (ARM64). No Linux ele usa Vulkan para mostrar a tela, então você precisa de um driver Vulkan funcionando: Mesa para AMD e Intel, ou o driver proprietário para NVIDIA.
 
 Se a janela não abrir ou ficar preta, rode `vulkaninfo` e confira se ele lista sua GPU. Veja [Solução de problemas](/pt-br/docs/troubleshooting/#o-heronite-não-abre-ou-mostra-uma-janela-preta) e [Instalação](/pt-br/docs/installation/).
 

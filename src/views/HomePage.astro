@@ -188,7 +188,7 @@ const softwareApplication = {
             <p class="send-hint">{t.sendHint}</p>
           </div>
           <div class="hero-meta">
-            <span id="dl-format" data-linux={`AppImage · ${size('Heronite-x86_64.AppImage')}`} data-windows={`${t.installer} · ${size('Heronite-Setup-x86_64.exe')}`}>{t.platforms}</span>
+            <span id="dl-format" data-linux={`AppImage · ${size('Heronite-x86_64.AppImage')}`} data-arm={`${t.installer} ARM64 · ${size('Heronite-Setup-aarch64.exe')}`} data-windows={`${t.installer} x64 · ${size('Heronite-Setup-x86_64.exe')}`}>{t.platforms}</span>
             {downloadCount >= 1000 && <span class="fusion-only dl-count">{fill(t.downloads, { count: downloadText })}</span>}
             <a class="other-mobile" href={to('/download/')}>{t.otherDownloads}</a>
             {ver && (
@@ -482,7 +482,7 @@ const softwareApplication = {
     </button>
   </div>
 
-  <script is:inline define:vars={{ installer: downloads.windowsInstaller, appImage: downloads.appImage, labelWindows: t.downloadWindows, labelLinux: t.downloadLinux }}>
+  <script is:inline define:vars={{ installer: downloads.windowsInstaller, armInstaller: downloads.windowsArmInstaller, appImage: downloads.appImage, labelWindows: t.downloadWindows, labelLinux: t.downloadLinux }}>
     var root = document.documentElement;
     root.classList.add('js');
     var ua = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || navigator.userAgent || '';
@@ -519,7 +519,17 @@ const softwareApplication = {
     } else {
       var os = /win/i.test(ua) ? 'windows' : /linux|x11/i.test(ua) ? 'linux' : '';
       if (os) root.dataset.os = os;
-      if (os === 'windows') set(installer, labelWindows, fmt.dataset.windows);
+      if (os === 'windows') {
+        set(installer, labelWindows, fmt.dataset.windows);
+        if (navigator.userAgentData?.getHighEntropyValues) {
+          navigator.userAgentData.getHighEntropyValues(['architecture', 'bitness', 'platformVersion']).then(function (info) {
+            // Windows 11 reports a platform version of 13 or later.
+            if (info.architecture === 'arm' && info.bitness === '64' && parseInt(info.platformVersion, 10) >= 13) {
+              set(armInstaller, labelWindows, fmt.dataset.arm);
+            }
+          }).catch(function () { /* Both builds are listed in Downloads. */ });
+        }
+      }
       if (os === 'linux') set(appImage, labelLinux, fmt.dataset.linux);
       var card = os && document.querySelector('.os[data-os="' + os + '"]');
       if (card) {

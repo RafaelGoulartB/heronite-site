@@ -56,7 +56,7 @@ const en = {
     label: 'Download Heronite',
   },
   downloadCards: {
-    windowsSub: 'Installer or portable build for Windows 10 and 11, 64-bit.',
+    windowsSub: "Windows 10 and 11 · x64 (Intel or AMD)",
     installer: 'Installer',
     portable: 'Portable',
     warnHtml: '<b>Not code-signed yet.</b> If SmartScreen appears, choose <b>More info</b> &rarr; <b>Run anyway</b>.',
@@ -432,7 +432,7 @@ const en = {
       arch: 'Arch, Manjaro, EndeavourOS, CachyOS',
     },
     appImageNoteHtml: 'Keep the AppImage in a folder you can write to, like <code>~/Applications</code>, so it can update itself. On the Steam Deck, follow the <a href="{deck}">Steam Deck guide</a>.',
-    windowsIntroHtml: 'Windows 10 and 11 are supported. The <strong>installer</strong> installs Heronite for your user into <code>%LOCALAPPDATA%\\Programs\\Heronite</code>, with no administrator rights needed. The <strong>portable zip</strong> runs from any folder or USB drive and keeps your library, settings and screenshots in that folder.',
+    windowsIntroHtml: 'Check <strong>Settings → System → About → System type</strong>. Choose x64 for Intel or AMD and ARM64 for Windows 11 on Snapdragon or another ARM processor. The <strong>installer</strong> installs Heronite for your user into <code>%LOCALAPPDATA%\\Programs\\Heronite</code>, with no administrator rights needed. The <strong>portable zip</strong> runs from any folder or USB drive and keeps your library, settings and screenshots in that folder.',
     smartScreenHtml: '<strong>SmartScreen.</strong> The files are not code-signed yet, so Windows may say it protected your PC. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.',
     webViewHtml: 'Logging in to Epic Games, GOG or Amazon uses the Microsoft Edge WebView2 Runtime. Windows 11 has it; on Windows 10, <a href="https://developer.microsoft.com/microsoft-edge/webview2/">install it from Microsoft</a> if the login window asks for it.',
     nextHtml: 'On the first start Heronite finds your Steam games, your emulators and your ROM folders automatically. Then log in to your other stores on the <strong>Stores</strong> page. The <a href="{start}">getting started guide</a> walks through the rest, and the full <a href="{install}">installation docs</a> cover updates and removal.',

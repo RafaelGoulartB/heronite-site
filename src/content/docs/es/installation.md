@@ -4,19 +4,21 @@ navLabel: "Instalación"
 description: "Cómo instalar Heronite en Windows 10 y 11 o cualquier distro de Linux: instalador, zip portable, AppImage, .deb, .rpm y Arch, actualizar y desinstalar."
 section: Start
 order: 1
-updated: 2026-12-22
+updated: 2026-12-31
 ---
 
-Cada [versión](https://github.com/RafaelGoulartB/Heronite/releases/latest) incluye paquetes para Linux y Windows. Todos son de 64 bits (x86_64).
+Cada [versión](https://github.com/RafaelGoulartB/Heronite/releases/latest) incluye paquetes para Linux y Windows.
 
 ## Instalar en Windows
 
-Son compatibles Windows 10 y 11.
+Comprueba el procesador en **Configuración → Sistema → Acerca de → Tipo de sistema**. Elige `x86_64` para Intel o AMD en Windows 10 u 11. Para Windows 11 en ARM, incluido Snapdragon, elige `aarch64`.
 
 | Archivo | Qué es |
 |---|---|
 | `Heronite-Setup-x86_64.exe` (**recomendado**) | Se instala para tu usuario en `%LOCALAPPDATA%\Programs\Heronite`. No necesita permisos de administrador. |
 | `Heronite-Portable-x86_64.zip` | Una copia portable: todo se queda en una carpeta. |
+| `Heronite-Setup-aarch64.exe` (**recomendado**) | Se instala para tu usuario en `%LOCALAPPDATA%\Programs\Heronite`. No necesita permisos de administrador. |
+| `Heronite-Portable-aarch64.zip` | Una copia portable: todo se queda en una carpeta. |
 
 Si SmartScreen muestra un aviso sobre el archivo, elige **Más información** y luego **Ejecutar de todas formas**. Los archivos de Windows aún no tienen firma de código.
 
@@ -24,7 +26,7 @@ La ventana de inicio de sesión de Epic Games, GOG y Amazon necesita Microsoft E
 
 ### Crear una copia portable en Windows
 
-1. Descarga `Heronite-Portable-x86_64.zip`.
+1. Descarga `Heronite-Portable-x86_64.zip` o `Heronite-Portable-aarch64.zip`.
 2. Extráelo en cualquier carpeta o en una memoria USB.
 3. Ejecuta `Heronite\heronite.exe`.
 

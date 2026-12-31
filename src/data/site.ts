@@ -26,6 +26,8 @@ export const analyticsToken = '4ab1ac1c02ff42f8ba3476a55ce16a63';
 
 export const downloads = {
   windowsInstaller: `${latest}/download/Heronite-Setup-x86_64.exe`,
+  windowsArmInstaller: `${latest}/download/Heronite-Setup-aarch64.exe`,
+  windowsArmPortable: `${latest}/download/Heronite-Portable-aarch64.zip`,
   windowsPortable: `${latest}/download/Heronite-Portable-x86_64.zip`,
   appImage: `${latest}/download/Heronite-x86_64.AppImage`,
 };

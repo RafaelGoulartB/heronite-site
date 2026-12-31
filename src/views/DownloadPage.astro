@@ -26,7 +26,7 @@ const softwareApplication = {
   inLanguage: localeInfo[lang].htmlLang,
   applicationCategory: 'GameApplication',
   operatingSystem: 'Windows 10, Windows 11, Linux',
-  downloadUrl: [downloads.windowsInstaller, downloads.windowsPortable, downloads.appImage],
+  downloadUrl: [downloads.windowsInstaller, downloads.windowsPortable, downloads.windowsArmInstaller, downloads.windowsArmPortable, downloads.appImage],
   installUrl: new URL(to('/download/'), site.url).toString(),
   ...(release ? { softwareVersion: version(release), datePublished: release.date.slice(0, 10) } : {}),
   releaseNotes: `${site.url}/changelog/`,

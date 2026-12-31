@@ -58,6 +58,12 @@ const packages = [
       <a class="btn btn-primary" href={downloads.windowsInstaller}>{t.installer} <small>.exe{size('Heronite-Setup-x86_64.exe')}</small></a>
       <a class="btn btn-ghost" href={downloads.windowsPortable}>{t.portable} <small>.zip{size('Heronite-Portable-x86_64.zip')}</small></a>
     </div>
+    <p class="fine">
+      Windows 11 ARM64 ·
+      <a href={downloads.windowsArmInstaller}>{t.installer} (.exe{size('Heronite-Setup-aarch64.exe')})</a>
+      {' · '}
+      <a href={downloads.windowsArmPortable}>{t.portable} (.zip{size('Heronite-Portable-aarch64.zip')})</a>
+    </p>
     <p class="warn" set:html={t.warnHtml} />
     <p class="fine"><a href={site.codeSigningPolicy}>{useText(lang).footer.codeSigningPolicy}</a></p>
   </div>

@@ -54,7 +54,7 @@ const es: Dict = {
     label: 'Descargar Heronite',
   },
   downloadCards: {
-    windowsSub: 'Instalador o versión portátil para Windows 10 y 11, de 64 bits.',
+    windowsSub: "Windows 10 y 11 · x64 (Intel o AMD)",
     installer: 'Instalador',
     portable: 'Portátil',
     warnHtml: '<b>Aún sin firma de código.</b> Si aparece SmartScreen, elige <b>Más información</b> &rarr; <b>Ejecutar de todas formas</b>.',
@@ -430,7 +430,7 @@ const es: Dict = {
       arch: 'Arch, Manjaro, EndeavourOS, CachyOS',
     },
     appImageNoteHtml: 'Deja el AppImage en una carpeta donde puedas escribir, como <code>~/Applications</code>, para que pueda actualizarse solo. En la Steam Deck, sigue la <a href="{deck}">guía de la Steam Deck</a>.',
-    windowsIntroHtml: 'Se admiten Windows 10 y 11. El <strong>instalador</strong> instala Heronite para tu usuario en <code>%LOCALAPPDATA%\\Programs\\Heronite</code>, sin necesidad de permisos de administrador. El <strong>zip portátil</strong> se ejecuta desde cualquier carpeta o unidad USB y guarda tu biblioteca, ajustes y capturas en esa carpeta.',
+    windowsIntroHtml: 'Comprueba el procesador en <strong>Configuración → Sistema → Acerca de → Tipo de sistema</strong>. Elige x64 para Intel o AMD y ARM64 para Windows 11 con Snapdragon u otro procesador ARM. El <strong>instalador</strong> instala Heronite para tu usuario en <code>%LOCALAPPDATA%\\Programs\\Heronite</code>, sin necesidad de permisos de administrador. El <strong>zip portátil</strong> se ejecuta desde cualquier carpeta o unidad USB y guarda tu biblioteca, ajustes y capturas en esa carpeta.',
     smartScreenHtml: '<strong>SmartScreen.</strong> Los archivos aún no tienen firma de código, así que Windows puede avisar de que protegió tu PC. Elige <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>.',
     webViewHtml: 'Iniciar sesión en Epic Games, GOG o Amazon usa el Microsoft Edge WebView2 Runtime. Windows 11 ya lo incluye; en Windows 10, <a href="https://developer.microsoft.com/microsoft-edge/webview2/">instálalo desde Microsoft</a> si la ventana de inicio de sesión lo pide.',
     nextHtml: 'En el primer arranque Heronite encuentra automáticamente tus juegos de Steam, tus emuladores y tus carpetas de ROMs. Después inicia sesión en tus otras tiendas en la página <strong>Tiendas</strong>. La <a href="{start}">guía de primeros pasos</a> te lleva por el resto, y la <a href="{install}">documentación de instalación</a> completa explica las actualizaciones y cómo desinstalar.',

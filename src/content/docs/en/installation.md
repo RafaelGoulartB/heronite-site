@@ -4,19 +4,21 @@ navLabel: "Installation"
 description: "Install Heronite on Windows 10 and 11 or any Linux distribution: installer, portable zip, AppImage, .deb, .rpm and Arch packages, updates, removal."
 section: Start
 order: 1
-updated: 2026-12-22
+updated: 2026-12-31
 ---
 
-Every [release](https://github.com/RafaelGoulartB/Heronite/releases/latest) has packages for Linux and Windows. All of them are 64-bit (x86_64).
+Every [release](https://github.com/RafaelGoulartB/Heronite/releases/latest) has packages for Linux and Windows.
 
 ## Install on Windows
 
-Windows 10 and 11 are supported.
+In **Settings → System → About → System type**, check the processor. Choose `x86_64` for Intel or AMD on Windows 10 or 11. For Windows 11 on ARM, including Snapdragon, choose `aarch64`.
 
 | File | What it is |
 |---|---|
 | `Heronite-Setup-x86_64.exe` (**recommended**) | Installs for your user into `%LOCALAPPDATA%\Programs\Heronite`. No administrator rights needed. |
 | `Heronite-Portable-x86_64.zip` | A portable copy: everything stays in one folder. |
+| `Heronite-Setup-aarch64.exe` (**recommended**) | Installs for your user into `%LOCALAPPDATA%\Programs\Heronite`. No administrator rights needed. |
+| `Heronite-Portable-aarch64.zip` | A portable copy: everything stays in one folder. |
 
 If SmartScreen warns about the file, choose **More info**, then **Run anyway**. The Windows files are not code-signed yet.
 
@@ -24,7 +26,7 @@ The Epic Games, GOG, and Amazon login window needs the Microsoft Edge WebView2 R
 
 ### Make a portable copy on Windows
 
-1. Download `Heronite-Portable-x86_64.zip`.
+1. Download `Heronite-Portable-x86_64.zip` or `Heronite-Portable-aarch64.zip`.
 2. Extract it to any folder, or to a USB drive.
 3. Run `Heronite\heronite.exe`.
 

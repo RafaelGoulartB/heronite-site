@@ -10,7 +10,7 @@ order: 8
 hero: ../../../assets/screenshots/command-palette.webp
 heroAlt: "Heronite's command palette open over the Collection, searching for \"contr\" and listing Control and other matching games with actions to play Control, open its settings or its folder."
 og: /og/performance.jpg
-updated: 2026-11-04
+updated: 2026-12-31
 highlights:
   - title: About 215 ms
     text: Median time from start to your library on screen.
@@ -78,7 +78,7 @@ Yes. Set these [environment variables](/docs/environment-variables/):
 
 ## What does Heronite need to run?
 
-Heronite runs on Linux (any distribution, x86_64) and Windows 10 and 11 (x86_64). On Linux it draws with Vulkan, so you need a working Vulkan driver: Mesa for AMD and Intel, or the proprietary driver for NVIDIA.
+Heronite runs on Linux (any distribution, x86_64), Windows 10 and 11 (x64), and Windows 11 on ARM (ARM64). On Linux it draws with Vulkan, so you need a working Vulkan driver: Mesa for AMD and Intel, or the proprietary driver for NVIDIA.
 
 If the window does not open or is black, run `vulkaninfo` and check that it lists your GPU. See [Troubleshooting](/docs/troubleshooting/#heronite-wont-start-or-shows-a-black-window) and [Installation](/docs/installation/).
 
