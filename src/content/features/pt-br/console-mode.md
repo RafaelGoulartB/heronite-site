@@ -1,20 +1,20 @@
 ---
 title: "Launcher de jogos com controle para PC e Steam Deck | Heronite"
-description: "Jogue sua biblioteca do sofá, só com controle. O modo console tem oito layouts, sete temas e teclado na tela. Grátis no Linux e no Windows."
+description: "Jogue sua biblioteca do sofá, só com controle. O modo console tem nove layouts, sete temas e teclado na tela. Grátis no Linux e no Windows."
 eyebrow: Modo console
 headline: "Um launcher de jogos para o sofá, a TV e o Steam Deck"
 lead: "O modo console roda toda a sua biblioteca com um controle, sem mouse, no Linux e no Windows. Ele tem teclado na tela e, no Linux, um overlay dentro do jogo."
 navLabel: Modo console
-summary: "Um modo feito para controle, para o sofá ou a TV, com oito layouts, sete temas que você pode mudar e compartilhar, e um overlay dentro do jogo."
+summary: "Um modo feito para controle, para o sofá ou a TV, com nove layouts, sete temas que você pode mudar e compartilhar, e um overlay dentro do jogo."
 order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "O modo console do Heronite: um carrossel dos jogos em andamento com Control em foco entre Brotato e Crash Team Racing, a loja, o tempo de jogo e o status embaixo, e abas Todos, Instalados, Favoritos e Jogando."
 og: /og/console-mode.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Feito para controle
     text: O direcional move, A confirma, B volta e LB e RB trocam de aba.
-  - title: Oito layouts, sete temas
+  - title: Nove layouts, sete temas
     text: Dê a cada uma das até quatro abas o seu layout.
   - title: Compartilhe o seu tema
     text: Envie um tema em um único arquivo que importa em qualquer PC.
@@ -95,6 +95,12 @@ Detalhes como nota, desenvolvedor e último jogo ficam à direita.
 
 A barra superior mostra a conexão de rede, o Bluetooth, a bateria do computador e a carga do controle quando disponíveis. Para encontrar um arquivo em outro disco, abra o seletor de arquivos e escolha a unidade.
 
+## Mundos
+
+Escolha **Mundos** como tema ou use o layout em uma única aba. Pressione LT ou RT para alternar entre sistemas e gêneros. Escolha um sistema e filtre por gênero ou faça o caminho inverso. Cada aba pode ter suas próprias prateleiras.
+
+![Mundos no modo console com PlayStation 4 selecionado na lista de sistemas.](../../../assets/screenshots/console-worlds.webp)
+
 ## Quais layouts e abas o modo console tem?
 
 O modo console tem até **quatro abas**, cada uma com o seu layout e os seus jogos. Os layouts são:
@@ -107,12 +113,13 @@ O modo console tem até **quatro abas**, cada uma com o seu layout e os seus jog
 - Lista
 - Carrossel
 - Series X
+- Mundos
 
 Uma aba mostra todos os jogos, só os instalados ou só os favoritos, ou filtra por um status, uma loja ou uma plataforma.
 
 ## Como mudar a aparência do modo console?
 
-Escolha um de sete temas (**Minimal**, **Clássico**, **Cinema**, **Pulse**, **Fliperama**, **Central**, **Sala de estar**). Depois mude o que quiser destes itens, ao vivo ou em **Configurações → Modo console**:
+Escolha um de sete temas (**Minimal**, **Mundos**, **Cinema**, **Pulse**, **Fliperama**, **Central**, **Sala de estar**). Depois mude o que quiser destes itens, ao vivo ou em **Configurações → Modo console**:
 
 - Capas, formato e tamanho dos blocos
 - Fundo: a arte do jogo, uma capa desfocada, capturas de tela ou uma imagem sua

@@ -4,7 +4,7 @@ navLabel: "Modo console"
 description: "Modo console do Heronite: como ligar, botões do controle e do teclado, layouts e temas, como compartilhar temas e o overlay dentro do jogo no Linux."
 section: Guides
 order: 4
-updated: 2026-11-04
+updated: 2026-12-31
 ---
 
 O modo console é um layout feito para controle, para jogar no sofá ou na TV, com teclado na tela e um menu de Energia.
@@ -50,11 +50,11 @@ Troque A e B nos controles do tema se preferir o layout da Nintendo. As imagens 
 
 Mude cada parte do modo console, ao vivo do sofá ou em **Configurações → Modo console**:
 
-- Até quatro abas, cada uma com seu layout (Prateleiras, Vitrine, Cinema, Painel, Grade, Lista, Carrossel, Series X) e seus jogos (todos, instalados, não instalados, favoritos, PC, emulados, ou um status, categoria, loja ou plataforma)
+- Até quatro abas, cada uma com seu layout (Prateleiras, Vitrine, Cinema, Painel, Grade, Lista, Carrossel, Series X, Mundos) e seus jogos (todos, instalados, não instalados, favoritos, PC, emulados, ou um status, categoria, loja ou plataforma)
 - Capas, plano de fundo, cores, fontes e ícones dos botões
 - O menu e as páginas dos jogos
 
-Sete temas já vêm prontos: Minimal, Clássico, Cinema, Pulse, Fliperama, Central e Sala de estar.
+Sete temas já vêm prontos: Minimal, Mundos, Cinema, Pulse, Fliperama, Central e Sala de estar.
 
 ### Compartilhar um tema
 

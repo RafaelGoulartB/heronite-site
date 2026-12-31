@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-theme-green-arc.webp
 heroAlt: "El modo consola con el tema Green Arc: portadas en cajas verdes sobre un arco con God of War III grande en el centro sobre su reflejo, una placa plateada con su nombre y “12 of 25”, e indicaciones de A, X e Y en color en un panel de la esquina."
 og: /og/console-themes.jpg
-updated: 2026-11-28
+updated: 2026-12-31
 highlights:
   - title: Hecho en Ajustes
     text: Cambia cualquier opción, mírala al momento y guárdala como tema.
@@ -70,7 +70,7 @@ Estantes de portadas sobre el arte de cada juego, en el ámbar y ciruela del ata
 | Controles | Las indicaciones de botones, su estilo y los sonidos de navegación |
 | Páginas | La página del juego, el menú ☰ y la pantalla mientras arranca un juego |
 
-Los diseños son Shelves, Spotlight, Cinema, Dashboard, Grid, Wheel, Carousel y Series X.
+Los diseños son Shelves, Spotlight, Cinema, Dashboard, Grid, Wheel, Carousel, Series X y Mundos.
 
 Algunas opciones existen para temas que imitan el aspecto de una consola: el carrusel como un arco de portadas con una placa plateada para el nombre, las indicaciones en un panel de la esquina, A, B, X e Y en sus colores clásicos, el nombre de la pestaña como título de la página, y un mando grande y tenue detrás de los juegos. Green Arc usa las cinco.
 

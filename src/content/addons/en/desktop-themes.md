@@ -1,16 +1,16 @@
 ---
 title: "Desktop Themes for Heronite: Install or Make Your Own"
-description: "Change Heronite's colours, fonts, icons and layout with a desktop theme. Install Bento Grid, Classic Client or Frosted Glass from the app, or make your own."
+description: "Preview six free desktop themes for Heronite, including Circuit, Folio and Vista. Choose a palette, install a theme or build your own for Linux and Windows."
 eyebrow: Add-ons
 headline: "Desktop *themes* for Heronite"
 lead: "A desktop theme changes Heronite's colours, fonts and icons, and can lay out the window, the game page and the covers its own way. It is text and pictures: nothing in it runs."
 navLabel: Desktop themes
 summary: "Colours, fonts, icons and layouts for the desktop app. Install one from Heronite's list, a file or a repository."
 order: 1
-hero: ../../../assets/screenshots/theme-frosted-glass.webp
-heroAlt: "Heronite with the Frosted Glass theme: covers on the left and THE FINALS open with a large banner, its logo, an apricot Play button and frosted panels for the overview and the details."
+hero: ../../../assets/screenshots/theme-circuit.webp
+heroAlt: "Circuit · A compact poster grid with pixel icons and playback controls along the bottom."
 og: /og/desktop-themes.jpg
-updated: 2026-12-22
+updated: 2026-12-31
 highlights:
   - title: Three ways to install
     text: From Heronite's list, from a file or from a public repository.
@@ -47,31 +47,41 @@ Before anything is installed, Heronite shows the theme, where it comes from and 
 
 ## Which themes come from Heronite?
 
-Three, all free under the MIT licence. Their folders are in [heronite-addons-official](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/themes/desktop), and they are listed like anyone's.
+All six [official themes](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/themes/desktop) are free under the MIT licence. Each adapts to the window and offers three palettes. Game artwork belongs to the respective publishers.
+
+### Circuit
+
+A compact poster grid with pixel icons and playback controls along the bottom.
+
+### Folio
+
+Framed covers on paper or walnut, with a list of games beside the selected title.
+
+![Folio · Black Myth: Wukong](../../../assets/screenshots/theme-folio.webp)
+
+### Vista
+
+Edge-to-edge game art with a narrow strip of covers on the right.
+
+![Vista · No Man’s Sky](../../../assets/screenshots/theme-vista.webp)
 
 ### Bento Grid
 
-The game page as a grid of tiles: the cover, the title and Play, the quick facts, the details and the screenshots each get their own box. Graphite and lime, in dark and light.
+A flexible grid with the cover, artwork and play history in separate tiles.
 
-![The Bento Grid theme in its dark colours: ELDEN RING's game page as tiles for the cover and Play, the score and facts, the overview, the details, the screenshots and How Long To Beat, in graphite with lime.](../../../assets/screenshots/theme-bento-grid.webp)
-
-*Bento Grid, dark. Game art belongs to its publishers.*
+![Bento Grid · Hades II](../../../assets/screenshots/theme-bento-grid.webp)
 
 ### Classic Client
 
-A game client's classic layout, inspired by the Steam library: a dark list of your games on the left, the game's art across the page with its logo, and a green Play button. Deep navy, dark only.
+A panoramic banner above a dedicated Play bar, with your library down the left.
 
-![The Classic Client theme: a list of games on the left, and Cult of the Lamb's art across the page with its logo, a green Play button, the overview and the details on the right, in deep navy.](../../../assets/screenshots/theme-classic-client.webp)
-
-*Classic Client. Steam is a trademark of Valve Corporation; this theme is not made or endorsed by Valve.*
+![Classic Client · Lies of P](../../../assets/screenshots/theme-classic-client.webp)
 
 ### Frosted Glass
 
-Frosted glass panels float over the game's art. The game page opens with a large banner and the game's logo, and keeps its details in tabs. Teal and apricot, in dark and light.
+Translucent panels that take their colours from the game’s artwork.
 
-![The Frosted Glass theme in its light colours: covers on the left and THE FINALS open with a large banner, its logo, a rust Play button and white frosted panels.](../../../assets/screenshots/theme-frosted-glass-light.webp)
-
-*Frosted Glass, light. Game art belongs to its publishers.*
+![Frosted Glass · Dave the Diver](../../../assets/screenshots/theme-frosted-glass.webp)
 
 ## What can a theme change?
 

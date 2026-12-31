@@ -4,7 +4,7 @@ navLabel: "Console mode"
 description: "Heronite console mode: turn it on, controller and keyboard buttons, layouts and themes, sharing themes and the in-game overlay on Linux."
 section: Guides
 order: 4
-updated: 2026-11-04
+updated: 2026-12-31
 ---
 
 Console mode is a controller-first layout for the couch or a TV, with an on-screen keyboard and a Power menu.
@@ -50,11 +50,11 @@ Swap A and B in the theme's controls if you prefer the Nintendo layout. Button p
 
 Change every part of console mode, live from the couch or in **Settings → Console mode**:
 
-- Up to four tabs, each with its own layout (Shelves, Spotlight, Cinema, Dashboard, Grid, Wheel, Carousel, Series X) and its own games (all, installed, not installed, favourites, PC, emulated, or one status, category, store or platform)
+- Up to four tabs, each with its own layout (Shelves, Spotlight, Cinema, Dashboard, Grid, Wheel, Carousel, Series X, Worlds) and its own games (all, installed, not installed, favourites, PC, emulated, or one status, category, store or platform)
 - Covers, background, colours, fonts, and button glyphs
 - The menu and the game pages
 
-Seven themes come built in: Minimal, Classic, Cinema, Pulse, Arcade, Hub, and Living room.
+Seven themes come built in: Minimal, Worlds, Cinema, Pulse, Arcade, Hub, and Living room.
 
 ### Share a theme
 

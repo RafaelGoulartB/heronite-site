@@ -8,9 +8,9 @@ const { lang, index = false } = Astro.props;
 const { showcase: t, addons } = useText(lang);
 const to = (path: string) => localize(lang, path);
 const themes = [
-  { id: 'frosted-glass', label: 'Frosted Glass', name: 'theme-frosted-glass' },
-  { id: 'bento-grid', label: 'Bento Grid', name: 'theme-bento-grid' },
-  { id: 'dusk-shelves', label: 'Dusk Shelves', name: 'console-theme-dusk-shelves' },
+  { id: 'circuit', label: 'Circuit', name: 'theme-circuit' },
+  { id: 'vista', label: 'Vista', name: 'theme-vista' },
+  { id: 'worlds', label: addons.worlds, name: 'console-worlds' },
 ].map((item) => ({ ...item, alt: item.label + ' · ' + addons.official[item.id].text }));
 const extensions = [
   { name: 'Custom Importer', author: 'TIGamingTV', href: 'https://github.com/TIGamingTV/HeroniteCustomImporter', icon: 'M3 6h7l2 2h9v12H3zM12 10v7m-3-3 3 3 3-3' },

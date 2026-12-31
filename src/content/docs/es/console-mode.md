@@ -4,7 +4,7 @@ navLabel: "Modo consola"
 description: "El modo consola de Heronite: cómo activarlo, botones del mando y del teclado, diseños y temas, cómo compartir temas y el overlay dentro del juego en Linux."
 section: Guides
 order: 4
-updated: 2026-11-04
+updated: 2026-12-31
 ---
 
 El modo consola es un diseño pensado para el mando, para el sofá o la tele, con teclado en pantalla y un menú de Energía.
@@ -50,11 +50,11 @@ Si prefieres la disposición de Nintendo, intercambia A y B en los controles del
 
 Cambia cada parte del modo consola, en directo desde el sofá o en **Ajustes → Modo consola**:
 
-- Hasta cuatro pestañas, cada una con su diseño (Estanterías, Destacados, Cine, Panel, Cuadrícula, Lista, Carrusel, Series X) y sus juegos (todos, instalados, no instalados, favoritos, PC, emulados, o un estado, categoría, tienda o plataforma)
+- Hasta cuatro pestañas, cada una con su diseño (Estanterías, Destacados, Cine, Panel, Cuadrícula, Lista, Carrusel, Series X, Mundos) y sus juegos (todos, instalados, no instalados, favoritos, PC, emulados, o un estado, categoría, tienda o plataforma)
 - Portadas, fondo, colores, fuentes e iconos de los botones
 - El menú y las páginas de los juegos
 
-Vienen siete temas incluidos: Mínima, Clásico, Cine, Pulse, Arcade, Central y Salón.
+Vienen siete temas incluidos: Mínima, Mundos, Cine, Pulse, Arcade, Central y Salón.
 
 ### Comparte un tema
 

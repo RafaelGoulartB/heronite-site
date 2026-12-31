@@ -4,7 +4,7 @@ navLabel: "Console theme format"
 description: "The .heronite-theme.json file format for console mode themes: the rules, a full example, and every field you can set by hand in the file."
 section: Reference
 order: 5
-updated: 2026-11-04
+updated: 2026-12-31
 ---
 
 A console mode theme is one JSON file, `<id>.heronite-theme.json`. The easiest way to make one is in **Settings → Console mode**, then **Export…**. Post yours in [Discussions](https://github.com/RafaelGoulartB/Heronite/discussions) so others can import it.
@@ -55,7 +55,7 @@ A console mode theme is one JSON file, `<id>.heronite-theme.json`. The easiest w
 
 Up to four tabs, switched with LB / RB. Each one is `{ "name", "layout", "source" }`.
 
-- **`layout`:** `shelves`, `spotlight`, `cinema`, `dashboard`, `grid`, `wheel`, `carousel`, or `xbox` (the Series X layout).
+- **`layout`:** `shelves`, `spotlight`, `cinema`, `dashboard`, `grid`, `wheel`, `worlds`, `carousel`, or `xbox` (the Series X layout).
 - **`source`** (which games the tab shows):
   - `all`, `installed`, `not-installed`, `favourites`, `pc`, `emulated`
   - `status:<id>`, `category:<name>`, `store:<name>`, `platform:<name>`

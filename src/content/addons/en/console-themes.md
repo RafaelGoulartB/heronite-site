@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/console-theme-green-arc.webp
 heroAlt: "Console mode with the Green Arc theme: covers in green cases on a curved arc with God of War III large in the centre over its reflection, a silver plate with its name and “12 of 25”, and coloured A, X and Y hints in a panel in the corner."
 og: /og/console-themes.jpg
-updated: 2026-11-28
+updated: 2026-12-31
 highlights:
   - title: Made in Settings
     text: Change any option, see it at once, and save it as a theme.
@@ -70,7 +70,7 @@ Shelves of covers over each game's own art, in the amber and plum of dusk, with 
 | Controls | Button hints, their style and the navigation sounds |
 | Pages | The game page, the ☰ menu and the screen while a game starts |
 
-The layouts are Shelves, Spotlight, Cinema, Dashboard, Grid, Wheel, Carousel and Series X.
+The layouts are Shelves, Spotlight, Cinema, Dashboard, Grid, Wheel, Carousel, Series X and Worlds.
 
 A few options exist for themes that copy a console's look: the carousel as an arc of covers with a silver name plate, the hints in a corner panel, A, B, X and Y in their classic colours, the tab's name as the page heading, and a large, faint controller behind the games. Green Arc uses all five.
 

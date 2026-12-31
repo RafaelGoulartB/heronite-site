@@ -10,7 +10,7 @@ order: 3
 hero: ../../../assets/screenshots/wine-manager.webp
 heroAlt: "El Gestor de Wine de Heronite con Proton-CachyOS, GE-Proton, DW-Proton, UMU-Proton, Proton-EM y Proton-Sarek, y una tabla de versiones de Proton-CachyOS con fechas de publicación, tamaños y botones Instalar."
 og: /og/lutris.jpg
-updated: 2026-12-22
+updated: 2026-12-31
 highlights:
   - title: "Importa tus juegos de Lutris"
     text: "En Linux, los juegos de la biblioteca de Lutris pasan y se mantienen sincronizados."
@@ -71,7 +71,7 @@ Los dos son lanzadores gratuitos y de código abierto (GPL-3.0). Los dos ejecuta
 - **Quieres Wine o Proton configurado por juego.** Elige una versión, un prefijo de Wine (una carpeta que funciona como un Windows solo para ese juego) y opciones como DXVK o gamescope ([Wine y Proton](/es/features/wine-and-proton/)).
 - **Quieres una app nativa en Rust.** Sin navegador incluido, y con unos 150 MB de memoria en reposo ([rendimiento](/es/features/performance/)).
 - **Quieres un historial de juego.** Heronite registra cada sesión para las [estadísticas](/es/features/play-time-tracking/), un diario y un resumen del año.
-- **Juegas en una TV o con un mando.** El [modo consola](/es/features/console-mode/) tiene ocho diseños y siete temas que puedes editar y compartir.
+- **Juegas en una TV o con un mando.** El [modo consola](/es/features/console-mode/) tiene nueve diseños y siete temas que puedes editar y compartir.
 - **Quieres el mismo lanzador en Windows.** **Ajustes → Nube** mantiene una sola biblioteca en los dos sistemas de un arranque dual ([partidas guardadas y copias](/es/features/saves-and-backups/)).
 
 ![La Colección de Heronite con juegos agrupados en Jugando y En curso, y un juego abierto con sus detalles y la línea de tiempo de juego.](../../../assets/screenshots/collection.webp)

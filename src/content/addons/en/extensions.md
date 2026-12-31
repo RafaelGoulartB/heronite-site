@@ -10,7 +10,7 @@ order: 0
 hero: "../../../assets/screenshots/extensions.webp"
 heroAlt: "The Extensions browser in Heronite showing Boot Video permissions and the Custom Importer, Import PA Achievements and Library Exporter entries."
 og: "/og/extensions.jpg"
-updated: 2026-12-24
+updated: 2026-12-31
 related: ["/addons/make-and-share/", "/guides/playstation-library/", "/compare/playnite/"]
 ---
 
@@ -36,6 +36,14 @@ Extensions run separately from the launcher. Each extension in the [catalogue](h
 - [PlayStation Library](/guides/playstation-library/) lists the PS4 and PS5 games you played, their play time and trophies.
 
 Extensions can also display information in **Quick facts** and **Details** on a game's page. The fields depend on the extension you installed.
+
+### Reviews and game libraries
+
+- **[Reviews & Scores](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/extensions/reviews-and-scores)** compares critic and player reviews. Rate games out of ten and filter by score.
+- **[Mobile Game Library](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/extensions/google-play-library)** brings your Android games from Google Play into the Collection.
+- **[Hybrid Console Library](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/extensions/nintendo-library)** adds Nintendo Switch and Switch 2 games.
+
+Both library extensions read a public Exophase profile for covers and play time. They add library entries without downloading the games.
 
 ## Can I build my own?
 

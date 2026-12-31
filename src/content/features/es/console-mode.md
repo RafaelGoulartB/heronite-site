@@ -1,20 +1,20 @@
 ---
 title: "Lanzador de juegos con mando para PC y Steam Deck | Heronite"
-description: "Juega tu biblioteca desde el sofá con un mando. El modo consola tiene ocho diseños, siete temas y teclado en pantalla. Gratis en Linux y Windows."
+description: "Juega tu biblioteca desde el sofá con un mando. El modo consola tiene nueve diseños, siete temas y teclado en pantalla. Gratis en Linux y Windows."
 eyebrow: Modo consola
 headline: "Un lanzador de juegos para el sofá, la TV y la Steam Deck"
 lead: "El modo consola te deja jugar toda tu biblioteca con un mando y sin ratón, en Linux y Windows. Tiene teclado en pantalla y, en Linux, un overlay dentro del juego."
 navLabel: Modo consola
-summary: "Un modo pensado para mandos, para el sofá o la TV, con ocho diseños, siete temas que puedes cambiar y compartir, y un overlay dentro del juego."
+summary: "Un modo pensado para mandos, para el sofá o la TV, con nueve diseños, siete temas que puedes cambiar y compartir, y un overlay dentro del juego."
 order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "El modo consola de Heronite: un carrusel de los juegos en curso con Control enfocado entre Brotato y Crash Team Racing, su tienda, tiempo de juego y estado debajo, y pestañas Todos, Instalados, Favoritos y Jugando."
 og: /og/console-mode.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Pensado para un mando
     text: La cruceta mueve, A confirma, B vuelve y LB y RB cambian de pestaña.
-  - title: Ocho diseños, siete temas
+  - title: Nueve diseños, siete temas
     text: Dale su propio diseño a cada una de hasta cuatro pestañas.
   - title: Comparte tu tema
     text: Envía un tema en un solo archivo que se importa en cualquier PC.
@@ -95,6 +95,12 @@ Los detalles, como la puntuación, el desarrollador y la última partida, están
 
 La barra superior muestra el estado de la red y del Bluetooth, la batería del equipo y la carga del mando cuando están disponibles. Para buscar un archivo en otro disco, abre el selector de archivos y elige la unidad.
 
+## Mundos
+
+Elige **Mundos** como tema o usa este diseño en una sola pestaña. Pulsa LT o RT para alternar entre sistemas y géneros. Elige un sistema y filtra por género o hazlo al revés. Cada pestaña puede tener sus propios estantes.
+
+![Mundos en modo consola con PlayStation 4 seleccionado en la lista de sistemas.](../../../assets/screenshots/console-worlds.webp)
+
 ## ¿Qué diseños y pestañas tiene el modo consola?
 
 El modo consola tiene hasta **cuatro pestañas**, cada una con su propio diseño y sus propios juegos. Los diseños son:
@@ -107,12 +113,13 @@ El modo consola tiene hasta **cuatro pestañas**, cada una con su propio diseño
 - Lista
 - Carrusel
 - Series X
+- Mundos
 
 Una pestaña muestra todos los juegos, solo los instalados o solo los favoritos, o filtra por un estado, una tienda o una plataforma.
 
 ## ¿Cómo cambio el aspecto del modo consola?
 
-Elige uno de los siete temas (**Mínima**, **Clásico**, **Cine**, **Pulse**, **Arcade**, **Central**, **Salón**). Luego cambia cualquiera de estas cosas en vivo o en **Ajustes → Modo consola**:
+Elige uno de los siete temas (**Mínima**, **Mundos**, **Cine**, **Pulse**, **Arcade**, **Central**, **Salón**). Luego cambia cualquiera de estas cosas en vivo o en **Ajustes → Modo consola**:
 
 - Carátulas, forma y tamaño de los mosaicos
 - Fondo: el arte del juego, una carátula desenfocada, capturas o una imagen tuya

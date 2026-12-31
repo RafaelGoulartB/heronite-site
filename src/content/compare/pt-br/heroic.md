@@ -10,7 +10,7 @@ order: 2
 hero: ../../../assets/screenshots/command-palette.webp
 heroAlt: "A paleta Ctrl+K do Heronite buscando “contr”: Control da Epic e CONTROL Ultimate Edition da Steam na mesma lista, com o tempo de jogo e ações para jogar, abrir as configurações ou a pasta do jogo."
 og: /og/heroic.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: As mesmas ferramentas de loja
     text: Os dois fazem login e baixam pelas mesmas ferramentas de código aberto.
@@ -73,7 +73,7 @@ Os dois são GPL-3.0 e usam as mesmas ferramentas de código aberto, não oficia
 - **Você quer todas as lojas e emuladores numa biblioteca só.** Steam sem login, emuladores, apps das lojas e, no Windows, jogos da Microsoft Store, agrupados por status, loja ou gênero ([lojas](/pt-br/features/stores/)).
 - **Você quer um app nativo em Rust.** Sem navegador embutido, e cerca de 150 MB de RAM parado ([desempenho](/pt-br/features/performance/)).
 - **Você quer um histórico de jogo mais completo.** O Heronite registra cada sessão e mostra [estatísticas](/pt-br/features/play-time-tracking/), uma meta anual de backlog, um diário e uma retrospectiva do ano.
-- **Você quer um modo console que dá para personalizar.** O [modo console](/pt-br/features/console-mode/) tem oito layouts e sete temas que você pode editar e compartilhar como arquivo.
+- **Você quer um modo console que dá para personalizar.** O [modo console](/pt-br/features/console-mode/) tem nove layouts e sete temas que você pode editar e compartilhar como arquivo.
 - **Você joga em vários PCs.** **Configurações → Nuvem** mantém uma biblioteca em cada um, como os dois sistemas de um dual boot ([saves e backups](/pt-br/features/saves-and-backups/)).
 
 Para comparar os dois launchers de Linux por loja e tipo de instalador, veja [Heroic ou Lutris?](/pt-br/compare/heroic-vs-lutris/).

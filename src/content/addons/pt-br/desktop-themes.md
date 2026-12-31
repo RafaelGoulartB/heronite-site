@@ -1,16 +1,16 @@
 ---
 title: "Temas de desktop para o Heronite: instale ou crie o seu"
-description: "Mude as cores, fontes, ícones e o layout do Heronite com um tema de desktop. Instale Bento Grid, Classic Client ou Frosted Glass pelo app, ou crie o seu."
+description: "Veja seis temas gratuitos para o Heronite, incluindo Circuit, Folio e Vista. Escolha uma paleta, instale um tema ou crie o seu para Linux e Windows."
 eyebrow: Add-ons
 headline: "*Temas* de desktop para o Heronite"
 lead: "Um tema de desktop muda as cores, as fontes e os ícones do Heronite, e pode organizar a janela, a página do jogo e as capas do seu jeito. É texto e imagens: nada nele é executado."
 navLabel: Temas de desktop
 summary: "Cores, fontes, ícones e layouts para o app no desktop. Instale pela lista do Heronite, de um arquivo ou de um repositório."
 order: 1
-hero: ../../../assets/screenshots/theme-frosted-glass.webp
-heroAlt: "O Heronite com o tema Frosted Glass: capas à esquerda e THE FINALS aberto com um banner grande, o logo, um botão Jogar damasco e painéis foscos para a visão geral e os detalhes."
+hero: ../../../assets/screenshots/theme-circuit.webp
+heroAlt: "Circuit · Uma grade compacta de capas com ícones em pixel art e controles na barra inferior."
 og: /og/desktop-themes.jpg
-updated: 2026-12-22
+updated: 2026-12-31
 highlights:
   - title: Três jeitos de instalar
     text: Pela lista do Heronite, de um arquivo ou de um repositório público.
@@ -47,31 +47,41 @@ Antes de instalar qualquer coisa, o Heronite mostra o tema, de onde ele vem e o 
 
 ## Quais temas vêm do Heronite?
 
-Três, todos grátis sob a licença MIT. As pastas deles estão no [heronite-addons-official](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/themes/desktop), e eles entram na lista como os de qualquer pessoa.
+Os seis [temas oficiais](https://github.com/RafaelGoulartB/heronite-addons-official/tree/main/themes/desktop) são gratuitos sob a licença MIT. Cada um se adapta à janela e oferece três paletas de cores. As artes dos jogos pertencem às respectivas publicadoras.
+
+### Circuit
+
+Uma grade compacta de capas com ícones em pixel art e controles na barra inferior.
+
+### Folio
+
+Capas emolduradas sobre papel ou madeira de nogueira, com a lista de jogos ao lado.
+
+![Folio · Black Myth: Wukong](../../../assets/screenshots/theme-folio.webp)
+
+### Vista
+
+A arte do jogo ocupa a janela de ponta a ponta, com uma faixa de capas à direita.
+
+![Vista · No Man’s Sky](../../../assets/screenshots/theme-vista.webp)
 
 ### Bento Grid
 
-A página do jogo como uma grade de blocos: a capa, o título e o Jogar, os dados rápidos, os detalhes e as capturas de tela ganham cada um a sua caixa. Grafite e verde-limão, em escuro e claro.
+Uma grade flexível reúne capa, arte e histórico de partidas em blocos separados.
 
-![O tema Bento Grid nas cores escuras: a página de ELDEN RING em blocos para a capa e o Jogar, a nota e os dados, a visão geral, os detalhes, as capturas de tela e o How Long To Beat, em grafite com verde-limão.](../../../assets/screenshots/theme-bento-grid.webp)
-
-*Bento Grid, escuro. As artes dos jogos pertencem às suas publicadoras.*
+![Bento Grid · Hades II](../../../assets/screenshots/theme-bento-grid.webp)
 
 ### Classic Client
 
-O layout clássico de um cliente de jogos, inspirado na biblioteca da Steam: uma lista escura dos seus jogos à esquerda, a arte do jogo ao longo da página com o logo e um botão Jogar verde. Azul-marinho, só escuro.
+Um banner panorâmico acima da barra de jogar, com a biblioteca à esquerda.
 
-![O tema Classic Client: uma lista de jogos à esquerda, e a arte de Cult of the Lamb na página com o logo, um botão Jogar verde, a visão geral e os detalhes à direita, em azul-marinho.](../../../assets/screenshots/theme-classic-client.webp)
-
-*Classic Client. Steam é uma marca da Valve Corporation; este tema não é feito nem endossado pela Valve.*
+![Classic Client · Lies of P](../../../assets/screenshots/theme-classic-client.webp)
 
 ### Frosted Glass
 
-Painéis de vidro fosco flutuam sobre a arte do jogo. A página do jogo abre com um banner grande e o logo do jogo, e guarda os detalhes em abas. Azul-petróleo e damasco, em escuro e claro.
+Painéis translúcidos que assumem as cores da arte do jogo.
 
-![O tema Frosted Glass nas cores claras: capas à esquerda e THE FINALS aberto com um banner grande, o logo, um botão Jogar cor de ferrugem e painéis foscos brancos.](../../../assets/screenshots/theme-frosted-glass-light.webp)
-
-*Frosted Glass, claro. As artes dos jogos pertencem às suas publicadoras.*
+![Frosted Glass · Dave the Diver](../../../assets/screenshots/theme-frosted-glass.webp)
 
 ## O que um tema pode mudar?
 

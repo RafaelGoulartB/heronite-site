@@ -1,20 +1,20 @@
 ---
 title: "Game Launcher with Controller Support for PC and Steam Deck | Heronite"
-description: "Play your library from the couch with a controller. Console mode has eight layouts, seven themes and an on-screen keyboard. Free on Linux and Windows."
+description: "Play your library from the couch with a controller. Console mode has nine layouts, seven themes and an on-screen keyboard. Free on Linux and Windows."
 eyebrow: Console mode
 headline: "A game launcher for the couch, TV and Steam Deck"
 lead: "Console mode plays your whole library with a controller and no mouse, on Linux and Windows. It has an on-screen keyboard and, on Linux, an in-game overlay."
 navLabel: Console mode
-summary: "A controller-first mode for the couch or a TV, with eight layouts, seven themes you can change and share, and an in-game overlay."
+summary: "A controller-first mode for the couch or a TV, with nine layouts, seven themes you can change and share, and an in-game overlay."
 order: 5
 hero: ../../../assets/screenshots/console-carousel.webp
 heroAlt: "Heronite's console mode: a carousel of the games in progress with Control in focus between Brotato and Crash Team Racing, its store, play time and status underneath, and tabs for All, Installed, Favourites and Playing."
 og: /og/console-mode.jpg
-updated: 2026-12-26
+updated: 2026-12-31
 highlights:
   - title: Built for a controller
     text: The D-pad moves, A confirms, B goes back and LB and RB switch tabs.
-  - title: Eight layouts, seven themes
+  - title: Nine layouts, seven themes
     text: Give each of up to four tabs its own layout.
   - title: Share your theme
     text: Send a theme as a single file that imports on any PC.
@@ -95,6 +95,12 @@ Details such as score, developer and last played sit to the right.
 
 The top bar shows network and Bluetooth status, computer battery and controller charge when available. To find a file on another drive, open the file picker and select that drive.
 
+## Worlds
+
+Pick **Worlds** as your theme or use it on just one tab. Press LT or RT to switch between systems and genres. Choose a system first, then narrow the list by genre, or go the other way around. Each tab can have its own shelves.
+
+![Worlds in console mode with PlayStation 4 selected and a list of systems.](../../../assets/screenshots/console-worlds.webp)
+
 ## Which layouts and tabs does console mode have?
 
 Console mode has up to **four tabs**, each with its own layout and its own games. The layouts are:
@@ -107,12 +113,13 @@ Console mode has up to **four tabs**, each with its own layout and its own games
 - Wheel
 - Carousel
 - Series X
+- Worlds
 
 A tab shows all games, only installed ones or only favourites, or filters by one status, store or platform.
 
 ## How do I change the look of console mode?
 
-Choose one of seven themes (**Minimal**, **Classic**, **Cinema**, **Pulse**, **Arcade**, **Hub**, **Living room**). Then change any of these live or in **Settings → Console mode**:
+Choose one of seven themes (**Minimal**, **Worlds**, **Cinema**, **Pulse**, **Arcade**, **Hub**, **Living room**). Then change any of these live or in **Settings → Console mode**:
 
 - Covers, tile shape and size
 - Background: the game's art, a blurred cover, screenshots or a picture of your own

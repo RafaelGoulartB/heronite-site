@@ -151,10 +151,15 @@ const en = {
     officialIntro: 'Listed and installed like anyone’s.',
     officialNote: 'The previews show game art, which belongs to its publishers. Steam is a trademark of Valve Corporation and Xbox a trademark of Microsoft Corporation; Classic Client and Green Arc are not made or endorsed by them.',
     kinds: { desktop: 'Desktop theme', console: 'Console theme', metadata: 'Metadata source' },
+    worlds: 'Worlds',
     official: {
-      'bento-grid': { text: 'The game page as a grid of tiles, in graphite and lime. Dark and light.' },
-      'classic-client': { text: 'A game client’s classic layout, inspired by the Steam library, in deep navy. Dark only.' },
-      'frosted-glass': { text: 'Frosted glass panels over the game’s art, in teal and apricot. Dark and light.' },
+      'circuit': { text: "A compact poster grid with pixel icons and playback controls along the bottom." },
+      'folio': { text: "Framed covers on paper or walnut, with a list of games beside the selected title." },
+      'vista': { text: "Edge-to-edge game art with a narrow strip of covers on the right." },
+      'bento-grid': { text: "A flexible grid with the cover, artwork and play history in separate tiles." },
+      'classic-client': { text: "A panoramic banner above a dedicated Play bar, with your library down the left." },
+      'frosted-glass': { text: "Translucent panels that take their colours from the game’s artwork." },
+      'worlds': { text: "Pick a system or genre to browse its games in console mode." },
       'green-arc': { text: 'Covers in green cases on a wide arc, with a silver name plate. Inspired by the Xbox 360 game library.' },
       'dusk-shelves': { text: 'Shelves of covers over each game’s art, in amber and plum. A small, complete package to start from.' },
       wikipedia: { text: 'The first paragraphs of a game’s Wikipedia article, in your language when there is one.' },
@@ -293,7 +298,7 @@ const en = {
     extras: {
       headline: 'Stores, emulators and saves',
       lead: 'Connect your accounts, choose a Proton version for each game and back up your saves.',
-      link: 'All eight features',
+      link: 'All features',
       tiles: {
         stores: {
           title: 'Epic, GOG and Amazon, next to Steam',
@@ -334,7 +339,7 @@ const en = {
       link: 'Explore console mode',
       padTitle: 'Your controller’s buttons',
       pad: 'Hints show Xbox, PlayStation, Nintendo or Steam Deck buttons.',
-      count: '8 layouts · 7 themes',
+      count: '9 layouts · 7 themes',
       themes: 'Or make your own and share it.',
       deckTitle: 'Steam Gaming Mode',
       deckHtml: 'Add it to Steam with <code>--console</code>, or open it when a controller connects.',

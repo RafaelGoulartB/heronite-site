@@ -4,7 +4,7 @@ navLabel: "Formato de temas"
 description: "El formato del archivo .heronite-theme.json para temas del modo consola: las reglas, un ejemplo completo y todos los campos que puedes editar a mano."
 section: Reference
 order: 5
-updated: 2026-11-04
+updated: 2026-12-31
 ---
 
 Un tema del modo consola es un único archivo JSON, `<id>.heronite-theme.json`. La forma más fácil de crear uno es en **Ajustes → Modo consola** y luego **Exportar…**. Publica el tuyo en [Discusiones](https://github.com/RafaelGoulartB/Heronite/discussions) para que otros puedan importarlo.
@@ -55,7 +55,7 @@ Un tema del modo consola es un único archivo JSON, `<id>.heronite-theme.json`. 
 
 Hasta cuatro pestañas, que se cambian con LB / RB. Cada una es `{ "name", "layout", "source" }`.
 
-- **`layout`:** `shelves`, `spotlight`, `cinema`, `dashboard`, `grid`, `wheel`, `carousel` o `xbox` (el diseño Series X).
+- **`layout`:** `shelves`, `spotlight`, `cinema`, `dashboard`, `grid`, `wheel`, `worlds`, `carousel` o `xbox` (el diseño Series X).
 - **`source`** (qué juegos muestra la pestaña):
   - `all`, `installed`, `not-installed`, `favourites`, `pc`, `emulated`
   - `status:<id>`, `category:<name>`, `store:<name>`, `platform:<name>`

@@ -149,10 +149,15 @@ const es: Dict = {
     officialIntro: 'Se listan e instalan como los de cualquiera.',
     officialNote: 'Las vistas previas muestran arte de juegos, que pertenece a sus editoras. Steam es una marca de Valve Corporation y Xbox una marca de Microsoft Corporation; Classic Client y Green Arc no están hechos ni respaldados por ellas.',
     kinds: { desktop: 'Tema de escritorio', console: 'Tema de consola', metadata: 'Fuente de metadatos' },
+    worlds: 'Mundos',
     official: {
-      'bento-grid': { text: 'La página del juego como una cuadrícula de bloques, en grafito y lima. Claro y oscuro.' },
-      'classic-client': { text: 'El diseño clásico de un cliente de juegos, inspirado en la biblioteca de Steam, en azul marino. Solo oscuro.' },
-      'frosted-glass': { text: 'Paneles de vidrio esmerilado sobre el arte del juego, en verde azulado y albaricoque. Claro y oscuro.' },
+      'circuit': { text: "Una cuadrícula compacta de portadas con iconos pixelados y controles en la barra inferior." },
+      'folio': { text: "Portadas enmarcadas sobre papel o madera de nogal, con la lista de juegos al lado." },
+      'vista': { text: "La ilustración ocupa toda la ventana con una franja de portadas a la derecha." },
+      'bento-grid': { text: "Una cuadrícula flexible reúne la portada, la ilustración y el historial de partidas en bloques separados." },
+      'classic-client': { text: "Una imagen panorámica sobre la barra de juego, con la biblioteca a la izquierda." },
+      'frosted-glass': { text: "Paneles translúcidos que toman los colores de la ilustración del juego." },
+      'worlds': { text: "Elige un sistema o género para explorar sus juegos en modo consola." },
       'green-arc': { text: 'Portadas en cajas verdes sobre un arco amplio, con una placa plateada con el nombre. Inspirado en la biblioteca de juegos de Xbox 360.' },
       'dusk-shelves': { text: 'Estantes de portadas sobre el arte de cada juego, en ámbar y ciruela. Un paquete pequeño y completo para empezar.' },
       wikipedia: { text: 'Los primeros párrafos del artículo del juego en Wikipedia, en tu idioma cuando existe.' },
@@ -291,7 +296,7 @@ const es: Dict = {
     extras: {
       headline: 'Tiendas, emuladores y partidas guardadas',
       lead: 'Conecta tus cuentas, elige una versión de Proton para cada juego y haz copias de tus partidas.',
-      link: 'Las ocho funciones',
+      link: 'Todas las funciones',
       tiles: {
         stores: {
           title: 'Epic, GOG y Amazon, junto a Steam',
@@ -332,7 +337,7 @@ const es: Dict = {
       link: 'Descubre el modo consola',
       padTitle: 'Los botones de tu mando',
       pad: 'Las ayudas muestran botones de Xbox, PlayStation, Nintendo o Steam Deck.',
-      count: '8 diseños · 7 temas',
+      count: '9 diseños · 7 temas',
       themes: 'O crea el tuyo y compártelo.',
       deckTitle: 'Modo Juego de Steam',
       deckHtml: 'Añádelo a Steam con <code>--console</code>, o ábrelo al conectar un mando.',
