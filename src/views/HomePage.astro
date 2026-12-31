@@ -56,9 +56,9 @@ const featured = [
   { name: 'Firewatch', key: 'firewatch', cover: firewatch },
 ];
 const recent = [
-  '/features/recomp-launcher/',
-  '/features/game-library/#' + { en: 'animated-covers', 'pt-br': 'capas-animadas', es: 'portadas-animadas' }[lang],
-  '/features/console-mode/#' + { en: 'controller-profiles-on-linux', 'pt-br': 'perfis-de-controle-no-linux', es: 'perfiles-de-mando-en-linux' }[lang],
+  '/addons/desktop-themes/',
+  '/features/game-library/#' + (lang === 'en' ? 'list-view' : 'lista'),
+  '/features/console-mode/#' + (lang === 'en' ? 'worlds' : 'mundos'),
 ];
 const to = (path: string) => localize(lang, path);
 

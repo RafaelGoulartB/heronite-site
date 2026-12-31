@@ -227,16 +227,16 @@ const en = {
       "See your PS4 and PS5 play time and trophies alongside PC games.",
       "Compare your hardware with a game’s Steam requirements."
     ],
-    "news": "New in Heronite 2.5",
+    "news": "New in Heronite 2.6",
     "newsItems": [
-      "Recomp launcher",
-      "Animated covers",
-      "Controller profiles on Linux"
+      "Six desktop themes",
+      "List view",
+      "Worlds in console mode"
     ],
     "newsText": [
-      "Search RecompLauncher and Quiver together. Install native PC ports or import your games and playtime.",
-      "Find animated covers on SteamGridDB or use your own GIFs and videos, even in console mode.",
-      "Remap buttons with InputPlumber and switch layouts automatically for each game."
+      "Try Circuit, Folio and Vista or revisit three redesigned themes. Each has three color palettes.",
+      "Compare games by play time, HowLongToBeat estimates or your own fields. Drag columns to rearrange them.",
+      "Pick a system or genre with your controller and browse just those games. Give each tab its own shelves."
     ]
   },
   home: {
@@ -244,6 +244,8 @@ const en = {
     description: 'A free, open source game launcher for Linux and Windows. Steam, Epic, GOG, Amazon, Battle.net and emulators in one fast native app, with play stats and a couch mode.',
     appDescription: 'A free, open source game launcher for Linux and Windows that brings Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect, Rockstar Games and emulators into one library.',
     featureList: [
+      "List view with sortable custom fields and HowLongToBeat times",
+      "Steam Web API sync, GOG Galaxy import and Playnite 10 backup import",
       "Recomp launcher with RecompLauncher and Quiver Launcher catalogs",
       "Animated covers from SteamGridDB",
       "Per-game controller profiles with InputPlumber on Linux",

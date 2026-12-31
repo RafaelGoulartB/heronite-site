@@ -225,16 +225,16 @@ const es: Dict = {
       "Consulta tus horas y trofeos de PS4 y PS5 junto a los juegos de PC.",
       "Compara tu equipo con los requisitos del juego en Steam."
     ],
-    "news": "Novedades de Heronite 2.5",
+    "news": "Novedades de Heronite 2.6",
     "newsItems": [
-      "Launcher de recomps",
-      "Portadas animadas",
-      "Perfiles de mando en Linux"
+      "Seis temas de escritorio",
+      "Colección en lista",
+      "Mundos en el modo consola"
     ],
     "newsText": [
-      "Busca en RecompLauncher y Quiver a la vez. Instala ports para PC o importa juegos con sus horas registradas.",
-      "Busca portadas animadas en SteamGridDB o usa tus GIF y vídeos, también en modo consola.",
-      "Reasigna botones con InputPlumber y cambia de perfil automáticamente en cada juego."
+      "Prueba Circuit, Folio y Vista y descubre los tres temas renovados. Cada uno tiene tres paletas de colores.",
+      "Compara horas jugadas, estimaciones de HowLongToBeat y campos personalizados. Arrastra las columnas para reordenarlas.",
+      "Elige un sistema o género con el mando y explora solo esos juegos. Cada pestaña puede tener sus propios estantes."
     ]
   },
   home: {
@@ -242,6 +242,8 @@ const es: Dict = {
     description: 'Lanzador de juegos gratis y open source para Linux y Windows. Steam, Epic, GOG, Amazon, Battle.net y emuladores en una app nativa y rápida, con modo consola.',
     appDescription: 'Un lanzador de juegos gratis y de código abierto para Linux y Windows que reúne Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect, Rockstar Games y emuladores en una sola biblioteca.',
     featureList: [
+      "Vista de lista con campos personalizados y tiempos de HowLongToBeat",
+      "Sincronización con la Steam Web API e importación de GOG Galaxy y copias de Playnite 10",
       "Launcher de recomps con los catálogos de RecompLauncher y Quiver Launcher",
       "Portadas animadas de SteamGridDB",
       "Perfiles de mando por juego con InputPlumber en Linux",

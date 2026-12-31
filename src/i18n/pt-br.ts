@@ -225,16 +225,16 @@ const ptBr: Dict = {
       "Veja tempo de jogo e troféus de PS4 e PS5 junto aos jogos de PC.",
       "Compare seu hardware com os requisitos do jogo na Steam."
     ],
-    "news": "Novidades do Heronite 2.5",
+    "news": "Novidades do Heronite 2.6",
     "newsItems": [
-      "Launcher de recomps",
-      "Capas animadas",
-      "Perfis de controle no Linux"
+      "Seis temas de desktop",
+      "Coleção em lista",
+      "Mundos no modo console"
     ],
     "newsText": [
-      "Busque no RecompLauncher e no Quiver de uma vez. Instale ports para PC ou importe jogos com as horas já registradas.",
-      "Encontre capas animadas no SteamGridDB ou use seus GIFs e vídeos, inclusive no modo console.",
-      "Remapeie botões com o InputPlumber e troque de perfil automaticamente a cada jogo."
+      "Experimente Circuit, Folio e Vista e veja os três temas renovados. Cada um tem três paletas de cores.",
+      "Compare horas jogadas, estimativas do HowLongToBeat e campos personalizados. Arraste as colunas para reorganizar a lista.",
+      "Escolha um sistema ou gênero com o controle e navegue só por esses jogos. Cada aba pode ter suas próprias prateleiras."
     ]
   },
   home: {
@@ -242,6 +242,8 @@ const ptBr: Dict = {
     description: 'Launcher de jogos grátis e open source para Linux e Windows. Steam, Epic, GOG, Amazon, Battle.net e emuladores em um app nativo e rápido, com modo console.',
     appDescription: 'Um launcher de jogos grátis e open source para Linux e Windows que reúne Steam, Epic Games, GOG, Amazon Games, Battle.net, EA app, Ubisoft Connect, Rockstar Games e emuladores em uma só biblioteca.',
     featureList: [
+      "Coleção em lista com campos personalizados e tempos do HowLongToBeat",
+      "Sincronização pela Steam Web API e importação do GOG Galaxy e de backups do Playnite 10",
       "Launcher de recomps com os catálogos do RecompLauncher e do Quiver Launcher",
       "Capas animadas do SteamGridDB",
       "Perfis de controle por jogo com o InputPlumber no Linux",
